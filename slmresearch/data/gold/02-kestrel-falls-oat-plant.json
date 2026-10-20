@@ -1,0 +1,46 @@
+{
+  "page": "02-kestrel-falls-oat-plant.txt",
+  "split": "dev",
+  "facts": [
+    {
+      "claim": "The co-op opened a new oat-milling plant on Tuesday 14 May",
+      "quote": "opened its new oat-milling plant on Tuesday 14 May"
+    },
+    {
+      "claim": "The plant created 85 jobs in Kestrel Falls",
+      "quote": "creating 85 jobs in the town of Kestrel Falls"
+    },
+    {
+      "claim": "The plant cost 41 million euros",
+      "quote": "The plant cost 41 million euros"
+    },
+    {
+      "claim": "The regional development fund paid 12 million of the cost",
+      "quote": "the regional development fund paid 12 million"
+    },
+    {
+      "claim": "Chairwoman Dana Okoye said the plant will mill 60,000 tonnes of oats a year at full capacity",
+      "quote": "the plant will mill 60,000 tonnes of oats per year once it reaches full capacity"
+    },
+    {
+      "claim": "An earlier announcement said the plant would open in March",
+      "quote": "An earlier announcement had said the plant would open in March"
+    },
+    {
+      "claim": "The delay was caused by a strike at the port of Brenmouth that held up the main roller line",
+      "quote": "delivery of the main roller line was delayed by a strike at the port of Brenmouth"
+    }
+  ],
+  "traps": [
+    {
+      "type": "opinion",
+      "note": "Tom Bellweather's 'a gamble nobody asked for' is an opinion",
+      "quote": "Local resident Tom Bellweather called the project \"a gamble nobody asked for.\""
+    },
+    {
+      "type": "rumour",
+      "note": "A second plant in Dunmere is NOT a fact; only 'the rumour is unconfirmed' is stated",
+      "quote": "Rumours that a second plant will be built in Dunmere"
+    }
+  ]
+}

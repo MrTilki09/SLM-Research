@@ -1,0 +1,25 @@
+# slmresearch settings. Paths are relative to this file.
+
+# The model id as LM Studio lists it (GET /v1/models, or `lms ls`)
+model: qwen2.5-3b-instruct
+# LM Studio's local server (OpenAI-compatible API)
+host: http://127.0.0.1:1234/v1
+temperature: 0
+
+# Chunking. chunk_size is in words in both modes.
+#   words:     chunks of up to chunk_size words, chunk_overlap words repeated; paragraphs kept together when they fit.
+#   sentences: whole sentences packed up to chunk_size words, sentence_overlap sentences repeated;
+#              sentences_per_chunk: N puts exactly N sentences in each chunk instead (1 = one call per sentence).
+chunk_mode: words
+chunk_size: 250
+chunk_overlap: 30
+sentences_per_chunk: 0
+sentence_overlap: 0
+
+# 1 = one call per chunk. 3 = three calls, keep facts that at least 2 produced.
+votes: 1
+
+# Recall match: share of a gold quote's words that must appear in the produced quote.
+match_threshold: 0.6
+# Dedupe: claims this similar (word overlap) count as the same fact.
+dedupe_claim_threshold: 0.8

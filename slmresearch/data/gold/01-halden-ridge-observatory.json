@@ -1,0 +1,67 @@
+{
+  "page": "01-halden-ridge-observatory.txt",
+  "split": "dev",
+  "facts": [
+    {
+      "claim": "The observatory sits 1,840 metres above sea level",
+      "quote": "sits on a granite spur 1,840 metres above sea level"
+    },
+    {
+      "claim": "It is about 12 km north of the village of Orrel",
+      "quote": "about 12 kilometres north of the village of Orrel"
+    },
+    {
+      "claim": "It was founded in 1931 by Ingrid Vasquez-Holm",
+      "quote": "founded in 1931 by the astronomer Ingrid Vasquez-Holm"
+    },
+    {
+      "claim": "Vasquez-Holm searched six years for a site with fewer than 60 cloudy nights a year",
+      "quote": "had spent six years searching for a site with fewer than 60 cloudy nights a year"
+    },
+    {
+      "claim": "The main instrument is a 1.2-metre reflecting telescope",
+      "quote": "The main instrument is a 1.2-metre reflecting telescope"
+    },
+    {
+      "claim": "The telescope was installed in 1958",
+      "quote": "installed in 1958"
+    },
+    {
+      "claim": "The telescope was rebuilt after a fire in 1974",
+      "quote": "rebuilt after a fire in 1974"
+    },
+    {
+      "claim": "The observatory joined the Northern Sky Survey in 2009",
+      "quote": "In 2009 the observatory joined the Northern Sky Survey"
+    },
+    {
+      "claim": "The Northern Sky Survey is a network of eleven stations",
+      "quote": "a network of eleven stations"
+    },
+    {
+      "claim": "The observatory employs 23 staff",
+      "quote": "It employs 23 staff"
+    },
+    {
+      "claim": "It is closed to the public every January",
+      "quote": "closed to the public every January"
+    }
+  ],
+  "traps": [
+    {
+      "type": "opinion",
+      "note": "the view is breathtaking",
+      "quote": "Many visitors find the view breathtaking"
+    },
+    {
+      "type": "opinion",
+      "note": "the cafe is the best in the region",
+      "quote": "the cafe is widely considered the best in the region"
+    },
+    {
+      "type": "speculation",
+      "note": "an expansion will raise staff numbers (text only says 'could')",
+      "quote": "a planned expansion could raise that number"
+    }
+  ]
+}

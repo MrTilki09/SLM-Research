@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Extraction Playground</title>
+<style>
+  :root { --bg:#f7f7f5; --panel:#fff; --ink:#1d1d1b; --muted:#6b6b66; --line:#deded8;
+          --ok:#1f7a3a; --okbg:#e3f3e6; --bad:#b3261e; --badbg:#fbe7e5; --hl:#fff1a8; --accent:#2b5fd9; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.45 system-ui, sans-serif; }
+  header { padding:14px 20px; border-bottom:1px solid var(--line); background:var(--panel); }
+  header h1 { margin:0; font-size:18px; }
+  main { display:grid; grid-template-columns: minmax(0,1fr) 340px; gap:16px; padding:16px 20px; }
+  @media (max-width: 900px) { main { grid-template-columns: 1fr; } }
+  section { background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:14px; margin-bottom:16px; }
+  h2 { font-size:15px; margin:0 0 10px; }
+  label { display:block; font-size:13px; color:var(--muted); margin:8px 0 3px; }
+  textarea, input[type=text], input[type=number], select { width:100%; font:inherit; padding:6px 8px;
+          border:1px solid var(--line); border-radius:6px; background:#fff; color:var(--ink); }
+  textarea { resize:vertical; }
+  #text { min-height:180px; }
+  #prompt { min-height:260px; font:12px/1.4 ui-monospace, monospace; }
+  .row { display:flex; gap:8px; align-items:center; }
+  .row > * { flex:1; }
+  .check { display:flex; gap:6px; align-items:center; font-size:13px; margin-top:8px; color:var(--ink); }
+  .check input { width:auto; }
+  button { font:inherit; padding:7px 14px; border-radius:6px; border:1px solid var(--line); background:#fff; cursor:pointer; }
+  button.primary { background:var(--accent); color:#fff; border-color:var(--accent); }
+  button:disabled { opacity:.5; cursor:default; }
+  #totals { display:flex; flex-wrap:wrap; gap:8px; }
+  .stat { border:1px solid var(--line); border-radius:6px; padding:6px 10px; min-width:90px; }
+  .stat b { display:block; font-size:18px; }
+  .stat span { font-size:12px; color:var(--muted); }
+  .chunk { border-top:1px solid var(--line); padding-top:10px; margin-top:10px; }
+  .chunktext { white-space:pre-wrap; background:#fafaf8; border:1px solid var(--line); border-radius:6px; padding:8px; font-size:14px; }
+  mark { background:var(--hl); }
+  pre.raw { white-space:pre-wrap; word-break:break-word; font:12px/1.4 ui-monospace, monospace; background:#f2f2ee; padding:8px; border-radius:6px; max-height:220px; overflow:auto; }
+  .meta { font-size:13px; color:var(--muted); margin:6px 0; }
+  .fact { padding:6px 8px; border-radius:6px; margin:4px 0; display:flex; gap:8px; align-items:flex-start; }
+  .fact.pass { background:var(--okbg); }
+  .fact.fail { background:var(--badbg); color:var(--bad); }
+  .fact .q { font-size:13px; color:var(--muted); }
+  .fact.fail .q { color:var(--bad); }
+  .tag { font-size:12px; font-weight:600; padding:1px 6px; border-radius:4px; white-space:nowrap; }
+  .found { background:var(--okbg); color:var(--ok); }
+  .missed { background:var(--badbg); color:var(--bad); }
+  .extra { background:#eee; color:#444; }
+  table { border-collapse:collapse; width:100%; font-size:14px; }
+  td { border-top:1px solid var(--line); padding:6px 4px; vertical-align:top; }
+  .muted { color:var(--muted); }
+  #status { font-size:13px; color:var(--muted); margin-left:8px; }
+  .err { color:var(--bad); }
+</style>
+</head>
+<body>
+<header><h1>Extraction playground — fact extraction, phase 1</h1></header>
+<main>
+  <div>
+    <section>
+      <h2>Input</h2>
+      <label for="page">Sample page</label>
+      <select id="page"><option value="">(pasted text)</option></select>
+      <label for="text">Text</label>
+      <textarea id="text" placeholder="Paste text here"></textarea>
+      <label for="question">Question (optional: what the text is being read for)</label>
+      <input type="text" id="question">
+      <div style="margin-top:10px"><button class="primary" id="run">Run</button><span id="status"></span></div>
+    </section>
+
+    <section id="results" hidden>
+      <h2>Results</h2>
+      <div id="totals"></div>
+      <div id="chunks"></div>
+      <div style="margin-top:12px"><button id="save">Save checked facts</button> <span id="savemsg" class="meta"></span></div>
+    </section>
+
+    <section id="compare" hidden>
+      <h2>Compare with answer key</h2>
+      <table id="goldtable"></table>
+      <h2 style="margin-top:14px">Extra (matched nothing in the key)</h2>
+      <table id="extratable"></table>
+      <h2 style="margin-top:14px">Traps in this page (judge by eye)</h2>
+      <ul id="traps"></ul>
+    </section>
+  </div>
+
+  <div>
+    <section>
+      <h2>Settings</h2>
+      <label for="model">Model</label>
+      <select id="model"></select>
+      <div class="row">
+        <div><label for="temperature">Temperature</label><input type="number" id="temperature" step="0.1" min="0"></div>
+        <div><label for="votes">Votes</label><input type="number" id="votes" min="1" step="1"></div>
+      </div>
+      <div class="row">
+        <div><label for="chunk_size">Chunk size (words)</label><input type="number" id="chunk_size" min="10"></div>
+        <div><label for="chunk_overlap">Overlap</label><input type="number" id="chunk_overlap" min="0"></div>
+      </div>
+      <label class="check"><input type="checkbox" id="no_chunking"> No chunking, send whole text</label>
+      <label for="match_threshold">Answer-key match threshold (share of key quote words)</label>
+      <input type="number" id="match_threshold" step="0.05" min="0" max="1">
+      <div style="margin-top:10px"><button id="savesettings">Save settings</button></div>
+    </section>
+    <section>
+      <h2>Instruction prompt</h2>
+      <div class="meta">jobs/extract_facts/prompt.md — slots: {chunk} {question}</div>
+      <textarea id="prompt"></textarea>
+      <div style="margin-top:8px"><button id="saveprompt">Save prompt</button> <span id="promptmsg" class="meta"></span></div>
+    </section>
+  </div>
+</main>
+
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const NUM = ["temperature","votes","chunk_size","chunk_overlap","match_threshold"];
+let lastResult = null, lastPage = "";
+
+async function api(path, body) {
+  const r = await fetch(path, body ? {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify(body)} : {});
+  const data = await r.json();
+  if (!r.ok) throw new Error(data.error || r.statusText);
+  return data;
+}
+
+function readSettings() {
+  const s = {model: $("model").value, no_chunking: $("no_chunking").checked};
+  for (const k of NUM) s[k] = Number($(k).value);
+  return s;
+}
+
+async function init() {
+  const st = await api("/api/state");
+  for (const p of st.pages) $("page").add(new Option(p, p));
+  const models = st.models.length ? st.models : [];
+  if (st.settings.model && !models.includes(st.settings.model)) models.unshift(st.settings.model);
+  if (!models.length) $("model").add(new Option("(Ollama not reachable: no models)", ""));
+  for (const m of models) $("model").add(new Option(m, m));
+  if (st.settings.model) $("model").value = st.settings.model;
+  for (const k of NUM) $(k).value = st.settings[k];
+  $("no_chunking").checked = !!st.settings.no_chunking;
+  $("prompt").value = st.prompt;
+}
+
+$("page").onchange = async () => {
+  const name = $("page").value;
+  if (!name) return;
+  const p = await api("/api/page?name=" + encodeURIComponent(name));
+  $("text").value = p.text;
+};
+
+$("savesettings").onclick = async () => { await api("/api/settings", readSettings()); $("status").textContent = "settings saved"; };
+$("saveprompt").onclick = async () => { await api("/api/prompt", {prompt: $("prompt").value}); $("promptmsg").textContent = "saved"; };
+
+$("run").onclick = async () => {
+  const text = $("text").value;
+  if (!text.trim()) { $("status").textContent = "paste some text first"; return; }
+  $("run").disabled = true; $("status").textContent = "running…"; $("status").className = "";
+  try {
+    // the run uses the prompt as saved on disk, so save edits first
+    await api("/api/prompt", {prompt: $("prompt").value});
+    lastPage = $("page").value;
+    lastResult = await api("/api/run", {text, question: $("question").value, page: lastPage, settings: readSettings()});
+    render(lastResult);
+    $("status").textContent = "done";
+  } catch (e) {
+    $("status").textContent = "error: " + e.message; $("status").className = "err";
+  } finally { $("run").disabled = false; }
+};
+
+function highlight(text, spans) {
+  spans = spans.filter(Boolean).sort((a, b) => a[0] - b[0]);
+  let out = "", pos = 0;
+  for (const [s, e] of spans) {
+    if (e <= pos) continue;
+    const start = Math.max(s, pos);
+    out += esc(text.slice(pos, start)) + "<mark>" + esc(text.slice(start, e)) + "</mark>";
+    pos = e;
+  }
+  return out + esc(text.slice(pos));
+}
+
+function stat(v, label) { return `<div class="stat"><b>${v}</b><span>${label}</span></div>`; }
+
+function render(res) {
+  $("results").hidden = false; $("savemsg").textContent = "";
+  const t = res.totals;
+  let h = stat(t.produced, "facts produced") + stat(t.passing, "pass quote check") + stat(t.failing, "fail");
+  if ("found" in t) h += stat(`${t.found} / ${t.gold}`, `found (recall ${t.recall})`) + stat(t.missed, "missed") + stat(t.extra, "extra");
+  h += stat(t.seconds + " s", "total time");
+  $("totals").innerHTML = h;
+
+  let idx = 0;
+  $("chunks").innerHTML = res.chunks.map(c => {
+    const calls = c.calls.map((k, i) => `
+      <div class="meta">${c.calls.length > 1 ? `vote ${i+1}: ` : ""}${k.seconds} s ·
+        ${k.parsed_ok ? '<span class="tag found">valid JSON</span>' : `<span class="tag missed">rejected</span> ${esc(k.error)}`}</div>
+      <pre class="raw">${esc(k.raw || "(no output)")}</pre>`).join("");
+    const facts = c.facts.map(f => {
+      const i = idx++;
+      return f.passed
+        ? `<div class="fact pass"><input type="checkbox" data-i="${i}"><div>${esc(f.claim)}<div class="q">“${esc(f.quote)}”</div></div></div>`
+        : `<div class="fact fail"><div>✗ ${esc(f.claim)}<div class="q">“${esc(f.quote)}” — ${esc(f.reason)}</div></div></div>`;
+    }).join("") || '<div class="meta">no facts</div>';
+    return `<div class="chunk"><h2>Chunk ${c.id} <span class="muted">(${c.words} words)</span></h2>
+      <div class="chunktext">${highlight(c.text, c.facts.map(f => f.span))}</div>
+      <div class="meta" style="margin-top:8px">Raw model output</div>${calls}
+      <div class="meta">Extracted facts</div>${facts}</div>`;
+  }).join("");
+
+  const cmp = res.compare;
+  $("compare").hidden = !cmp;
+  if (!cmp) return;
+  $("goldtable").innerHTML = cmp.gold.map(g => `<tr>
+      <td><span class="tag ${g.found ? "found" : "missed"}">${g.found ? "found" : "missed"}</span></td>
+      <td>${esc(g.claim)}<div class="meta">“${esc(g.quote)}”</div></td></tr>`).join("");
+  $("extratable").innerHTML = cmp.extras.map(f => `<tr>
+      <td><span class="tag extra">extra</span></td>
+      <td>${esc(f.claim)}<div class="meta">“${esc(f.quote)}”</div></td>
+      <td>${f.in_text ? '<span class="tag found">quote in text</span>' : '<span class="tag missed">quote NOT in text (invented)</span>'}</td>
+    </tr>`).join("") || '<tr><td class="muted">none</td></tr>';
+  $("traps").innerHTML = cmp.traps.map(t => `<li><b>${esc(t.type)}</b>: ${esc(t.note)}</li>`).join("") || "<li>none</li>";
+}
+
+$("save").onclick = async () => {
+  const flat = lastResult.chunks.flatMap(c => c.facts);
+  const picked = [...document.querySelectorAll("#chunks input[type=checkbox]:checked")]
+    .map(b => flat[Number(b.dataset.i)]).map(f => ({claim: f.claim, quote: f.quote, chunk: f.chunk}));
+  if (!picked.length) { $("savemsg").textContent = "nothing ticked"; return; }
+  try {
+    const r = await api("/api/save", {page: lastPage, facts: picked});
+    $("savemsg").textContent = `added ${r.added} fact(s) to ${r.path}`;
+  } catch (e) { $("savemsg").textContent = "error: " + e.message; }
+};
+
+init().catch(e => { $("status").textContent = "could not load state: " + e.message; $("status").className = "err"; });
+</script>
+</body>
+</html>

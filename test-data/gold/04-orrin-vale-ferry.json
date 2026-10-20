@@ -1,0 +1,71 @@
+{
+  "page": "04-orrin-vale-ferry.txt",
+  "split": "heldout",
+  "facts": [
+    {
+      "claim": "The ferry has carried passengers across the Tarn Estuary since 1887",
+      "quote": "has carried passengers across the Tarn Estuary since 1887"
+    },
+    {
+      "claim": "Its first vessel was the paddle steamer Wren",
+      "quote": "Its first vessel, the paddle steamer Wren"
+    },
+    {
+      "claim": "The Wren was built at the Cobham yard",
+      "quote": "was built at the Cobham yard"
+    },
+    {
+      "claim": "The Wren could carry 90 passengers",
+      "quote": "could carry 90 passengers"
+    },
+    {
+      "claim": "The crossing was taken over by the Vale County Council in 1923",
+      "quote": "In 1923 the crossing was taken over by the Vale County Council"
+    },
+    {
+      "claim": "The council replaced the Wren with a diesel boat named Marguerite",
+      "quote": "replaced the Wren with a diesel boat named Marguerite"
+    },
+    {
+      "claim": "The service now uses two boats, the Alder and the Hollis",
+      "quote": "The service now uses two boats, the Alder and the Hollis"
+    },
+    {
+      "claim": "Each boat is licensed for 140 passengers",
+      "quote": "each licensed for 140 passengers"
+    },
+    {
+      "claim": "A one-way adult fare costs 3.20 pounds",
+      "quote": "A one-way fare for an adult costs 3.20 pounds"
+    },
+    {
+      "claim": "Children under five travel free",
+      "quote": "children under five travel free"
+    },
+    {
+      "claim": "The crossing takes eleven minutes",
+      "quote": "The crossing takes eleven minutes"
+    },
+    {
+      "claim": "The ferry does not run when wind speeds exceed 60 kilometres per hour",
+      "quote": "The ferry does not run when wind speeds exceed 60 kilometres per hour"
+    }
+  ],
+  "traps": [
+    {
+      "type": "opinion",
+      "note": "'the most charming way to reach the town' is an opinion",
+      "quote": "Some regulars say the ferry is the most charming way to reach the town"
+    },
+    {
+      "type": "hedge",
+      "note": "'probably the oldest' is a guess, not a fact",
+      "quote": "it is probably the oldest working service of its kind in the country"
+    },
+    {
+      "type": "rumour",
+      "note": "A third boat is NOT a fact; only 'said to be considering, no decision' is stated",
+      "quote": "The council is said to be considering a third boat"
+    }
+  ]
+}

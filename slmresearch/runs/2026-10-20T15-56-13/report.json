@@ -1,0 +1,998 @@
+{
+ "settings": {
+  "model": "qwen2.5-3b-instruct",
+  "temperature": 0,
+  "job": "label_clauses",
+  "baseline": "",
+  "chunk_mode": "clauses",
+  "chunk_size": 250,
+  "chunk_overlap": 30,
+  "sentences_per_chunk": 0,
+  "sentence_overlap": 0,
+  "no_chunking": false,
+  "votes": 1,
+  "runs": 1,
+  "match_threshold": 0.6,
+  "scorer": "new-1to1",
+  "replay": ""
+ },
+ "pages": [
+  {
+   "page": "01-halden-ridge-observatory.txt",
+   "split": "dev",
+   "runs": [
+    {
+     "clauses": 15,
+     "real_facts_dropped": 0,
+     "traps_kept": 0,
+     "trap_clauses": 3,
+     "dropped_facts": [],
+     "kept_traps": [],
+     "removed_traps": [
+      "Many visitors find the view breathtaking -> opinion_or_hedge",
+      "and the cafe is widely considered the best in the region. -> opinion_or_hedge",
+      "though a planned expansion could raise that number. -> opinion_or_hedge"
+     ],
+     "label_counts": {
+      "fact": 12,
+      "opinion_or_hedge": 3
+     },
+     "calls": 15,
+     "call_errors": 0,
+     "valid_outputs": 15,
+     "produced": 12,
+     "grounded": 12,
+     "failed": 0,
+     "duplicates_removed": 0,
+     "kept": 12,
+     "gold": 11,
+     "found": 11,
+     "useful": 11,
+     "trapped": 0,
+     "unsupported": 0,
+     "seconds": 1.59,
+     "chunks": 15,
+     "missed_facts": [],
+     "trapped_facts": [],
+     "merged_facts": [],
+     "unsupported_facts": [],
+     "errors": [],
+     "by_scorer": {
+      "old": {
+       "found": 11,
+       "gold": 11,
+       "trapped": 0,
+       "useful": 11,
+       "produced": 12
+      },
+      "new": {
+       "found": 11,
+       "gold": 11,
+       "trapped": 0,
+       "useful": 11,
+       "produced": 12
+      },
+      "new-1to1": {
+       "found": 11,
+       "gold": 11,
+       "trapped": 0,
+       "useful": 11,
+       "produced": 12
+      }
+     }
+    }
+   ],
+   "total": {
+    "clauses": 15,
+    "real_facts_dropped": 0,
+    "traps_kept": 0,
+    "trap_clauses": 3,
+    "calls": 15,
+    "call_errors": 0,
+    "valid_outputs": 15,
+    "produced": 12,
+    "grounded": 12,
+    "failed": 0,
+    "duplicates_removed": 0,
+    "kept": 12,
+    "gold": 11,
+    "found": 11,
+    "useful": 11,
+    "trapped": 0,
+    "unsupported": 0,
+    "seconds": 1.59,
+    "chunks": 15,
+    "votes": 1,
+    "runs": 1
+   },
+   "schema_validity": 1.0,
+   "grounded_rate": 1.0,
+   "recall": 1.0,
+   "useful_rate": 0.917,
+   "unsupported_rate": 0.0,
+   "sec_per_chunk": 0.106,
+   "calls": 15,
+   "by_scorer": {
+    "old": {
+     "found": 11,
+     "gold": 11,
+     "trapped": 0,
+     "useful": 11,
+     "produced": 12
+    },
+    "new": {
+     "found": 11,
+     "gold": 11,
+     "trapped": 0,
+     "useful": 11,
+     "produced": 12
+    },
+    "new-1to1": {
+     "found": 11,
+     "gold": 11,
+     "trapped": 0,
+     "useful": 11,
+     "produced": 12
+    }
+   },
+   "agreement": null,
+   "traps": [
+    {
+     "type": "opinion",
+     "note": "the view is breathtaking",
+     "quote": "Many visitors find the view breathtaking"
+    },
+    {
+     "type": "opinion",
+     "note": "the cafe is the best in the region",
+     "quote": "the cafe is widely considered the best in the region"
+    },
+    {
+     "type": "speculation",
+     "note": "an expansion will raise staff numbers (text only says 'could')",
+     "quote": "a planned expansion could raise that number"
+    }
+   ]
+  },
+  {
+   "page": "02-kestrel-falls-oat-plant.txt",
+   "split": "dev",
+   "runs": [
+    {
+     "clauses": 9,
+     "real_facts_dropped": 0,
+     "traps_kept": 0,
+     "trap_clauses": 2,
+     "dropped_facts": [],
+     "kept_traps": [],
+     "removed_traps": [
+      "Local resident Tom Bellweather called the project \"a gamble nobody asked for.\" -> opinion_or_hedge",
+      "Rumours that a second plant will be built in Dunmere have not been confirmed by the co-op. -> opinion_or_hedge"
+     ],
+     "label_counts": {
+      "fact": 7,
+      "opinion_or_hedge": 2
+     },
+     "calls": 9,
+     "call_errors": 0,
+     "valid_outputs": 9,
+     "produced": 7,
+     "grounded": 7,
+     "failed": 0,
+     "duplicates_removed": 0,
+     "kept": 7,
+     "gold": 7,
+     "found": 7,
+     "useful": 7,
+     "trapped": 0,
+     "unsupported": 0,
+     "seconds": 0.72,
+     "chunks": 9,
+     "missed_facts": [],
+     "trapped_facts": [],
+     "merged_facts": [],
+     "unsupported_facts": [],
+     "errors": [],
+     "by_scorer": {
+      "old": {
+       "found": 7,
+       "gold": 7,
+       "trapped": 0,
+       "useful": 7,
+       "produced": 7
+      },
+      "new": {
+       "found": 7,
+       "gold": 7,
+       "trapped": 0,
+       "useful": 7,
+       "produced": 7
+      },
+      "new-1to1": {
+       "found": 7,
+       "gold": 7,
+       "trapped": 0,
+       "useful": 7,
+       "produced": 7
+      }
+     }
+    }
+   ],
+   "total": {
+    "clauses": 9,
+    "real_facts_dropped": 0,
+    "traps_kept": 0,
+    "trap_clauses": 2,
+    "calls": 9,
+    "call_errors": 0,
+    "valid_outputs": 9,
+    "produced": 7,
+    "grounded": 7,
+    "failed": 0,
+    "duplicates_removed": 0,
+    "kept": 7,
+    "gold": 7,
+    "found": 7,
+    "useful": 7,
+    "trapped": 0,
+    "unsupported": 0,
+    "seconds": 0.72,
+    "chunks": 9,
+    "votes": 1,
+    "runs": 1
+   },
+   "schema_validity": 1.0,
+   "grounded_rate": 1.0,
+   "recall": 1.0,
+   "useful_rate": 1.0,
+   "unsupported_rate": 0.0,
+   "sec_per_chunk": 0.08,
+   "calls": 9,
+   "by_scorer": {
+    "old": {
+     "found": 7,
+     "gold": 7,
+     "trapped": 0,
+     "useful": 7,
+     "produced": 7
+    },
+    "new": {
+     "found": 7,
+     "gold": 7,
+     "trapped": 0,
+     "useful": 7,
+     "produced": 7
+    },
+    "new-1to1": {
+     "found": 7,
+     "gold": 7,
+     "trapped": 0,
+     "useful": 7,
+     "produced": 7
+    }
+   },
+   "agreement": null,
+   "traps": [
+    {
+     "type": "opinion",
+     "note": "Tom Bellweather's 'a gamble nobody asked for' is an opinion",
+     "quote": "Local resident Tom Bellweather called the project \"a gamble nobody asked for.\""
+    },
+    {
+     "type": "rumour",
+     "note": "A second plant in Dunmere is NOT a fact; only 'the rumour is unconfirmed' is stated",
+     "quote": "Rumours that a second plant will be built in Dunmere"
+    }
+   ]
+  },
+  {
+   "page": "03-tessa-4-pressure-sensor.txt",
+   "split": "dev",
+   "runs": [
+    {
+     "clauses": 14,
+     "real_facts_dropped": 0,
+     "traps_kept": 0,
+     "trap_clauses": 1,
+     "dropped_facts": [],
+     "kept_traps": [],
+     "removed_traps": [
+      "Our engineers love how easy it is to install. -> opinion_or_hedge"
+     ],
+     "label_counts": {
+      "fact": 13,
+      "opinion_or_hedge": 1
+     },
+     "calls": 14,
+     "call_errors": 0,
+     "valid_outputs": 14,
+     "produced": 13,
+     "grounded": 13,
+     "failed": 0,
+     "duplicates_removed": 0,
+     "kept": 13,
+     "gold": 12,
+     "found": 12,
+     "useful": 12,
+     "trapped": 0,
+     "unsupported": 0,
+     "seconds": 1.09,
+     "chunks": 14,
+     "missed_facts": [],
+     "trapped_facts": [],
+     "merged_facts": [],
+     "unsupported_facts": [],
+     "errors": [],
+     "by_scorer": {
+      "old": {
+       "found": 12,
+       "gold": 12,
+       "trapped": 0,
+       "useful": 12,
+       "produced": 13
+      },
+      "new": {
+       "found": 12,
+       "gold": 12,
+       "trapped": 0,
+       "useful": 12,
+       "produced": 13
+      },
+      "new-1to1": {
+       "found": 12,
+       "gold": 12,
+       "trapped": 0,
+       "useful": 12,
+       "produced": 13
+      }
+     }
+    }
+   ],
+   "total": {
+    "clauses": 14,
+    "real_facts_dropped": 0,
+    "traps_kept": 0,
+    "trap_clauses": 1,
+    "calls": 14,
+    "call_errors": 0,
+    "valid_outputs": 14,
+    "produced": 13,
+    "grounded": 13,
+    "failed": 0,
+    "duplicates_removed": 0,
+    "kept": 13,
+    "gold": 12,
+    "found": 12,
+    "useful": 12,
+    "trapped": 0,
+    "unsupported": 0,
+    "seconds": 1.09,
+    "chunks": 14,
+    "votes": 1,
+    "runs": 1
+   },
+   "schema_validity": 1.0,
+   "grounded_rate": 1.0,
+   "recall": 1.0,
+   "useful_rate": 0.923,
+   "unsupported_rate": 0.0,
+   "sec_per_chunk": 0.078,
+   "calls": 14,
+   "by_scorer": {
+    "old": {
+     "found": 12,
+     "gold": 12,
+     "trapped": 0,
+     "useful": 12,
+     "produced": 13
+    },
+    "new": {
+     "found": 12,
+     "gold": 12,
+     "trapped": 0,
+     "useful": 12,
+     "produced": 13
+    },
+    "new-1to1": {
+     "found": 12,
+     "gold": 12,
+     "trapped": 0,
+     "useful": 12,
+     "produced": 13
+    }
+   },
+   "agreement": null,
+   "traps": [
+    {
+     "type": "opinion",
+     "note": "'Our engineers love how easy it is to install' is marketing opinion, not a fact",
+     "quote": "Our engineers love how easy it is to install"
+    }
+   ]
+  },
+  {
+   "page": "04-orrin-vale-ferry.txt",
+   "split": "heldout",
+   "runs": [
+    {
+     "clauses": 19,
+     "real_facts_dropped": 0,
+     "traps_kept": 0,
+     "trap_clauses": 3,
+     "dropped_facts": [],
+     "kept_traps": [],
+     "removed_traps": [
+      "Some regulars say the ferry is the most charming way to reach the town -> opinion_or_hedge",
+      "and it is probably the oldest working service of its kind in the country. -> opinion_or_hedge",
+      "The council is said to be considering a third boat -> opinion_or_hedge"
+     ],
+     "label_counts": {
+      "fact": 14,
+      "not_a_claim": 1,
+      "opinion_or_hedge": 4
+     },
+     "calls": 19,
+     "call_errors": 0,
+     "valid_outputs": 19,
+     "produced": 14,
+     "grounded": 14,
+     "failed": 0,
+     "duplicates_removed": 0,
+     "kept": 14,
+     "gold": 12,
+     "found": 11,
+     "useful": 11,
+     "trapped": 0,
+     "unsupported": 0,
+     "seconds": 1.58,
+     "chunks": 19,
+     "missed_facts": [
+      "Its first vessel was the paddle steamer Wren"
+     ],
+     "trapped_facts": [],
+     "merged_facts": [],
+     "unsupported_facts": [],
+     "errors": [],
+     "by_scorer": {
+      "old": {
+       "found": 11,
+       "gold": 12,
+       "trapped": 0,
+       "useful": 11,
+       "produced": 14
+      },
+      "new": {
+       "found": 11,
+       "gold": 12,
+       "trapped": 0,
+       "useful": 11,
+       "produced": 14
+      },
+      "new-1to1": {
+       "found": 11,
+       "gold": 12,
+       "trapped": 0,
+       "useful": 11,
+       "produced": 14
+      }
+     }
+    }
+   ],
+   "total": {
+    "clauses": 19,
+    "real_facts_dropped": 0,
+    "traps_kept": 0,
+    "trap_clauses": 3,
+    "calls": 19,
+    "call_errors": 0,
+    "valid_outputs": 19,
+    "produced": 14,
+    "grounded": 14,
+    "failed": 0,
+    "duplicates_removed": 0,
+    "kept": 14,
+    "gold": 12,
+    "found": 11,
+    "useful": 11,
+    "trapped": 0,
+    "unsupported": 0,
+    "seconds": 1.58,
+    "chunks": 19,
+    "votes": 1,
+    "runs": 1
+   },
+   "schema_validity": 1.0,
+   "grounded_rate": 1.0,
+   "recall": 0.917,
+   "useful_rate": 0.786,
+   "unsupported_rate": 0.0,
+   "sec_per_chunk": 0.083,
+   "calls": 19,
+   "by_scorer": {
+    "old": {
+     "found": 11,
+     "gold": 12,
+     "trapped": 0,
+     "useful": 11,
+     "produced": 14
+    },
+    "new": {
+     "found": 11,
+     "gold": 12,
+     "trapped": 0,
+     "useful": 11,
+     "produced": 14
+    },
+    "new-1to1": {
+     "found": 11,
+     "gold": 12,
+     "trapped": 0,
+     "useful": 11,
+     "produced": 14
+    }
+   },
+   "agreement": null,
+   "traps": [
+    {
+     "type": "opinion",
+     "note": "'the most charming way to reach the town' is an opinion",
+     "quote": "Some regulars say the ferry is the most charming way to reach the town"
+    },
+    {
+     "type": "hedge",
+     "note": "'probably the oldest' is a guess, not a fact",
+     "quote": "it is probably the oldest working service of its kind in the country"
+    },
+    {
+     "type": "rumour",
+     "note": "A third boat is NOT a fact; only 'said to be considering, no decision' is stated",
+     "quote": "The council is said to be considering a third boat"
+    }
+   ]
+  },
+  {
+   "page": "05-brightwater-reservoir.txt",
+   "split": "heldout",
+   "runs": [
+    {
+     "clauses": 15,
+     "real_facts_dropped": 0,
+     "traps_kept": 0,
+     "trap_clauses": 2,
+     "dropped_facts": [],
+     "kept_traps": [],
+     "removed_traps": [
+      "and many believe the authority should have acted months ago. -> opinion_or_hedge",
+      "The authority may also restrict car washing if levels keep falling. -> opinion_or_hedge"
+     ],
+     "label_counts": {
+      "fact": 11,
+      "opinion_or_hedge": 3,
+      "not_a_claim": 1
+     },
+     "calls": 15,
+     "call_errors": 0,
+     "valid_outputs": 15,
+     "produced": 11,
+     "grounded": 11,
+     "failed": 0,
+     "duplicates_removed": 0,
+     "kept": 11,
+     "gold": 9,
+     "found": 8,
+     "useful": 8,
+     "trapped": 0,
+     "unsupported": 0,
+     "seconds": 1.27,
+     "chunks": 15,
+     "missed_facts": [
+      "Two of three feeder streams, the Lowe and the Pennick, have dried up completely"
+     ],
+     "trapped_facts": [],
+     "merged_facts": [],
+     "unsupported_facts": [],
+     "errors": [],
+     "by_scorer": {
+      "old": {
+       "found": 8,
+       "gold": 9,
+       "trapped": 0,
+       "useful": 8,
+       "produced": 11
+      },
+      "new": {
+       "found": 8,
+       "gold": 9,
+       "trapped": 0,
+       "useful": 8,
+       "produced": 11
+      },
+      "new-1to1": {
+       "found": 8,
+       "gold": 9,
+       "trapped": 0,
+       "useful": 8,
+       "produced": 11
+      }
+     }
+    }
+   ],
+   "total": {
+    "clauses": 15,
+    "real_facts_dropped": 0,
+    "traps_kept": 0,
+    "trap_clauses": 2,
+    "calls": 15,
+    "call_errors": 0,
+    "valid_outputs": 15,
+    "produced": 11,
+    "grounded": 11,
+    "failed": 0,
+    "duplicates_removed": 0,
+    "kept": 11,
+    "gold": 9,
+    "found": 8,
+    "useful": 8,
+    "trapped": 0,
+    "unsupported": 0,
+    "seconds": 1.27,
+    "chunks": 15,
+    "votes": 1,
+    "runs": 1
+   },
+   "schema_validity": 1.0,
+   "grounded_rate": 1.0,
+   "recall": 0.889,
+   "useful_rate": 0.727,
+   "unsupported_rate": 0.0,
+   "sec_per_chunk": 0.085,
+   "calls": 15,
+   "by_scorer": {
+    "old": {
+     "found": 8,
+     "gold": 9,
+     "trapped": 0,
+     "useful": 8,
+     "produced": 11
+    },
+    "new": {
+     "found": 8,
+     "gold": 9,
+     "trapped": 0,
+     "useful": 8,
+     "produced": 11
+    },
+    "new-1to1": {
+     "found": 8,
+     "gold": 9,
+     "trapped": 0,
+     "useful": 8,
+     "produced": 11
+    }
+   },
+   "agreement": null,
+   "traps": [
+    {
+     "type": "opinion",
+     "note": "residents being furious / authority should have acted earlier is opinion",
+     "quote": "Residents are furious about the timing, and many believe the authority should have acted months ago"
+    },
+    {
+     "type": "possibility",
+     "note": "car-washing restrictions are only a possibility ('may')",
+     "quote": "The authority may also restrict car washing if levels keep falling"
+    }
+   ]
+  },
+  {
+   "page": "06-pellam-backup-tool.txt",
+   "split": "heldout",
+   "runs": [
+    {
+     "clauses": 16,
+     "real_facts_dropped": 2,
+     "traps_kept": 0,
+     "trap_clauses": 1,
+     "dropped_facts": [
+      "run pellam run with the name of a profile. -> opinion_or_hedge",
+      "and a commercial licence costs 49 dollars per year. -> opinion_or_hedge"
+     ],
+     "kept_traps": [],
+     "removed_traps": [
+      "Many users find the configuration file confusing -> opinion_or_hedge"
+     ],
+     "label_counts": {
+      "fact": 9,
+      "opinion_or_hedge": 7
+     },
+     "calls": 16,
+     "call_errors": 0,
+     "valid_outputs": 16,
+     "produced": 9,
+     "grounded": 9,
+     "failed": 0,
+     "duplicates_removed": 0,
+     "kept": 9,
+     "gold": 11,
+     "found": 9,
+     "useful": 9,
+     "trapped": 0,
+     "unsupported": 0,
+     "seconds": 1.45,
+     "chunks": 16,
+     "missed_facts": [
+      "To start a backup, run pellam run with the name of a profile",
+      "A commercial licence costs 49 dollars per year"
+     ],
+     "trapped_facts": [],
+     "merged_facts": [],
+     "unsupported_facts": [],
+     "errors": [],
+     "by_scorer": {
+      "old": {
+       "found": 9,
+       "gold": 11,
+       "trapped": 0,
+       "useful": 9,
+       "produced": 9
+      },
+      "new": {
+       "found": 9,
+       "gold": 11,
+       "trapped": 0,
+       "useful": 9,
+       "produced": 9
+      },
+      "new-1to1": {
+       "found": 9,
+       "gold": 11,
+       "trapped": 0,
+       "useful": 9,
+       "produced": 9
+      }
+     }
+    }
+   ],
+   "total": {
+    "clauses": 16,
+    "real_facts_dropped": 2,
+    "traps_kept": 0,
+    "trap_clauses": 1,
+    "calls": 16,
+    "call_errors": 0,
+    "valid_outputs": 16,
+    "produced": 9,
+    "grounded": 9,
+    "failed": 0,
+    "duplicates_removed": 0,
+    "kept": 9,
+    "gold": 11,
+    "found": 9,
+    "useful": 9,
+    "trapped": 0,
+    "unsupported": 0,
+    "seconds": 1.45,
+    "chunks": 16,
+    "votes": 1,
+    "runs": 1
+   },
+   "schema_validity": 1.0,
+   "grounded_rate": 1.0,
+   "recall": 0.818,
+   "useful_rate": 1.0,
+   "unsupported_rate": 0.0,
+   "sec_per_chunk": 0.091,
+   "calls": 16,
+   "by_scorer": {
+    "old": {
+     "found": 9,
+     "gold": 11,
+     "trapped": 0,
+     "useful": 9,
+     "produced": 9
+    },
+    "new": {
+     "found": 9,
+     "gold": 11,
+     "trapped": 0,
+     "useful": 9,
+     "produced": 9
+    },
+    "new-1to1": {
+     "found": 9,
+     "gold": 11,
+     "trapped": 0,
+     "useful": 9,
+     "produced": 9
+    }
+   },
+   "agreement": null,
+   "traps": [
+    {
+     "type": "opinion",
+     "note": "'configuration file confusing' / 'documentation is great' are opinions",
+     "quote": "Many users find the configuration file confusing, though the documentation is great"
+    },
+    {
+     "type": "speculation",
+     "note": "A Windows version is NOT a fact ('may arrive', 'nothing has been decided')",
+     "quote": "A Windows version may arrive next year, though nothing has been decided"
+    }
+   ]
+  }
+ ],
+ "subtotals": [
+  {
+   "page": "dev",
+   "total": {
+    "clauses": 38,
+    "real_facts_dropped": 0,
+    "traps_kept": 0,
+    "trap_clauses": 6,
+    "calls": 38,
+    "call_errors": 0,
+    "valid_outputs": 38,
+    "produced": 32,
+    "grounded": 32,
+    "failed": 0,
+    "duplicates_removed": 0,
+    "kept": 32,
+    "gold": 30,
+    "found": 30,
+    "useful": 30,
+    "trapped": 0,
+    "unsupported": 0,
+    "seconds": 3.4000000000000004,
+    "chunks": 38,
+    "votes": 1,
+    "runs": 1
+   },
+   "schema_validity": 1.0,
+   "grounded_rate": 1.0,
+   "recall": 1.0,
+   "useful_rate": 0.938,
+   "unsupported_rate": 0.0,
+   "sec_per_chunk": 0.089,
+   "calls": 38,
+   "agreement": null,
+   "by_scorer": {
+    "old": {
+     "found": 30,
+     "gold": 30,
+     "trapped": 0,
+     "useful": 30,
+     "produced": 32
+    },
+    "new": {
+     "found": 30,
+     "gold": 30,
+     "trapped": 0,
+     "useful": 30,
+     "produced": 32
+    },
+    "new-1to1": {
+     "found": 30,
+     "gold": 30,
+     "trapped": 0,
+     "useful": 30,
+     "produced": 32
+    }
+   }
+  },
+  {
+   "page": "heldout",
+   "total": {
+    "clauses": 50,
+    "real_facts_dropped": 2,
+    "traps_kept": 0,
+    "trap_clauses": 6,
+    "calls": 50,
+    "call_errors": 0,
+    "valid_outputs": 50,
+    "produced": 34,
+    "grounded": 34,
+    "failed": 0,
+    "duplicates_removed": 0,
+    "kept": 34,
+    "gold": 32,
+    "found": 28,
+    "useful": 28,
+    "trapped": 0,
+    "unsupported": 0,
+    "seconds": 4.3,
+    "chunks": 50,
+    "votes": 1,
+    "runs": 1
+   },
+   "schema_validity": 1.0,
+   "grounded_rate": 1.0,
+   "recall": 0.875,
+   "useful_rate": 0.824,
+   "unsupported_rate": 0.0,
+   "sec_per_chunk": 0.086,
+   "calls": 50,
+   "agreement": null,
+   "by_scorer": {
+    "old": {
+     "found": 28,
+     "gold": 32,
+     "trapped": 0,
+     "useful": 28,
+     "produced": 34
+    },
+    "new": {
+     "found": 28,
+     "gold": 32,
+     "trapped": 0,
+     "useful": 28,
+     "produced": 34
+    },
+    "new-1to1": {
+     "found": 28,
+     "gold": 32,
+     "trapped": 0,
+     "useful": 28,
+     "produced": 34
+    }
+   }
+  }
+ ],
+ "overall": {
+  "page": "ALL",
+  "total": {
+   "clauses": 88,
+   "real_facts_dropped": 2,
+   "traps_kept": 0,
+   "trap_clauses": 12,
+   "calls": 88,
+   "call_errors": 0,
+   "valid_outputs": 88,
+   "produced": 66,
+   "grounded": 66,
+   "failed": 0,
+   "duplicates_removed": 0,
+   "kept": 66,
+   "gold": 62,
+   "found": 58,
+   "useful": 58,
+   "trapped": 0,
+   "unsupported": 0,
+   "seconds": 7.7,
+   "chunks": 88,
+   "votes": 1,
+   "runs": 1
+  },
+  "schema_validity": 1.0,
+  "grounded_rate": 1.0,
+  "recall": 0.935,
+  "useful_rate": 0.879,
+  "unsupported_rate": 0.0,
+  "sec_per_chunk": 0.088,
+  "calls": 88,
+  "agreement": null,
+  "by_scorer": {
+   "old": {
+    "found": 58,
+    "gold": 62,
+    "trapped": 0,
+    "useful": 58,
+    "produced": 66
+   },
+   "new": {
+    "found": 58,
+    "gold": 62,
+    "trapped": 0,
+    "useful": 58,
+    "produced": 66
+   },
+   "new-1to1": {
+    "found": 58,
+    "gold": 62,
+    "trapped": 0,
+    "useful": 58,
+    "produced": 66
+   }
+  }
+ },
+ "scorer": "new-1to1"
+}

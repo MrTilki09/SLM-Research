@@ -1,0 +1,8 @@
+{
+  "type": "object",
+  "properties": {
+    "label": {"type": "string", "enum": ["fact", "opinion_or_hedge", "not_a_claim"]}
+  },
+  "required": ["label"],
+  "additionalProperties": false
+}

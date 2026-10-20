@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>slmresearch eval</title>
+<style>
+  :root {
+    --bg: #f6f6f3; --panel: #ffffff; --ink: #1c1c1a; --muted: #6a6a64; --line: #dfdfd8;
+    --soft: #f1f1ec; --accent: #2b5fd9; --accent-ink: #ffffff;
+    --ok: #1f7a3a; --okbg: #e3f3e6; --bad: #b3261e; --badbg: #fbe7e5; --warn: #8a5a00; --warnbg: #fff3d6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161614; --panel: #1f1f1c; --ink: #ecece6; --muted: #a2a29a; --line: #34342f;
+      --soft: #262622; --accent: #6f95f0; --accent-ink: #0d1424;
+      --ok: #7fd497; --okbg: #1d3324; --bad: #f2948d; --badbg: #3a1f1d; --warn: #f0c46a; --warnbg: #3a2f17;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  header { padding: 14px 20px; background: var(--panel); border-bottom: 1px solid var(--line); display: flex; gap: 12px; align-items: baseline; flex-wrap: wrap; }
+  header h1 { margin: 0; font-size: 17px; }
+  header span { color: var(--muted); font-size: 13px; }
+  main { display: grid; grid-template-columns: 320px minmax(0, 1fr); gap: 16px; padding: 16px 20px; align-items: start; }
+  @media (max-width: 860px) { main { grid-template-columns: 1fr; padding: 12px 16px; } }
+  section { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 14px; margin-bottom: 16px; }
+  h2 { font-size: 14px; margin: 0 0 10px; }
+  h3 { font-size: 14px; margin: 0 0 6px; }
+  label { display: block; font-size: 12px; color: var(--muted); margin: 10px 0 3px; }
+  input, select { width: 100%; font: inherit; padding: 6px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); color: var(--ink); }
+  .row { display: flex; gap: 8px; } .row > div { flex: 1; min-width: 0; }
+  .modes { display: flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+  .modes button { flex: 1; border: 0; border-radius: 0; background: var(--panel); color: var(--ink); padding: 7px 4px; font-size: 13px; }
+  .modes button + button { border-left: 1px solid var(--line); }
+  .modes button.on { background: var(--accent); color: var(--accent-ink); }
+  .hint { font-size: 12px; color: var(--muted); margin-top: 4px; }
+  button { font: inherit; padding: 7px 14px; border-radius: 6px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; }
+  button.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); width: 100%; margin-top: 14px; font-weight: 600; }
+  button:disabled { opacity: .55; cursor: default; }
+  #status { font-size: 13px; margin-top: 8px; color: var(--muted); min-height: 1.2em; }
+  #status.err { color: var(--bad); }
+  .runs { max-height: 320px; overflow: auto; margin: 0 -4px; }
+  .runitem { display: block; width: 100%; text-align: left; border: 0; border-radius: 6px; padding: 7px 8px; background: none; font-size: 13px; }
+  .runitem:hover, .runitem.on { background: var(--soft); }
+  .runitem b { font-weight: 600; }
+  .runitem small { display: block; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .tablewrap { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: 13px; font-variant-numeric: tabular-nums; }
+  th, td { padding: 6px 8px; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; }
+  th:first-child, td:first-child, th:nth-child(2), td:nth-child(2) { text-align: left; }
+  th { color: var(--muted); font-weight: 600; font-size: 12px; }
+  tr.sub td { background: var(--soft); font-weight: 600; }
+  .stats { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+  .stat { border: 1px solid var(--line); border-radius: 6px; padding: 8px 12px; min-width: 110px; }
+  .stat b { display: block; font-size: 20px; font-variant-numeric: tabular-nums; }
+  .stat span { font-size: 12px; color: var(--muted); }
+  .settingsline { font-size: 12px; color: var(--muted); margin-bottom: 10px; word-break: break-word; }
+  .page { border-top: 1px solid var(--line); padding-top: 12px; margin-top: 12px; }
+  .tag { font-size: 11px; font-weight: 600; padding: 1px 6px; border-radius: 4px; margin-left: 6px; vertical-align: 1px; }
+  .dev { background: var(--soft); color: var(--muted); } .heldout { background: var(--warnbg); color: var(--warn); }
+  ul { margin: 4px 0 10px; padding-left: 18px; } li { margin: 2px 0; font-size: 14px; }
+  .k-missed { color: var(--bad); } .k-trapped { color: var(--warn); } .k-merged { color: var(--accent); } .k-unsupp { color: var(--bad); }
+  .k { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .03em; margin-top: 8px; }
+  details summary { cursor: pointer; font-size: 13px; color: var(--muted); }
+  pre { white-space: pre-wrap; word-break: break-word; font: 12px/1.45 ui-monospace, Consolas, monospace; background: var(--soft); padding: 10px; border-radius: 6px; }
+  .empty { color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<header><h1>slmresearch eval</h1><span id="modelline"></span></header>
+<main>
+  <div>
+    <section>
+      <h2>Settings</h2>
+      <label for="job">Job</label>
+      <select id="job"></select>
+      <label for="model">Model (LM Studio)</label>
+      <select id="model"></select>
+      <div class="hint" id="modelhint"></div>
+
+      <label>Chunking</label>
+      <div class="modes" id="modes">
+        <button data-mode="whole">Whole page</button>
+        <button data-mode="words">Words</button>
+        <button data-mode="sentences">Sentences</button>
+      </div>
+
+      <div id="f-words">
+        <div class="row">
+          <div><label for="w_size">Chunk size (words)</label><input id="w_size" type="number" min="1"></div>
+          <div><label for="w_overlap">Overlap (words)</label><input id="w_overlap" type="number" min="0"></div>
+        </div>
+      </div>
+      <div id="f-sentences">
+        <label for="s_per">Sentences per chunk</label>
+        <input id="s_per" type="number" min="0">
+        <div class="hint">0 = pack whole sentences up to the word limit. 1 = one call per sentence.</div>
+        <div class="row">
+          <div><label for="s_size">Word limit (when packing)</label><input id="s_size" type="number" min="1"></div>
+          <div><label for="s_overlap">Overlap (sentences)</label><input id="s_overlap" type="number" min="0"></div>
+        </div>
+      </div>
+
+      <div class="row">
+        <div><label for="votes">Votes</label><input id="votes" type="number" min="1" max="9"></div>
+        <div><label for="runs">Runs</label><input id="runs" type="number" min="1" max="10" value="1"></div>
+      </div>
+      <div class="row">
+        <div><label for="threshold">Match threshold</label><input id="threshold" type="number" min="0" max="1" step="0.05"></div>
+        <div><label for="scorer">Scorer</label>
+          <select id="scorer"><option value="new-1to1">new-1to1 (round 3)</option><option value="new">new (round 2)</option><option value="old">old (round 1)</option></select></div>
+      </div>
+      <label for="question">Question (optional)</label>
+      <input id="question" type="text">
+      <div class="hint">Settings apply to this run only; config.yaml is not changed. Prompt and temperature come from the job folder.</div>
+
+      <button class="primary" id="run">Run eval</button>
+      <div id="status"></div>
+    </section>
+
+    <section>
+      <h2>Past runs</h2>
+      <div class="runs" id="runlist"></div>
+    </section>
+  </div>
+
+  <div>
+    <section id="report"><p class="empty">Run an eval, or pick a past run on the left.</p></section>
+  </div>
+</main>
+
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+let mode = "words", current = null, busy = false;
+
+async function api(path, body) {
+  const r = await fetch(path, body ? {method: "POST", headers: {"Content-Type": "application/json"},
+                                      body: JSON.stringify(body)} : {});
+  const data = await r.json();
+  if (!r.ok) throw new Error(data.error || r.statusText);
+  return data;
+}
+
+function setMode(m) {
+  mode = m;
+  for (const b of $("modes").children) b.classList.toggle("on", b.dataset.mode === m);
+  $("f-words").hidden = m !== "words";
+  $("f-sentences").hidden = m !== "sentences";
+}
+$("modes").onclick = e => { if (e.target.dataset.mode) setMode(e.target.dataset.mode); };
+
+function readSettings() {
+  const n = id => Number($(id).value);
+  const s = {model: $("model").value, votes: n("votes"), match_threshold: n("threshold"),
+             no_chunking: mode === "whole", chunk_mode: mode === "sentences" ? "sentences" : "words"};
+  if (mode === "words") Object.assign(s, {chunk_size: n("w_size"), chunk_overlap: n("w_overlap")});
+  if (mode === "sentences") Object.assign(s, {chunk_size: n("s_size"), sentences_per_chunk: n("s_per"),
+                                              sentence_overlap: n("s_overlap")});
+  return s;
+}
+
+function describe(s) {
+  if (!s) return "";
+  if (s.chunk_mode === "clauses") return s.baseline ? "clauses, no model (every clause a fact)" : "clauses, label job";
+  if (s.no_chunking) return "whole page";
+  if (s.chunk_mode === "sentences")
+    return s.sentences_per_chunk ? `sentences, ${s.sentences_per_chunk} per call` : `sentences ≤ ${s.chunk_size} words`;
+  return `words ${s.chunk_size}/${s.chunk_overlap}`;
+}
+
+async function init() {
+  const st = await api("/api/state");
+  const d = st.defaults;
+  for (const j of st.jobs) $("job").add(new Option(j, j));
+  const models = st.models.includes(d.model) ? st.models : [d.model, ...st.models];
+  for (const m of models) $("model").add(new Option(m, m));
+  $("model").value = d.model;
+  $("modelhint").textContent = st.models_error ? "LM Studio not reachable: " + st.models_error : "";
+  $("modelline").textContent = st.models_error ? "LM Studio not reachable" : `LM Studio: ${st.models.length} model(s)`;
+  $("w_size").value = d.chunk_size; $("w_overlap").value = d.chunk_overlap;
+  $("s_size").value = d.chunk_size; $("s_per").value = d.sentences_per_chunk; $("s_overlap").value = d.sentence_overlap;
+  $("votes").value = d.votes; $("threshold").value = d.match_threshold;
+  setMode(d.no_chunking ? "whole" : d.chunk_mode);
+  renderRuns(st.runs);
+}
+
+function renderRuns(runs) {
+  $("runlist").innerHTML = runs.length ? runs.map(r => `
+    <button class="runitem${current === r.name ? " on" : ""}" data-name="${esc(r.name)}">
+      <b>${esc(r.name.replace("T", " ").replace(/-(\d\d)-(\d\d)(-\d+)?$/, ":$1:$2$3"))}</b>
+      <small>${esc(describe(r.settings))} · ${r.found ?? "-"}/${r.gold ?? "-"} found (${r.recall ?? "-"})${r.settings?.replay ? " · replay" : ""}${r.settings?.scorer === "old" ? " · old scorer" : ""}</small>
+    </button>`).join("") : '<p class="empty">No runs with a report yet.</p>';
+}
+$("runlist").onclick = async e => {
+  const b = e.target.closest(".runitem");
+  if (!b || busy) return;
+  try { show(await api("/api/run?name=" + encodeURIComponent(b.dataset.name))); }
+  catch (err) { status("error: " + err.message, true); }
+};
+
+function status(text, err = false) { $("status").textContent = text; $("status").className = err ? "err" : ""; }
+
+$("run").onclick = async () => {
+  busy = true; $("run").disabled = true;
+  const t0 = Date.now();
+  const timer = setInterval(() => status(`running… ${Math.round((Date.now() - t0) / 1000)} s`), 500);
+  status("running… 0 s");
+  try {
+    const res = await api("/api/eval", {job: $("job").value, settings: readSettings(), runs: Number($("runs").value),
+                                       scorer: $("scorer").value, question: $("question").value});
+    clearInterval(timer);
+    status(`done in ${Math.round((Date.now() - t0) / 1000)} s · ${res.name}`);
+    show(res);
+    renderRuns(await api("/api/runs"));
+  } catch (err) { clearInterval(timer); status("error: " + err.message, true); }
+  finally { busy = false; $("run").disabled = false; }
+};
+
+const per = (t, k) => +(t[k] / t.runs).toFixed(2);
+const cols = [["page", r => esc(r.page)], ["split", r => r.split ? `<span class="tag ${esc(r.split)}">${esc(r.split)}</span>` : ""],
+  ["chunks", r => per(r.total, "chunks")], ["calls", r => r.calls], ["errors", r => r.total.call_errors],
+  ["valid", r => r.schema_validity ?? "-"], ["produced", r => per(r.total, "produced")],
+  ["grounded", r => r.grounded_rate ?? "-"], ["failed", r => per(r.total, "failed")],
+  ["found", r => `${per(r.total, "found")}/${per(r.total, "gold")}`], ["recall", r => r.recall ?? "-"],
+  ["useful", r => r.useful_rate ?? "-"], ["trapped", r => per(r.total, "trapped")],
+  ["unsupp", r => r.unsupported_rate ?? "-"], ["agree", r => r.agreement ?? "-"], ["s/chunk", r => r.sec_per_chunk ?? "-"]];
+
+function list(cls, title, items) {
+  return `<div class="k ${cls}">${title} (${items.length})</div>` +
+    (items.length ? `<ul>${items.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : '<div class="hint">none</div>');
+}
+
+function show(res) {
+  current = res.name;
+  for (const b of document.querySelectorAll(".runitem")) b.classList.toggle("on", b.dataset.name === current);
+  const rep = res.report, s = rep.settings || {}, all = rep.overall, t = all.total;
+  const subs = rep.subtotals || [];
+  const stat = (v, l) => `<div class="stat"><b>${v}</b><span>${l}</span></div>`;
+  let h = `<h2>Run ${esc(res.name)}</h2>
+    <div class="settingsline">${esc(describe(s))} · model ${esc(s.model)} · votes ${esc(s.votes)} · runs ${esc(s.runs)} · threshold ${esc(s.match_threshold)} · scorer ${esc(s.scorer || "new")}${s.replay ? " · replay of " + esc(s.replay) : ""}</div>
+    <div class="stats">
+      ${stat(`${per(t, "found")}/${per(t, "gold")}`, `found · recall ${all.recall}`)}
+      ${subs.map(x => stat(x.recall ?? "-", `${esc(x.page)} recall (${per(x.total, "found")}/${per(x.total, "gold")})`)).join("")}
+      ${stat(per(t, "trapped"), "trapped")}
+      ${stat(all.useful_rate ?? "-", "useful rate")}
+      ${stat(all.grounded_rate ?? "-", "grounded")}
+      ${stat(t.call_errors, "call errors")}
+    </div>
+    <div class="tablewrap"><table><thead><tr>${cols.map(c => `<th>${c[0]}</th>`).join("")}</tr></thead><tbody>
+    ${rep.pages.map(r => `<tr>${cols.map(c => `<td>${c[1](r)}</td>`).join("")}</tr>`).join("")}
+    ${[...subs, {...all, page: "ALL"}].map(r => `<tr class="sub">${cols.map(c => `<td>${c[0] === "split" ? "" : c[1](r)}</td>`).join("")}</tr>`).join("")}
+    </tbody></table></div>`;
+  for (const p of rep.pages) {
+    h += `<div class="page"><h3>${esc(p.page)}<span class="tag ${esc(p.split)}">${esc(p.split)}</span></h3>`;
+    p.runs.forEach((r, i) => {
+      if (p.runs.length > 1) h += `<div class="hint">run ${i + 1}</div>`;
+      if (r.errors.length) h += list("k-missed", "Errors", r.errors);
+      if (r.dropped_facts) h += list("k-missed", "Real facts dropped by the labeller", r.dropped_facts) +
+        list("k-trapped", "Traps kept (labelled fact)", r.kept_traps) + list("k-merged", "Traps removed", r.removed_traps);
+      h += list("k-missed", "Missed key facts", r.missed_facts) + list("k-trapped", "Fell for a trap", r.trapped_facts) +
+           list("k-merged", "One fact, several key facts", r.merged_facts) + list("k-unsupp", "Unsupported", r.unsupported_facts);
+    });
+    if (p.traps?.length) h += `<details><summary>Traps in this page (${p.traps.length})</summary><ul>${p.traps.map(x => `<li><b>${esc(x.type)}</b>: ${esc(x.note)}</li>`).join("")}</ul></details>`;
+    h += "</div>";
+  }
+  h += `<div class="page"><details><summary>report.md</summary><pre>${esc(res.markdown)}</pre></details></div>`;
+  $("report").innerHTML = h;
+}
+
+init().catch(err => status("could not load: " + err.message, true));
+</script>
+</body>
+</html>

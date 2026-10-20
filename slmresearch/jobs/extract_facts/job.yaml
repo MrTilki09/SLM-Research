@@ -1,0 +1,9 @@
+name: extract_facts
+description: Pull short facts out of one chunk, each with a word-for-word quote that code checks.
+inputs: [chunk, question]
+prompt: prompt.md
+schema: schema.json
+checks: checks.py
+# Per-job model settings. Anything left out comes from config.yaml.
+model_settings:
+  temperature: 0

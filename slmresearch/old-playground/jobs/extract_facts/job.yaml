@@ -1,0 +1,15 @@
+{
+  "name": "extract_facts",
+  "description": "Pull short facts out of a chunk of text, each with a word-for-word quote that code checks against the chunk.",
+  "schema": "schema.json",
+  "prompt": "prompt.md",
+  "checks": "checks.py",
+  "defaults": {
+    "temperature": 0,
+    "chunk_size": 250,
+    "chunk_overlap": 30,
+    "no_chunking": false,
+    "votes": 1,
+    "match_threshold": 0.6
+  }
+}

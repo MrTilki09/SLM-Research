@@ -1,0 +1,1 @@
+{"version": "0.0.1", "configurations": [{"name": "slmresearch-page", "runtimeExecutable": "slmresearch/.venv/Scripts/python.exe", "runtimeArgs": ["-m", "slmresearch", "--config", "slmresearch/config.yaml", "serve"], "port": 8765}]}

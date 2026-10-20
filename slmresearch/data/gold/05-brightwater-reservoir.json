@@ -1,0 +1,54 @@
+{
+  "page": "05-brightwater-reservoir.txt",
+  "split": "heldout",
+  "facts": [
+    {
+      "claim": "The reservoir fell to 38 percent of capacity on Monday",
+      "quote": "fell to 38 percent of capacity on Monday"
+    },
+    {
+      "claim": "It is the lowest level since records began in 1952",
+      "quote": "its lowest level since records began in 1952"
+    },
+    {
+      "claim": "The Northern Water Authority announced a ban on garden hosepipes starting 1 August",
+      "quote": "The Northern Water Authority announced a ban on garden hosepipes starting 1 August"
+    },
+    {
+      "claim": "Fines are up to 500 pounds for households that break the ban",
+      "quote": "fines of up to 500 pounds for households that break it"
+    },
+    {
+      "claim": "Director Samir Haddad said the ban stays until the reservoir returns to 60 percent",
+      "quote": "the ban will stay in place until the reservoir returns to 60 percent"
+    },
+    {
+      "claim": "June rainfall in the catchment area was 41 millimetres",
+      "quote": "Rainfall in the catchment area was 41 millimetres in June"
+    },
+    {
+      "claim": "The ten-year June average is 78 millimetres",
+      "quote": "a ten-year average of 78 millimetres"
+    },
+    {
+      "claim": "Two of three feeder streams, the Lowe and the Pennick, have dried up completely",
+      "quote": "Two of the reservoir's three feeder streams, the Lowe and the Pennick, have dried up completely"
+    },
+    {
+      "claim": "The reservoir supplies drinking water to about 210,000 people",
+      "quote": "The reservoir supplies drinking water to about 210,000 people"
+    }
+  ],
+  "traps": [
+    {
+      "type": "opinion",
+      "note": "residents being furious / authority should have acted earlier is opinion",
+      "quote": "Residents are furious about the timing, and many believe the authority should have acted months ago"
+    },
+    {
+      "type": "possibility",
+      "note": "car-washing restrictions are only a possibility ('may')",
+      "quote": "The authority may also restrict car washing if levels keep falling"
+    }
+  ]
+}

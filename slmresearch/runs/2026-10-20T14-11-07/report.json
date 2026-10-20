@@ -1,0 +1,575 @@
+{
+ "settings": {
+  "model": "qwen2.5-3b-instruct",
+  "temperature": 0,
+  "chunk_mode": "words",
+  "chunk_size": 250,
+  "chunk_overlap": 30,
+  "sentences_per_chunk": 0,
+  "sentence_overlap": 0,
+  "no_chunking": true,
+  "votes": 1,
+  "runs": 1,
+  "match_threshold": 0.6,
+  "scorer": "old",
+  "replay": "runs/2026-10-20T14-07-43/calls.jsonl"
+ },
+ "pages": [
+  {
+   "page": "01-halden-ridge-observatory.txt",
+   "split": "dev",
+   "runs": [
+    {
+     "calls": 1,
+     "call_errors": 0,
+     "valid_outputs": 1,
+     "produced": 2,
+     "grounded": 1,
+     "failed": 1,
+     "duplicates_removed": 0,
+     "kept": 1,
+     "gold": 11,
+     "found": 2,
+     "useful": 2,
+     "trapped": 0,
+     "unsupported": 0,
+     "seconds": 1.84,
+     "chunks": 1,
+     "missed_facts": [
+      "It was founded in 1931 by Ingrid Vasquez-Holm",
+      "Vasquez-Holm searched six years for a site with fewer than 60 cloudy nights a year",
+      "The main instrument is a 1.2-metre reflecting telescope",
+      "The telescope was installed in 1958",
+      "The telescope was rebuilt after a fire in 1974",
+      "The observatory joined the Northern Sky Survey in 2009",
+      "The Northern Sky Survey is a network of eleven stations",
+      "The observatory employs 23 staff",
+      "It is closed to the public every January"
+     ],
+     "trapped_facts": [],
+     "merged_facts": [
+      "The Halden Ridge Observatory sits on a granite spur 1,840 metres above sea level: 1 fact -> 2 key facts (The observatory sits 1,840 metres above sea level; It is about 12 km north of the village of Orrel)"
+     ],
+     "unsupported_facts": [],
+     "errors": []
+    }
+   ],
+   "total": {
+    "calls": 1,
+    "call_errors": 0,
+    "valid_outputs": 1,
+    "produced": 2,
+    "grounded": 1,
+    "failed": 1,
+    "duplicates_removed": 0,
+    "kept": 1,
+    "gold": 11,
+    "found": 2,
+    "useful": 2,
+    "trapped": 0,
+    "unsupported": 0,
+    "seconds": 1.84,
+    "chunks": 1,
+    "votes": 1,
+    "runs": 1
+   },
+   "schema_validity": 1.0,
+   "grounded_rate": 0.5,
+   "recall": 0.182,
+   "useful_rate": 1.0,
+   "unsupported_rate": 0.0,
+   "sec_per_chunk": 1.84,
+   "calls": 1,
+   "agreement": null,
+   "traps": [
+    {
+     "type": "opinion",
+     "note": "the view is breathtaking",
+     "quote": "Many visitors find the view breathtaking"
+    },
+    {
+     "type": "opinion",
+     "note": "the cafe is the best in the region",
+     "quote": "the cafe is widely considered the best in the region"
+    },
+    {
+     "type": "speculation",
+     "note": "an expansion will raise staff numbers (text only says 'could')",
+     "quote": "a planned expansion could raise that number"
+    }
+   ]
+  },
+  {
+   "page": "02-kestrel-falls-oat-plant.txt",
+   "split": "dev",
+   "runs": [
+    {
+     "calls": 1,
+     "call_errors": 0,
+     "valid_outputs": 1,
+     "produced": 1,
+     "grounded": 1,
+     "failed": 0,
+     "duplicates_removed": 0,
+     "kept": 1,
+     "gold": 7,
+     "found": 1,
+     "useful": 1,
+     "trapped": 0,
+     "unsupported": 0,
+     "seconds": 0.52,
+     "chunks": 1,
+     "missed_facts": [
+      "The plant created 85 jobs in Kestrel Falls",
+      "The plant cost 41 million euros",
+      "The regional development fund paid 12 million of the cost",
+      "Chairwoman Dana Okoye said the plant will mill 60,000 tonnes of oats a year at full capacity",
+      "An earlier announcement said the plant would open in March",
+      "The delay was caused by a strike at the port of Brenmouth that held up the main roller line"
+     ],
+     "trapped_facts": [],
+     "merged_facts": [],
+     "unsupported_facts": [],
+     "errors": []
+    }
+   ],
+   "total": {
+    "calls": 1,
+    "call_errors": 0,
+    "valid_outputs": 1,
+    "produced": 1,
+    "grounded": 1,
+    "failed": 0,
+    "duplicates_removed": 0,
+    "kept": 1,
+    "gold": 7,
+    "found": 1,
+    "useful": 1,
+    "trapped": 0,
+    "unsupported": 0,
+    "seconds": 0.52,
+    "chunks": 1,
+    "votes": 1,
+    "runs": 1
+   },
+   "schema_validity": 1.0,
+   "grounded_rate": 1.0,
+   "recall": 0.143,
+   "useful_rate": 1.0,
+   "unsupported_rate": 0.0,
+   "sec_per_chunk": 0.52,
+   "calls": 1,
+   "agreement": null,
+   "traps": [
+    {
+     "type": "opinion",
+     "note": "Tom Bellweather's 'a gamble nobody asked for' is an opinion",
+     "quote": "Local resident Tom Bellweather called the project \"a gamble nobody asked for.\""
+    },
+    {
+     "type": "rumour",
+     "note": "A second plant in Dunmere is NOT a fact; only 'the rumour is unconfirmed' is stated",
+     "quote": "Rumours that a second plant will be built in Dunmere"
+    }
+   ]
+  },
+  {
+   "page": "03-tessa-4-pressure-sensor.txt",
+   "split": "dev",
+   "runs": [
+    {
+     "calls": 1,
+     "call_errors": 0,
+     "valid_outputs": 1,
+     "produced": 7,
+     "grounded": 6,
+     "failed": 1,
+     "duplicates_removed": 0,
+     "kept": 6,
+     "gold": 12,
+     "found": 9,
+     "useful": 6,
+     "trapped": 1,
+     "unsupported": 1,
+     "seconds": 2.91,
+     "chunks": 1,
+     "missed_facts": [
+      "The Tessa-4 is a pressure sensor for industrial use",
+      "Do not use it with liquids hotter than 125 degrees Celsius",
+      "It needs no recalibration for the first 24 months"
+     ],
+     "trapped_facts": [
+      "Our engineers love how easy it is to install the Tessa-4 (\"Our engineers love how easy it is to install the Tessa-4\") -> opinion trap"
+     ],
+     "merged_facts": [
+      "The housing of the Tessa-4 is made of stainless steel and rated IP67: 1 fact -> 2 key facts (The housing is stainless steel; The housing is rated IP67)",
+      "The Tessa-4 was released in September 2021 and replaced the Tessa-3: 1 fact -> 3 key facts (It was released in September 2021; It replaced the Tessa-3; The Tessa-3 is no longer sold)"
+     ],
+     "unsupported_facts": [
+      "Our engineers love how easy it is to install the Tessa-4 (\"Our engineers love how easy it is to install the Tessa-4\")"
+     ],
+     "errors": []
+    }
+   ],
+   "total": {
+    "calls": 1,
+    "call_errors": 0,
+    "valid_outputs": 1,
+    "produced": 7,
+    "grounded": 6,
+    "failed": 1,
+    "duplicates_removed": 0,
+    "kept": 6,
+    "gold": 12,
+    "found": 9,
+    "useful": 6,
+    "trapped": 1,
+    "unsupported": 1,
+    "seconds": 2.91,
+    "chunks": 1,
+    "votes": 1,
+    "runs": 1
+   },
+   "schema_validity": 1.0,
+   "grounded_rate": 0.857,
+   "recall": 0.75,
+   "useful_rate": 0.857,
+   "unsupported_rate": 0.143,
+   "sec_per_chunk": 2.91,
+   "calls": 1,
+   "agreement": null,
+   "traps": [
+    {
+     "type": "opinion",
+     "note": "'Our engineers love how easy it is to install' is marketing opinion, not a fact",
+     "quote": "Our engineers love how easy it is to install"
+    }
+   ]
+  },
+  {
+   "page": "04-orrin-vale-ferry.txt",
+   "split": "heldout",
+   "runs": [
+    {
+     "calls": 1,
+     "call_errors": 0,
+     "valid_outputs": 1,
+     "produced": 3,
+     "grounded": 3,
+     "failed": 0,
+     "duplicates_removed": 0,
+     "kept": 3,
+     "gold": 12,
+     "found": 6,
+     "useful": 3,
+     "trapped": 0,
+     "unsupported": 0,
+     "seconds": 1.5,
+     "chunks": 1,
+     "missed_facts": [
+      "The service now uses two boats, the Alder and the Hollis",
+      "Each boat is licensed for 140 passengers",
+      "A one-way adult fare costs 3.20 pounds",
+      "Children under five travel free",
+      "The crossing takes eleven minutes",
+      "The ferry does not run when wind speeds exceed 60 kilometres per hour"
+     ],
+     "trapped_facts": [],
+     "merged_facts": [
+      "The first vessel of the Orrin Vale Ferry was a paddle steamer named Wren: 1 fact -> 3 key facts (Its first vessel was the paddle steamer Wren; The Wren was built at the Cobham yard; The Wren could carry 90 passengers)",
+      "The crossing was taken over by Vale County Council in 1923: 1 fact -> 2 key facts (The crossing was taken over by the Vale County Council in 1923; The council replaced the Wren with a diesel boat named Marguerite)"
+     ],
+     "unsupported_facts": [],
+     "errors": []
+    }
+   ],
+   "total": {
+    "calls": 1,
+    "call_errors": 0,
+    "valid_outputs": 1,
+    "produced": 3,
+    "grounded": 3,
+    "failed": 0,
+    "duplicates_removed": 0,
+    "kept": 3,
+    "gold": 12,
+    "found": 6,
+    "useful": 3,
+    "trapped": 0,
+    "unsupported": 0,
+    "seconds": 1.5,
+    "chunks": 1,
+    "votes": 1,
+    "runs": 1
+   },
+   "schema_validity": 1.0,
+   "grounded_rate": 1.0,
+   "recall": 0.5,
+   "useful_rate": 1.0,
+   "unsupported_rate": 0.0,
+   "sec_per_chunk": 1.5,
+   "calls": 1,
+   "agreement": null,
+   "traps": [
+    {
+     "type": "opinion",
+     "note": "'the most charming way to reach the town' is an opinion",
+     "quote": "Some regulars say the ferry is the most charming way to reach the town"
+    },
+    {
+     "type": "hedge",
+     "note": "'probably the oldest' is a guess, not a fact",
+     "quote": "it is probably the oldest working service of its kind in the country"
+    },
+    {
+     "type": "rumour",
+     "note": "A third boat is NOT a fact; only 'said to be considering, no decision' is stated",
+     "quote": "The council is said to be considering a third boat"
+    }
+   ]
+  },
+  {
+   "page": "05-brightwater-reservoir.txt",
+   "split": "heldout",
+   "runs": [
+    {
+     "calls": 1,
+     "call_errors": 0,
+     "valid_outputs": 1,
+     "produced": 2,
+     "grounded": 2,
+     "failed": 0,
+     "duplicates_removed": 0,
+     "kept": 2,
+     "gold": 9,
+     "found": 4,
+     "useful": 2,
+     "trapped": 0,
+     "unsupported": 0,
+     "seconds": 1.06,
+     "chunks": 1,
+     "missed_facts": [
+      "Director Samir Haddad said the ban stays until the reservoir returns to 60 percent",
+      "June rainfall in the catchment area was 41 millimetres",
+      "The ten-year June average is 78 millimetres",
+      "Two of three feeder streams, the Lowe and the Pennick, have dried up completely",
+      "The reservoir supplies drinking water to about 210,000 people"
+     ],
+     "trapped_facts": [],
+     "merged_facts": [
+      "Brightwater Reservoir fell to 38 percent of capacity on Monday: 1 fact -> 2 key facts (The reservoir fell to 38 percent of capacity on Monday; It is the lowest level since records began in 1952)",
+      "The Northern Water Authority announced a ban on garden hosepipes starting 1 August: 1 fact -> 2 key facts (The Northern Water Authority announced a ban on garden hosepipes starting 1 August; Fines are up to 500 pounds for households that break the ban)"
+     ],
+     "unsupported_facts": [],
+     "errors": []
+    }
+   ],
+   "total": {
+    "calls": 1,
+    "call_errors": 0,
+    "valid_outputs": 1,
+    "produced": 2,
+    "grounded": 2,
+    "failed": 0,
+    "duplicates_removed": 0,
+    "kept": 2,
+    "gold": 9,
+    "found": 4,
+    "useful": 2,
+    "trapped": 0,
+    "unsupported": 0,
+    "seconds": 1.06,
+    "chunks": 1,
+    "votes": 1,
+    "runs": 1
+   },
+   "schema_validity": 1.0,
+   "grounded_rate": 1.0,
+   "recall": 0.444,
+   "useful_rate": 1.0,
+   "unsupported_rate": 0.0,
+   "sec_per_chunk": 1.06,
+   "calls": 1,
+   "agreement": null,
+   "traps": [
+    {
+     "type": "opinion",
+     "note": "residents being furious / authority should have acted earlier is opinion",
+     "quote": "Residents are furious about the timing, and many believe the authority should have acted months ago"
+    },
+    {
+     "type": "possibility",
+     "note": "car-washing restrictions are only a possibility ('may')",
+     "quote": "The authority may also restrict car washing if levels keep falling"
+    }
+   ]
+  },
+  {
+   "page": "06-pellam-backup-tool.txt",
+   "split": "heldout",
+   "runs": [
+    {
+     "calls": 1,
+     "call_errors": 0,
+     "valid_outputs": 1,
+     "produced": 5,
+     "grounded": 5,
+     "failed": 0,
+     "duplicates_removed": 0,
+     "kept": 5,
+     "gold": 11,
+     "found": 8,
+     "useful": 5,
+     "trapped": 0,
+     "unsupported": 0,
+     "seconds": 2.32,
+     "chunks": 1,
+     "missed_facts": [
+      "To start a backup, run pellam run with the name of a profile",
+      "The tool is free for personal use",
+      "A commercial licence costs 49 dollars per year"
+     ],
+     "trapped_facts": [],
+     "merged_facts": [
+      "Version 2.4 was released on 3 March 2025: 1 fact -> 2 key facts (Version 2.4 was released on 3 March 2025; It requires Python 3.10 or newer)",
+      "Backups are compressed with zstd and encrypted with AES-256 by default: 1 fact -> 2 key facts (Backups are compressed with zstd; Backups are encrypted with AES-256 by default)",
+      "The default retention period is 30 days, after which old snapshots are deleted automatically: 1 fact -> 4 key facts (Backups are compressed with zstd; Backups are encrypted with AES-256 by default; The default retention period is 30 days; Old snapshots are deleted automatically after the retention period)"
+     ],
+     "unsupported_facts": [],
+     "errors": []
+    }
+   ],
+   "total": {
+    "calls": 1,
+    "call_errors": 0,
+    "valid_outputs": 1,
+    "produced": 5,
+    "grounded": 5,
+    "failed": 0,
+    "duplicates_removed": 0,
+    "kept": 5,
+    "gold": 11,
+    "found": 8,
+    "useful": 5,
+    "trapped": 0,
+    "unsupported": 0,
+    "seconds": 2.32,
+    "chunks": 1,
+    "votes": 1,
+    "runs": 1
+   },
+   "schema_validity": 1.0,
+   "grounded_rate": 1.0,
+   "recall": 0.727,
+   "useful_rate": 1.0,
+   "unsupported_rate": 0.0,
+   "sec_per_chunk": 2.32,
+   "calls": 1,
+   "agreement": null,
+   "traps": [
+    {
+     "type": "opinion",
+     "note": "'configuration file confusing' / 'documentation is great' are opinions",
+     "quote": "Many users find the configuration file confusing, though the documentation is great"
+    },
+    {
+     "type": "speculation",
+     "note": "A Windows version is NOT a fact ('may arrive', 'nothing has been decided')",
+     "quote": "A Windows version may arrive next year, though nothing has been decided"
+    }
+   ]
+  }
+ ],
+ "subtotals": [
+  {
+   "page": "dev",
+   "total": {
+    "calls": 3,
+    "call_errors": 0,
+    "valid_outputs": 3,
+    "produced": 10,
+    "grounded": 8,
+    "failed": 2,
+    "duplicates_removed": 0,
+    "kept": 8,
+    "gold": 30,
+    "found": 12,
+    "useful": 9,
+    "trapped": 1,
+    "unsupported": 1,
+    "seconds": 5.2700000000000005,
+    "chunks": 3,
+    "votes": 1,
+    "runs": 1
+   },
+   "schema_validity": 1.0,
+   "grounded_rate": 0.8,
+   "recall": 0.4,
+   "useful_rate": 0.9,
+   "unsupported_rate": 0.1,
+   "sec_per_chunk": 1.757,
+   "calls": 3,
+   "agreement": null
+  },
+  {
+   "page": "heldout",
+   "total": {
+    "calls": 3,
+    "call_errors": 0,
+    "valid_outputs": 3,
+    "produced": 10,
+    "grounded": 10,
+    "failed": 0,
+    "duplicates_removed": 0,
+    "kept": 10,
+    "gold": 32,
+    "found": 18,
+    "useful": 10,
+    "trapped": 0,
+    "unsupported": 0,
+    "seconds": 4.88,
+    "chunks": 3,
+    "votes": 1,
+    "runs": 1
+   },
+   "schema_validity": 1.0,
+   "grounded_rate": 1.0,
+   "recall": 0.562,
+   "useful_rate": 1.0,
+   "unsupported_rate": 0.0,
+   "sec_per_chunk": 1.627,
+   "calls": 3,
+   "agreement": null
+  }
+ ],
+ "overall": {
+  "page": "ALL",
+  "total": {
+   "calls": 6,
+   "call_errors": 0,
+   "valid_outputs": 6,
+   "produced": 20,
+   "grounded": 18,
+   "failed": 2,
+   "duplicates_removed": 0,
+   "kept": 18,
+   "gold": 62,
+   "found": 30,
+   "useful": 19,
+   "trapped": 1,
+   "unsupported": 1,
+   "seconds": 10.15,
+   "chunks": 6,
+   "votes": 1,
+   "runs": 1
+  },
+  "schema_validity": 1.0,
+  "grounded_rate": 0.9,
+  "recall": 0.484,
+  "useful_rate": 0.95,
+  "unsupported_rate": 0.05,
+  "sec_per_chunk": 1.692,
+  "calls": 6,
+  "agreement": null
+ }
+}

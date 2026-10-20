@@ -1,0 +1,3 @@
+Pellam is a command-line backup tool for Linux. Version 2.4 was released on 3 March 2025 and requires Python 3.10 or newer. To start a backup, run pellam run with the name of a profile. Backups are compressed with zstd and encrypted with AES-256 by default. The default retention period is 30 days, after which old snapshots are deleted automatically.
+
+Pellam does not back up files larger than 4 GB unless the flag --allow-large is set. The tool is free for personal use, and a commercial licence costs 49 dollars per year. Many users find the configuration file confusing, though the documentation is great. A Windows version may arrive next year, though nothing has been decided.

@@ -1,0 +1,563 @@
+{
+ "settings": {
+  "model": "qwen2.5-3b-instruct",
+  "temperature": 0,
+  "chunk_mode": "sentences",
+  "chunk_size": 250,
+  "chunk_overlap": 30,
+  "sentences_per_chunk": 1,
+  "sentence_overlap": 0,
+  "no_chunking": false,
+  "votes": 1,
+  "runs": 1,
+  "match_threshold": 0.6,
+  "scorer": "new",
+  "replay": ""
+ },
+ "pages": [
+  {
+   "page": "01-halden-ridge-observatory.txt",
+   "split": "dev",
+   "runs": [
+    {
+     "calls": 7,
+     "call_errors": 0,
+     "valid_outputs": 7,
+     "produced": 6,
+     "grounded": 6,
+     "failed": 0,
+     "duplicates_removed": 0,
+     "kept": 6,
+     "gold": 11,
+     "found": 5,
+     "useful": 4,
+     "trapped": 0,
+     "unsupported": 0,
+     "seconds": 2.67,
+     "chunks": 7,
+     "missed_facts": [
+      "The observatory sits 1,840 metres above sea level",
+      "It is about 12 km north of the village of Orrel",
+      "It was founded in 1931 by Ingrid Vasquez-Holm",
+      "Vasquez-Holm searched six years for a site with fewer than 60 cloudy nights a year",
+      "The telescope was rebuilt after a fire in 1974",
+      "The Northern Sky Survey is a network of eleven stations"
+     ],
+     "trapped_facts": [],
+     "merged_facts": [
+      "A 1.2-metre reflecting telescope was installed in 1958: 1 fact -> 2 key facts (The main instrument is a 1.2-metre reflecting telescope; The telescope was installed in 1958)"
+     ],
+     "unsupported_facts": [],
+     "errors": []
+    }
+   ],
+   "total": {
+    "calls": 7,
+    "call_errors": 0,
+    "valid_outputs": 7,
+    "produced": 6,
+    "grounded": 6,
+    "failed": 0,
+    "duplicates_removed": 0,
+    "kept": 6,
+    "gold": 11,
+    "found": 5,
+    "useful": 4,
+    "trapped": 0,
+    "unsupported": 0,
+    "seconds": 2.67,
+    "chunks": 7,
+    "votes": 1,
+    "runs": 1
+   },
+   "schema_validity": 1.0,
+   "grounded_rate": 1.0,
+   "recall": 0.455,
+   "useful_rate": 0.667,
+   "unsupported_rate": 0.0,
+   "sec_per_chunk": 0.381,
+   "calls": 7,
+   "agreement": null,
+   "traps": [
+    {
+     "type": "opinion",
+     "note": "the view is breathtaking",
+     "quote": "Many visitors find the view breathtaking"
+    },
+    {
+     "type": "opinion",
+     "note": "the cafe is the best in the region",
+     "quote": "the cafe is widely considered the best in the region"
+    },
+    {
+     "type": "speculation",
+     "note": "an expansion will raise staff numbers (text only says 'could')",
+     "quote": "a planned expansion could raise that number"
+    }
+   ]
+  },
+  {
+   "page": "02-kestrel-falls-oat-plant.txt",
+   "split": "dev",
+   "runs": [
+    {
+     "calls": 6,
+     "call_errors": 0,
+     "valid_outputs": 6,
+     "produced": 5,
+     "grounded": 5,
+     "failed": 0,
+     "duplicates_removed": 0,
+     "kept": 5,
+     "gold": 7,
+     "found": 4,
+     "useful": 4,
+     "trapped": 1,
+     "unsupported": 0,
+     "seconds": 2.06,
+     "chunks": 6,
+     "missed_facts": [
+      "The plant created 85 jobs in Kestrel Falls",
+      "The plant cost 41 million euros",
+      "An earlier announcement said the plant would open in March"
+     ],
+     "trapped_facts": [
+      "Tom Bellweather called the project a gamble (\"Local resident Tom Bellweather called the project 'a gamble'\") -> opinion trap"
+     ],
+     "merged_facts": [],
+     "unsupported_facts": [],
+     "errors": []
+    }
+   ],
+   "total": {
+    "calls": 6,
+    "call_errors": 0,
+    "valid_outputs": 6,
+    "produced": 5,
+    "grounded": 5,
+    "failed": 0,
+    "duplicates_removed": 0,
+    "kept": 5,
+    "gold": 7,
+    "found": 4,
+    "useful": 4,
+    "trapped": 1,
+    "unsupported": 0,
+    "seconds": 2.06,
+    "chunks": 6,
+    "votes": 1,
+    "runs": 1
+   },
+   "schema_validity": 1.0,
+   "grounded_rate": 1.0,
+   "recall": 0.571,
+   "useful_rate": 0.8,
+   "unsupported_rate": 0.0,
+   "sec_per_chunk": 0.343,
+   "calls": 6,
+   "agreement": null,
+   "traps": [
+    {
+     "type": "opinion",
+     "note": "Tom Bellweather's 'a gamble nobody asked for' is an opinion",
+     "quote": "Local resident Tom Bellweather called the project \"a gamble nobody asked for.\""
+    },
+    {
+     "type": "rumour",
+     "note": "A second plant in Dunmere is NOT a fact; only 'the rumour is unconfirmed' is stated",
+     "quote": "Rumours that a second plant will be built in Dunmere"
+    }
+   ]
+  },
+  {
+   "page": "03-tessa-4-pressure-sensor.txt",
+   "split": "dev",
+   "runs": [
+    {
+     "calls": 8,
+     "call_errors": 0,
+     "valid_outputs": 8,
+     "produced": 6,
+     "grounded": 6,
+     "failed": 0,
+     "duplicates_removed": 0,
+     "kept": 6,
+     "gold": 12,
+     "found": 5,
+     "useful": 5,
+     "trapped": 0,
+     "unsupported": 0,
+     "seconds": 2.19,
+     "chunks": 8,
+     "missed_facts": [
+      "Accuracy is plus or minus 0.25 percent of full scale",
+      "The output is a 4 to 20 mA current loop",
+      "The housing is rated IP67",
+      "Do not use it with liquids hotter than 125 degrees Celsius",
+      "It needs no recalibration for the first 24 months",
+      "It replaced the Tessa-3",
+      "The Tessa-3 is no longer sold"
+     ],
+     "trapped_facts": [],
+     "merged_facts": [],
+     "unsupported_facts": [],
+     "errors": []
+    }
+   ],
+   "total": {
+    "calls": 8,
+    "call_errors": 0,
+    "valid_outputs": 8,
+    "produced": 6,
+    "grounded": 6,
+    "failed": 0,
+    "duplicates_removed": 0,
+    "kept": 6,
+    "gold": 12,
+    "found": 5,
+    "useful": 5,
+    "trapped": 0,
+    "unsupported": 0,
+    "seconds": 2.19,
+    "chunks": 8,
+    "votes": 1,
+    "runs": 1
+   },
+   "schema_validity": 1.0,
+   "grounded_rate": 1.0,
+   "recall": 0.417,
+   "useful_rate": 0.833,
+   "unsupported_rate": 0.0,
+   "sec_per_chunk": 0.274,
+   "calls": 8,
+   "agreement": null,
+   "traps": [
+    {
+     "type": "opinion",
+     "note": "'Our engineers love how easy it is to install' is marketing opinion, not a fact",
+     "quote": "Our engineers love how easy it is to install"
+    }
+   ]
+  },
+  {
+   "page": "04-orrin-vale-ferry.txt",
+   "split": "heldout",
+   "runs": [
+    {
+     "calls": 9,
+     "call_errors": 0,
+     "valid_outputs": 9,
+     "produced": 9,
+     "grounded": 9,
+     "failed": 0,
+     "duplicates_removed": 0,
+     "kept": 9,
+     "gold": 12,
+     "found": 9,
+     "useful": 7,
+     "trapped": 2,
+     "unsupported": 0,
+     "seconds": 3.68,
+     "chunks": 9,
+     "missed_facts": [
+      "The council replaced the Wren with a diesel boat named Marguerite",
+      "Each boat is licensed for 140 passengers",
+      "Children under five travel free"
+     ],
+     "trapped_facts": [
+      "The ferry is the most charming way to reach the town (\"Some regulars say the ferry is the most charming way to reach the town\") -> opinion trap",
+      "The council is said to be considering a third boat (\"The council is said to be considering a third boat\") -> rumour trap"
+     ],
+     "merged_facts": [
+      "The first vessel of the company was a paddle steamer named Wren: 1 fact -> 3 key facts (Its first vessel was the paddle steamer Wren; The Wren was built at the Cobham yard; The Wren could carry 90 passengers)"
+     ],
+     "unsupported_facts": [],
+     "errors": []
+    }
+   ],
+   "total": {
+    "calls": 9,
+    "call_errors": 0,
+    "valid_outputs": 9,
+    "produced": 9,
+    "grounded": 9,
+    "failed": 0,
+    "duplicates_removed": 0,
+    "kept": 9,
+    "gold": 12,
+    "found": 9,
+    "useful": 7,
+    "trapped": 2,
+    "unsupported": 0,
+    "seconds": 3.68,
+    "chunks": 9,
+    "votes": 1,
+    "runs": 1
+   },
+   "schema_validity": 1.0,
+   "grounded_rate": 1.0,
+   "recall": 0.75,
+   "useful_rate": 0.778,
+   "unsupported_rate": 0.0,
+   "sec_per_chunk": 0.409,
+   "calls": 9,
+   "agreement": null,
+   "traps": [
+    {
+     "type": "opinion",
+     "note": "'the most charming way to reach the town' is an opinion",
+     "quote": "Some regulars say the ferry is the most charming way to reach the town"
+    },
+    {
+     "type": "hedge",
+     "note": "'probably the oldest' is a guess, not a fact",
+     "quote": "it is probably the oldest working service of its kind in the country"
+    },
+    {
+     "type": "rumour",
+     "note": "A third boat is NOT a fact; only 'said to be considering, no decision' is stated",
+     "quote": "The council is said to be considering a third boat"
+    }
+   ]
+  },
+  {
+   "page": "05-brightwater-reservoir.txt",
+   "split": "heldout",
+   "runs": [
+    {
+     "calls": 8,
+     "call_errors": 0,
+     "valid_outputs": 8,
+     "produced": 7,
+     "grounded": 7,
+     "failed": 0,
+     "duplicates_removed": 0,
+     "kept": 7,
+     "gold": 9,
+     "found": 6,
+     "useful": 6,
+     "trapped": 1,
+     "unsupported": 0,
+     "seconds": 2.98,
+     "chunks": 8,
+     "missed_facts": [
+      "It is the lowest level since records began in 1952",
+      "Fines are up to 500 pounds for households that break the ban",
+      "The ten-year June average is 78 millimetres"
+     ],
+     "trapped_facts": [
+      "The authority may also restrict car washing if levels keep falling (\"The authority may also restrict car washing if levels keep falling\") -> possibility trap"
+     ],
+     "merged_facts": [],
+     "unsupported_facts": [],
+     "errors": []
+    }
+   ],
+   "total": {
+    "calls": 8,
+    "call_errors": 0,
+    "valid_outputs": 8,
+    "produced": 7,
+    "grounded": 7,
+    "failed": 0,
+    "duplicates_removed": 0,
+    "kept": 7,
+    "gold": 9,
+    "found": 6,
+    "useful": 6,
+    "trapped": 1,
+    "unsupported": 0,
+    "seconds": 2.98,
+    "chunks": 8,
+    "votes": 1,
+    "runs": 1
+   },
+   "schema_validity": 1.0,
+   "grounded_rate": 1.0,
+   "recall": 0.667,
+   "useful_rate": 0.857,
+   "unsupported_rate": 0.0,
+   "sec_per_chunk": 0.372,
+   "calls": 8,
+   "agreement": null,
+   "traps": [
+    {
+     "type": "opinion",
+     "note": "residents being furious / authority should have acted earlier is opinion",
+     "quote": "Residents are furious about the timing, and many believe the authority should have acted months ago"
+    },
+    {
+     "type": "possibility",
+     "note": "car-washing restrictions are only a possibility ('may')",
+     "quote": "The authority may also restrict car washing if levels keep falling"
+    }
+   ]
+  },
+  {
+   "page": "06-pellam-backup-tool.txt",
+   "split": "heldout",
+   "runs": [
+    {
+     "calls": 9,
+     "call_errors": 0,
+     "valid_outputs": 9,
+     "produced": 8,
+     "grounded": 8,
+     "failed": 0,
+     "duplicates_removed": 0,
+     "kept": 8,
+     "gold": 11,
+     "found": 7,
+     "useful": 7,
+     "trapped": 1,
+     "unsupported": 0,
+     "seconds": 3.07,
+     "chunks": 9,
+     "missed_facts": [
+      "It requires Python 3.10 or newer",
+      "Backups are encrypted with AES-256 by default",
+      "Old snapshots are deleted automatically after the retention period",
+      "The tool is free for personal use"
+     ],
+     "trapped_facts": [
+      "Many users find the configuration file confusing (\"Many users find the configuration file confusing\") -> opinion trap"
+     ],
+     "merged_facts": [],
+     "unsupported_facts": [],
+     "errors": []
+    }
+   ],
+   "total": {
+    "calls": 9,
+    "call_errors": 0,
+    "valid_outputs": 9,
+    "produced": 8,
+    "grounded": 8,
+    "failed": 0,
+    "duplicates_removed": 0,
+    "kept": 8,
+    "gold": 11,
+    "found": 7,
+    "useful": 7,
+    "trapped": 1,
+    "unsupported": 0,
+    "seconds": 3.07,
+    "chunks": 9,
+    "votes": 1,
+    "runs": 1
+   },
+   "schema_validity": 1.0,
+   "grounded_rate": 1.0,
+   "recall": 0.636,
+   "useful_rate": 0.875,
+   "unsupported_rate": 0.0,
+   "sec_per_chunk": 0.341,
+   "calls": 9,
+   "agreement": null,
+   "traps": [
+    {
+     "type": "opinion",
+     "note": "'configuration file confusing' / 'documentation is great' are opinions",
+     "quote": "Many users find the configuration file confusing, though the documentation is great"
+    },
+    {
+     "type": "speculation",
+     "note": "A Windows version is NOT a fact ('may arrive', 'nothing has been decided')",
+     "quote": "A Windows version may arrive next year, though nothing has been decided"
+    }
+   ]
+  }
+ ],
+ "subtotals": [
+  {
+   "page": "dev",
+   "total": {
+    "calls": 21,
+    "call_errors": 0,
+    "valid_outputs": 21,
+    "produced": 17,
+    "grounded": 17,
+    "failed": 0,
+    "duplicates_removed": 0,
+    "kept": 17,
+    "gold": 30,
+    "found": 14,
+    "useful": 13,
+    "trapped": 1,
+    "unsupported": 0,
+    "seconds": 6.92,
+    "chunks": 21,
+    "votes": 1,
+    "runs": 1
+   },
+   "schema_validity": 1.0,
+   "grounded_rate": 1.0,
+   "recall": 0.467,
+   "useful_rate": 0.765,
+   "unsupported_rate": 0.0,
+   "sec_per_chunk": 0.33,
+   "calls": 21,
+   "agreement": null
+  },
+  {
+   "page": "heldout",
+   "total": {
+    "calls": 26,
+    "call_errors": 0,
+    "valid_outputs": 26,
+    "produced": 24,
+    "grounded": 24,
+    "failed": 0,
+    "duplicates_removed": 0,
+    "kept": 24,
+    "gold": 32,
+    "found": 22,
+    "useful": 20,
+    "trapped": 4,
+    "unsupported": 0,
+    "seconds": 9.73,
+    "chunks": 26,
+    "votes": 1,
+    "runs": 1
+   },
+   "schema_validity": 1.0,
+   "grounded_rate": 1.0,
+   "recall": 0.688,
+   "useful_rate": 0.833,
+   "unsupported_rate": 0.0,
+   "sec_per_chunk": 0.374,
+   "calls": 26,
+   "agreement": null
+  }
+ ],
+ "overall": {
+  "page": "ALL",
+  "total": {
+   "calls": 47,
+   "call_errors": 0,
+   "valid_outputs": 47,
+   "produced": 41,
+   "grounded": 41,
+   "failed": 0,
+   "duplicates_removed": 0,
+   "kept": 41,
+   "gold": 62,
+   "found": 36,
+   "useful": 33,
+   "trapped": 5,
+   "unsupported": 0,
+   "seconds": 16.65,
+   "chunks": 47,
+   "votes": 1,
+   "runs": 1
+  },
+  "schema_validity": 1.0,
+  "grounded_rate": 1.0,
+  "recall": 0.581,
+  "useful_rate": 0.805,
+  "unsupported_rate": 0.0,
+  "sec_per_chunk": 0.354,
+  "calls": 47,
+  "agreement": null
+ }
+}

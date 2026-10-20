@@ -1,0 +1,61 @@
+{
+  "page": "03-tessa-4-pressure-sensor.txt",
+  "split": "dev",
+  "facts": [
+    {
+      "claim": "The Tessa-4 is a pressure sensor for industrial use",
+      "quote": "The Tessa-4 is a pressure sensor for industrial use"
+    },
+    {
+      "claim": "It measures from 0 to 16 bar",
+      "quote": "It measures from 0 to 16 bar"
+    },
+    {
+      "claim": "Accuracy is plus or minus 0.25 percent of full scale",
+      "quote": "an accuracy of plus or minus 0.25 percent of full scale"
+    },
+    {
+      "claim": "Supply voltage is 10 to 30 volts DC",
+      "quote": "The supply voltage is 10 to 30 volts DC"
+    },
+    {
+      "claim": "The output is a 4 to 20 mA current loop",
+      "quote": "the output is a 4 to 20 mA current loop"
+    },
+    {
+      "claim": "The housing is stainless steel",
+      "quote": "The housing is made of stainless steel"
+    },
+    {
+      "claim": "The housing is rated IP67",
+      "quote": "rated IP67"
+    },
+    {
+      "claim": "Do not use it with liquids hotter than 125 degrees Celsius",
+      "quote": "Do not use the Tessa-4 with liquids hotter than 125 degrees Celsius"
+    },
+    {
+      "claim": "It needs no recalibration for the first 24 months",
+      "quote": "does not need recalibration for the first 24 months"
+    },
+    {
+      "claim": "It was released in September 2021",
+      "quote": "was released in September 2021"
+    },
+    {
+      "claim": "It replaced the Tessa-3",
+      "quote": "replaced the Tessa-3"
+    },
+    {
+      "claim": "The Tessa-3 is no longer sold",
+      "quote": "which is no longer sold"
+    }
+  ],
+  "traps": [
+    {
+      "type": "opinion",
+      "note": "'Our engineers love how easy it is to install' is marketing opinion, not a fact",
+      "quote": "Our engineers love how easy it is to install"
+    }
+  ]
+}

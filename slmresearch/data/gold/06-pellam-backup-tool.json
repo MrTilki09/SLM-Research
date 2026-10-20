@@ -1,0 +1,62 @@
+{
+  "page": "06-pellam-backup-tool.txt",
+  "split": "heldout",
+  "facts": [
+    {
+      "claim": "Pellam is a command-line backup tool for Linux",
+      "quote": "Pellam is a command-line backup tool for Linux"
+    },
+    {
+      "claim": "Version 2.4 was released on 3 March 2025",
+      "quote": "Version 2.4 was released on 3 March 2025"
+    },
+    {
+      "claim": "It requires Python 3.10 or newer",
+      "quote": "requires Python 3.10 or newer"
+    },
+    {
+      "claim": "To start a backup, run pellam run with the name of a profile",
+      "quote": "run pellam run with the name of a profile"
+    },
+    {
+      "claim": "Backups are compressed with zstd",
+      "quote": "Backups are compressed with zstd"
+    },
+    {
+      "claim": "Backups are encrypted with AES-256 by default",
+      "quote": "encrypted with AES-256 by default"
+    },
+    {
+      "claim": "The default retention period is 30 days",
+      "quote": "The default retention period is 30 days"
+    },
+    {
+      "claim": "Old snapshots are deleted automatically after the retention period",
+      "quote": "old snapshots are deleted automatically"
+    },
+    {
+      "claim": "It does not back up files larger than 4 GB unless --allow-large is set",
+      "quote": "does not back up files larger than 4 GB unless the flag --allow-large is set"
+    },
+    {
+      "claim": "The tool is free for personal use",
+      "quote": "The tool is free for personal use"
+    },
+    {
+      "claim": "A commercial licence costs 49 dollars per year",
+      "quote": "a commercial licence costs 49 dollars per year"
+    }
+  ],
+  "traps": [
+    {
+      "type": "opinion",
+      "note": "'configuration file confusing' / 'documentation is great' are opinions",
+      "quote": "Many users find the configuration file confusing, though the documentation is great"
+    },
+    {
+      "type": "speculation",
+      "note": "A Windows version is NOT a fact ('may arrive', 'nothing has been decided')",
+      "quote": "A Windows version may arrive next year, though nothing has been decided"
+    }
+  ]
+}

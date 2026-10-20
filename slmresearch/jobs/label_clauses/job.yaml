@@ -1,0 +1,10 @@
+name: label_clauses
+description: Code splits the page into clauses; the model gives each clause one label from a closed list. Clauses labelled "fact" are kept, with the clause as the quote.
+inputs: [clause, sentence]
+unit: clauses
+prompt: prompt.md
+schema: schema.json
+checks: checks.py
+# Per-job model settings. Anything left out comes from config.yaml.
+model_settings:
+  temperature: 0

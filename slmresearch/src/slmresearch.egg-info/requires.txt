@@ -1,0 +1,6 @@
+pydantic>=2
+pyyaml
+beautifulsoup4
+
+[test]
+pytest
