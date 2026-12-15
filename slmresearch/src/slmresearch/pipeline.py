@@ -90,14 +90,19 @@ def is_fragment(fact):
 def write_claims(facts, client, config, log, source="", run=1):
     """write_claims job on every kept fragment. A claim that passes the job's code check replaces
     the fact's claim (the quote stays the clause); otherwise the claim stays the clause and
-    `claim_error` says why. Returns the call records."""
+    `claim_error` says why. When the answer only echoes the clause or takes its subject from
+    another clause, the model is asked once more, told why and shown where the subject is
+    (checks.subject_hint); the second answer goes through the same checks. Returns one record per
+    fragment ("retried": a second call was made)."""
     import datetime as dt
     import time
     from .jobs import load_job
     job = load_job(config, "write_claims")
     s = job.settings(config)
-    def one(f):
-        prompt = job.render(f["quote"], "", f["sentence"])
+    norm = lambda s: " ".join(s.split()).strip(" .;,").lower()
+
+    def attempt(f, prompt, vote):
+        """One model call + code check + log row. (raw, claim, error, failed, seconds)"""
         t0 = time.perf_counter()
         try:
             raw = client.chat(s["model"], prompt, job.schema, s["temperature"])
@@ -108,22 +113,44 @@ def write_claims(facts, client, config, log, source="", run=1):
         secs = round(time.perf_counter() - t0, 3)
         if getattr(client, "last_seconds", None) is not None:
             secs = client.last_seconds
-        norm = lambda s: " ".join(s.split()).strip(" .;,").lower()
-        if claim and norm(claim) != norm(f["quote"]):
-            f["claim"] = claim
-            f["claim_written"] = True
-        elif claim:
+        if claim and norm(claim) == norm(f["quote"]):
             claim = None                    # the model only echoed the clause: nothing gained
             error = "echo (same as the clause)"
-            f["claim_echo"] = True
-        else:
-            f["claim_error"] = error
         log.write({"timestamp": dt.datetime.now().isoformat(timespec="seconds"), "job": job.name,
-                   "model": s["model"], "page": source, "run": run, "vote": 1, "chunk_id": f["chunk"],
+                   "model": s["model"], "page": source, "run": run, "vote": vote, "chunk_id": f["chunk"],
                    "prompt": prompt, "raw_output": raw, "call_failed": failed, "parsed": claim is not None,
                    "error": error, "passed_checks": claim is not None, "facts": 1 if claim else 0,
                    "facts_passed": 1 if claim else 0, "connection_retries": 0, "seconds": secs})
+        return raw, claim, error, failed, secs
+
+    def one(f):
+        prompt = job.render(f["quote"], "", f["sentence"])
+        raw, claim, error, failed, secs = attempt(f, prompt, 1)
+        retried = False
+        hint = getattr(job.checks, "subject_hint", lambda *_: None)(f["sentence"], f["quote"])
+        if not claim and not failed and hint and error and \
+                (error.startswith("echo") or error.startswith("subject taken from another clause")):
+            # one retry: say why the answer was rejected and where the clause's subject is
+            why = ("it only repeated the clause; add who or what the clause is about" if error.startswith("echo")
+                   else "it took the subject from the wrong part of the sentence")
+            head, sep, _ = prompt.rpartition("Answer:")
+            retry = (head if sep else prompt + "\n") + (
+                f"Your last answer {raw.strip()} was rejected: {why}.\n"
+                f"The clause is about the subject of this part of the sentence: \"{hint}\"\nAnswer:")
+            raw2, claim2, error2, failed2, secs2 = attempt(f, retry, 2)
+            retried, secs = True, round(secs + secs2, 3)
+            if claim2 or not failed2:
+                raw, claim, error, failed = raw2, claim2, error2, failed2
+        if claim:
+            f["claim"] = claim
+            f["claim_written"] = True
+        elif (error or "").startswith("echo"):
+            f["claim_echo"] = True
+        else:
+            f["claim_error"] = error
+        if retried:
+            f["claim_retried"] = True
         return {"chunk": f["chunk"], "raw": raw, "claim": claim, "error": error,
-                "call_failed": failed, "seconds": secs}
+                "call_failed": failed, "seconds": secs, "retried": retried}
     from .jobs import parallel_map
     return parallel_map(one, [f for f in facts if is_fragment(f)], client, config.workers)

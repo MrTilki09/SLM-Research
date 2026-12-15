@@ -7,3 +7,5 @@ cache/
 # some .pyc files were committed before this file existed; they stay tracked until removed from the index
 __pycache__/
 *.pyc
+# run folders: logs and reports, ~2.4 GB, some calls.jsonl over GitHub's 100 MB limit
+runs/

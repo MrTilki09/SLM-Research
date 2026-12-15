@@ -125,6 +125,21 @@ def borrowed_too_far(claim, sentence, clause):
     return None
 
 
+def subject_hint(sentence, clause):
+    """The part of the sentence whose subject the clause shares: from the last BOUNDARY word
+    ("while", "whereas", "but", ";", ...) before the clause up to the clause, or from the sentence
+    start. "..., whereas anti-lock braking systems modulate hydraulic pressure to prevent wheel
+    lockup and maintain steering control." -> "whereas anti-lock braking systems modulate hydraulic
+    pressure to prevent wheel lockup". None when the clause starts the sentence."""
+    low = sentence.translate(QUOTES).lower()
+    at = low.find(clause.translate(QUOTES).lower().strip(" .;,"))
+    if at <= 0:
+        return None
+    marks = [m.start() for m in BOUNDARY.finditer(low[:at])]
+    hint = sentence[marks[-1] if marks else 0:at].strip(" ,;")
+    return hint or None
+
+
 def check(raw, sentence, clause):
     try:
         data = json.loads(raw)

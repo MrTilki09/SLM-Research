@@ -1,0 +1,41 @@
+---
+title: "We observe that … and our proposed propositions. • We (06-arxiv-2312-06648-20261204-1320 63)"
+type: fact
+tags: [slm, fact]
+summary: "and our proposed propositions. • We propose retrieval by proposition as an alternative strategy"
+status: unreviewed
+date: 2026-12-04
+sources:
+  - "[[Source - 06-arxiv-2312.06648-dense-x-retrieval.pdf 2026-12-04 1320]]"
+method: label_clauses
+label: fact
+source: "[[Source - 06-arxiv-2312.06648-dense-x-retrieval.pdf 2026-12-04 1320]]"
+created: "2026-12-04T13:20:55"
+order: 63
+sentence_no: 51
+entities: []
+inferred: []
+inferred_via: []
+fragment: true
+---
+
+# We observe that … and our proposed propositions. • We (06-arxiv-2312-06648-20261204-1320 63)
+
+> We observe that the retrieval units have a significant impact on performance. • We introduce FACTOIDWIKI, a processed English Wikipedia dump, where each page is segmented into multiple granularities: passages, sentences, **and our proposed propositions. • We propose retrieval by proposition as an alternative strategy**, which achieves better retrieval and QA accuracy and generalization performance (with unsupervised retriever), compared to passage or sentence as retrieval unit. 2 Proposition as a Retrieval Unit The goal of our study is to understand how the granularity of a retrieval corpus influences the dense retrieval models’ performance empirically.
+
+**Quote:** and our proposed propositions.
+• We propose retrieval by proposition as an alternative strategy
+
+<!-- auto:start -->
+## Entities
+- _none_
+## Possible entities (inferred)
+- _none_
+## Same sentence
+- [[We observe that retrieval units have (06-arxiv-2312-06648-20261204-1320 61)]]
+- [[Each page is segmented into multiple (06-arxiv-2312-06648-20261204-1320 62)]]
+- [[proposition achieves better QA accuracy (06-arxiv-2312-06648-20261204-1320 64)]]
+- [[proposition achieves better retrieval and QA (06-arxiv-2312-06648-20261204-1320 65)]]
+## Related
+- _none_
+<!-- auto:end -->
