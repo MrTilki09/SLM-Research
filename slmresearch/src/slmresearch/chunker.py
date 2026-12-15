@@ -126,6 +126,10 @@ CLAUSE_CUT = re.compile(r"(?<!\d),|,(?!\d)|;"
                         r"|\b(?=(?:and|but|which|who|though|while|because)\b)"
                         r"|\b(?=(?:after|before)\b(?!\s+(?:\d|noon\b|midnight\b)))", re.IGNORECASE)
 STRIP = " \t\r\n,;"
+# a word that opens a list of nouns: "illnesses like heart disease and type 2 diabetes", "between 2010 and 2015",
+# "both X and Y". An "and" after one of these (with no comma or ";" in between) joins list items, not clauses.
+LIST_OPENER = re.compile(r"\b(?:like|such\s+as|including|includes?|e\.g\.|i\.e\.|between|both|among|"
+                         r"especially|particularly|namely)\b", re.IGNORECASE)
 # "August 13, 2026": the comma inside a written date is not a cut
 DATE_COMMA = re.compile(r"\b(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\.?\s+\d{1,2}(?:st|nd|rd|th)?,\s+\d{4}\b")
 
@@ -142,7 +146,9 @@ INTRO_STARTS = {"however", "in", "on", "at", "by", "for", "from", "after", "befo
                 "without", "under", "over", "within", "through", "throughout", "upon", "once", "until",
                 "meanwhile", "moreover", "furthermore", "therefore", "thus", "instead", "also", "still", "yet",
                 "today", "now", "then", "later", "finally", "first", "second", "third", "eventually", "here",
-                "there", "nevertheless", "nonetheless", "otherwise", "indeed", "besides", "overall", "according"}
+                "there", "nevertheless", "nonetheless", "otherwise", "indeed", "besides", "overall", "according",
+                "across", "among", "amid", "around", "along", "beyond", "against", "toward", "towards", "into",
+                "inside", "outside", "near", "via", "per", "regarding", "given", "following", "to", "of", "between"}
 
 
 def is_intro(words):
@@ -187,10 +193,64 @@ def intro_end(sentence):
     return None
 
 
+def in_list(sentence, cut):
+    """True when the cut is just before an "and" that joins items of a noun list: a list opener
+    (LIST_OPENER: like, such as, including, between, both, ...) comes earlier in the same stretch,
+    with no comma or ";" between it and the "and". "lowers the risk of illnesses like heart disease
+    and type 2 diabetes" stays one clause; "improves sleep, sharpens focus, and reduces stress" is
+    still cut (no opener)."""
+    if not re.match(r"and\b", sentence[cut:], re.IGNORECASE):
+        return False
+    stretch = re.split(r"(?<!\d),|,(?!\d)|;", sentence[:cut])[-1]
+    return bool(LIST_OPENER.search(stretch))
+
+
+SERIES_MAX_WORDS = 3
+LIST_COMMA = re.compile(r"(?<!\d),|,(?!\d)")
+
+
+def series_cuts(sentence):
+    """Cut positions inside a comma series "A, B, and C" / "A, B and C", which are not cuts: the items
+    belong to one clause. "transforming carbon monoxide, hydrocarbons, and nitrogen oxides into water
+    vapor, carbon dioxide, and nitrogen" stays whole (cut, "hydrocarbons" would be lost and "and
+    nitrogen oxides into water vapor" would pair the wrong things). A series needs short middle items
+    (at most SERIES_MAX_WORDS words between two commas) ending in ", and" / ", or"; without the
+    last comma ("A, B and C") the item before "and" must be short too (at most 2 words when it is
+    the only item, so "In 1827, the mill closed and workers left" is still cut). A verb series
+    ("improves sleep, sharpens focus, and reduces stress") also stays one clause."""
+    commas = [m.start() for m in LIST_COMMA.finditer(sentence)]
+    drop = set()
+    i = 0
+    while i < len(commas):
+        j = i
+        while j + 1 < len(commas):
+            item = sentence[commas[j] + 1:commas[j + 1]]
+            ws = item.split()
+            if not ws or len(ws) > SERIES_MAX_WORDS or ";" in item or ws[0].lower() in ("and", "or"):
+                break
+            j += 1
+        rest = sentence[commas[j] + 1:]
+        oxford = re.match(r"\s*(?P<conj>and|or)\b", rest, re.IGNORECASE)
+        plain = re.match(r"(?P<item>(?:\s*[^\s,;]+){1,%d}?)\s+(?P<conj>and|or)\b" % (SERIES_MAX_WORDS if j > i else 2),
+                         rest, re.IGNORECASE)
+        if plain and re.search(r"\b(?:and|or)\b", plain.group("item"), re.IGNORECASE):
+            plain = None
+        found = oxford if (oxford and j > i) else plain
+        if found:
+            drop |= {c + 1 for c in commas[i:j + 1]} | {commas[j] + 1 + found.start("conj")}
+        else:
+            i += 1
+            continue
+        i = j + 1
+    return drop
+
+
 def split_clauses(text, appositives=True, intros=False):
     """[{"start", "end", "text", "sentence", "sentence_id", "sentence_start", "sentence_end"}].
     Each sentence (split_sentences) is cut at "," and ";" (not inside numbers like 1,840) and
     just before the words and / but / which / who / though / while / because / after / before.
+    An "and" inside a noun list ("like heart disease and type 2 diabetes"; see in_list) is not cut,
+    nor a comma series of short items "A, B, and C" (see series_cuts).
     With appositives=True an appositive (see appositive_spans) is not cut off: the cuts at its
     opening comma and inside it are removed, so it stays with the clause it renames.
     With intros=True an introductory phrase at the sentence start (see intro_end) is not cut
@@ -204,6 +264,7 @@ def split_clauses(text, appositives=True, intros=False):
         cuts = {m.end() if m.group() in ",;" else m.start() for m in CLAUSE_CUT.finditer(sentence)}
         for d in DATE_COMMA.finditer(sentence):
             cuts = {c for c in cuts if not (d.start() < c < d.end())}
+        cuts = {c for c in cuts if not in_list(sentence, c)} - series_cuts(sentence)
         if appositives:
             for a, b in appositive_spans(sentence):
                 cuts = {c for c in cuts if not (a < c <= b)}   # keep the cut after the closing comma
