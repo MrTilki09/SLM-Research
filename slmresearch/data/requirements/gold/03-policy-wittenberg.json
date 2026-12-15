@@ -1,0 +1,793 @@
+{
+ "page": "03-policy-wittenberg.txt",
+ "split": "dev",
+ "doc_type": "policy",
+ "requirements": [
+  {
+   "quote": "Personnel using data and information resources (including but not limited to Internet/Intranet/Extranet-related and core systems, computer equipment, software, operating systems, storage media, and network accounts providing electronic messaging), must use them for business purposes in accordance with their job functions and responsibilities, serving the interests of the University and the customers in a legal, ethical, responsible, and secure manner, with respect for the rights of others.",
+   "type": "obligation",
+   "party": "Personnel",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "It is the responsibility of every user of information resources to know the Information Security Policies, Data Governance policies and the acceptable use of information resources",
+   "type": "obligation",
+   "party": "User",
+   "category": "other",
+   "deadline": null,
+   "amount": null,
+   "note": "two duties (know / conduct accordingly); split"
+  },
+  {
+   "quote": "and to conduct their activities accordingly.",
+   "type": "obligation",
+   "party": "User",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Safeguard user accounts and passwords",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "imperative list item; two actions split"
+  },
+  {
+   "quote": "and use them only as authorized",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Respect all pertinent licenses, copyrights, contracts, as well as other restricted and proprietary resources",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "It is expected that users will exercise good judgment regarding the reasonableness of personal use",
+   "type": "obligation",
+   "party": "User",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "'It is expected that users will' commits users to a standard of conduct -> obligation; the second half of the sentence is a background trap"
+  },
+  {
+   "quote": "Notify the appropriate system, network and/or security administrator(s) of any suspected or actual security violations/incidents.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Secure all unattended workstations from unauthorized viewing or use.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "All workstations must be configured to automatically lock after 30 minutes of inactivity",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": "30 minutes",
+   "amount": null
+  },
+  {
+   "quote": "Damaging computer systems",
+   "type": "prohibition",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "list item under the lead-in 'activities that are strictly prohibited'"
+  },
+  {
+   "quote": "Preventing another user from authorized resources",
+   "type": "prohibition",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "list item under the lead-in 'activities that are strictly prohibited'"
+  },
+  {
+   "quote": "Revealing account passwords to others.",
+   "type": "prohibition",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "list item under the lead-in 'activities that are strictly prohibited'"
+  },
+  {
+   "quote": "Users who receive usernames and passwords must keep their usernames and passwords confidential",
+   "type": "obligation",
+   "party": "User",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "and must not share that information with others.",
+   "type": "prohibition",
+   "party": "User",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Using another person's computer account, with or without their permission",
+   "type": "prohibition",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "list item under the lead-in 'activities that are strictly prohibited'"
+  },
+  {
+   "quote": "Providing information about other users to parties outside the University",
+   "type": "prohibition",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "list item under the lead-in 'activities that are strictly prohibited'"
+  },
+  {
+   "quote": "Providing protected students, faculty, staff or vendor information to any unauthorized person",
+   "type": "prohibition",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "list item under the lead-in 'activities that are strictly prohibited'"
+  },
+  {
+   "quote": "Intentionally corrupting, misusing, or stealing software or any other computing resource",
+   "type": "prohibition",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "list item under the lead-in 'activities that are strictly prohibited'"
+  },
+  {
+   "quote": "Sending unsolicited (spam) electronic messaging (e.g., email) and chain letters",
+   "type": "prohibition",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "list item under the lead-in 'activities that are strictly prohibited'"
+  },
+  {
+   "quote": "Forging electronic messaging header information",
+   "type": "prohibition",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "list item under the lead-in 'activities that are strictly prohibited'"
+  },
+  {
+   "quote": "Using electronic messaging, telephone or other communication method, to actively engage in procuring, viewing, or transmitting material that is in violation of sexual harassment or hostile workplace laws or other University policies.",
+   "type": "prohibition",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "list item under the lead-in 'activities that are strictly prohibited'"
+  },
+  {
+   "quote": "Accessing, editing, deleting, copying, or forwarding files or communications of another user in any media (e.g., paper, electronic, video, etc.), unless assigned as a job requirement or with prior consent from the file owner",
+   "type": "prohibition",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "list item under the lead-in 'activities that are strictly prohibited'"
+  },
+  {
+   "quote": "Deleting, editing, or copying files in another person's computer or electronic messaging account",
+   "type": "prohibition",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "list item under the lead-in 'activities that are strictly prohibited'"
+  },
+  {
+   "quote": "Illegal use, including duplication or distribution of copyrighted or University proprietary material, including electronic, hardcopy, audio, and video in any medium",
+   "type": "prohibition",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "list item under the lead-in 'activities that are strictly prohibited'"
+  },
+  {
+   "quote": "Users are forbidden to install software on their computers without the prior approval of their manager and the CIO.",
+   "type": "prohibition",
+   "party": "User",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Procurement of or use of any Software as a Service (SaaS) or other cloud services without the approval of Information Technology",
+   "type": "prohibition",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "list item under the lead-in 'activities that are strictly prohibited'"
+  },
+  {
+   "quote": "Implementation of any information technology component, product or service without the approval of and involvement from IT",
+   "type": "prohibition",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "list item under the lead-in 'activities that are strictly prohibited'"
+  },
+  {
+   "quote": "Removing software from systems, unless assigned as a job requirement or prior consent from Information Technology is obtained",
+   "type": "prohibition",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "list item under the lead-in 'activities that are strictly prohibited'"
+  },
+  {
+   "quote": "Circumventing any of the information security measures of any host, network or account without approval from a member of the senior staff for emergency business purposes",
+   "type": "prohibition",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "list item under the lead-in 'activities that are strictly prohibited'"
+  },
+  {
+   "quote": "Using resources for personal benefit",
+   "type": "prohibition",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "list item under the lead-in 'activities that are strictly prohibited'"
+  },
+  {
+   "quote": "Introducing malicious programs into the information systems",
+   "type": "prohibition",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "list item under the lead-in 'activities that are strictly prohibited'"
+  },
+  {
+   "quote": "Unauthorized modification of configuration files",
+   "type": "prohibition",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "list item under the lead-in 'activities that are strictly prohibited'"
+  },
+  {
+   "quote": "Knowingly executing a program that may hamper normal activities without prior authorization",
+   "type": "prohibition",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "list item under the lead-in 'activities that are strictly prohibited'"
+  },
+  {
+   "quote": "Operating a wireless network or allowing other computers to connect to your computer wirelessly",
+   "type": "prohibition",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "list item under the lead-in 'activities that are strictly prohibited'"
+  },
+  {
+   "quote": "Users must not reveal any information about the University’s clients, staff, faculty or students, which is not already publicly available without expressed written permission from their manager",
+   "type": "prohibition",
+   "party": "User",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Unauthorized disclosure of confidential information to individuals outside the University and to individuals within the University without a business need, legal or regulatory requirement",
+   "type": "prohibition",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "list item under the lead-in 'activities that are strictly prohibited'"
+  },
+  {
+   "quote": "Disclosure of Personally Identifiable Information (PII) such as social security numbers, bank/credit card numbers, driver’s license/id numbers, etc. and any other information classified as confidential, personal or sensitive to any unauthorized individual within the University without a business need",
+   "type": "prohibition",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "list item under the lead-in 'activities that are strictly prohibited'"
+  },
+  {
+   "quote": "Disclosure of PII to any individual outside of the University unless there is a legal or regulatory requirement",
+   "type": "prohibition",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "list item under the lead-in 'activities that are strictly prohibited'"
+  },
+  {
+   "quote": "Unencrypted transmission of PII (and confidential, personal and sensitive information), trade secrets, proprietary financial information and financial account numbers such as in the body of or an attachment to an electronic message, via File Transfer Protocol (FTP), via instant messenger or via fax",
+   "type": "prohibition",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "list item under the lead-in 'activities that are strictly prohibited'"
+  },
+  {
+   "quote": "Storing confidential information including PII (and confidential, personal, and sensitive information), trade secrets, proprietary financial information or financial account numbers on laptop computers and mobile computing devices unless no alternative exists",
+   "type": "prohibition",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "list item under the lead-in 'activities that are strictly prohibited'"
+  },
+  {
+   "quote": "and then it must be encrypted",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "separate duty to encrypt when storage on laptops is unavoidable; split from the prohibition"
+  },
+  {
+   "quote": "Unlawful content or application downloads from the internet are strictly forbidden.",
+   "type": "prohibition",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "If downloads are required for business use, contact IT for proper arrangements",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "conditional imperative"
+  },
+  {
+   "quote": "Under no circumstance is a user authorized to engage in any activity deemed illegal by international, federal, state, or other local laws while utilizing University’s assets",
+   "type": "prohibition",
+   "party": "User",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Under no circumstances may a user disable anti-virus software or alter anti-virus software settings",
+   "type": "prohibition",
+   "party": "User",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Under no circumstances may a user disable firewall software or alter firewall software settings",
+   "type": "prohibition",
+   "party": "User",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Users shall not open any electronic messaging attachments that are not expected, or are from unknown addresses, or appear in any way suspicious",
+   "type": "prohibition",
+   "party": "User",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Users must not perform vulnerability scans, monitor network traffic, attempt to elevate rights or privileges, or gain access to information not expressly intended for them",
+   "type": "prohibition",
+   "party": "User",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "one modal governing a list of verbs; kept as one item"
+  },
+  {
+   "quote": "Users must be extremely cautious about the use of instant message applications, as these applications are insecure.",
+   "type": "obligation",
+   "party": "User",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Sensitive information must not be shared through this mechanism",
+   "type": "prohibition",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "To ensure compliance with this policy, Wittenberg University may perform periodic monitoring of systems, networks, and associated equipment at any time.",
+   "type": "permission",
+   "party": "University",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Personnel using any Wittenberg University information resources consent to disclose the contents of any files or information stored or passed-through the University’s equipment.",
+   "type": "obligation",
+   "party": "Personnel",
+   "category": "other",
+   "deadline": null,
+   "amount": null,
+   "note": "binding consent stated without a modal"
+  },
+  {
+   "quote": "All data contained on or passing through the University’s assets is subject to monitoring",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "binding rule without modal; sentence split in two"
+  },
+  {
+   "quote": "and remains the property of the University.",
+   "type": "obligation",
+   "party": null,
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Supervisors must provide explicit approval to users who need IT resources to do their jobs.",
+   "type": "obligation",
+   "party": "Supervisor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The CIO must provide explicit approval to third parties to use IT resources.",
+   "type": "obligation",
+   "party": "CIO",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The CIO must provide explicit approval to any user or third party wishing to add a new device to the network",
+   "type": "obligation",
+   "party": "CIO",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Multi-factor authentication (MFA) is required in order to use all core applications",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Users must not access unauthorized systems or data resources, or utilize functions that are not necessary for the performance of the user’s duties",
+   "type": "prohibition",
+   "party": "User",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "IT shall maintain a list of all University owned devices and personnel with access to the University distributed computing environment.",
+   "type": "obligation",
+   "party": "IT",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "IT shall ensure all University owned devices are labeled with at least the name of the owner, contact information and purpose",
+   "type": "obligation",
+   "party": "IT",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "A list of acceptable uses of technology and acceptable network locations shall be maintained by IT",
+   "type": "obligation",
+   "party": "IT",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The University procurement department shall maintain the definitive list of all University approved products.",
+   "type": "obligation",
+   "party": "University procurement department",
+   "category": "other",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Staff, students, faculty, contractors, consultants, temporary employees, volunteers, and all personnel affiliated via third parties shall sign an agreement to comply and be governed by this policy and the Wittenberg University Information Security Policies and handbooks relevant to each user on an annual basis",
+   "type": "obligation",
+   "party": "Staff, students, faculty, contractors, consultants, temporary employees, volunteers, and all personnel affiliated via third parties",
+   "category": "other",
+   "deadline": "on an annual basis",
+   "amount": null
+  },
+  {
+   "quote": "For staff with access to credit card data or sensitive information, background checks will be performed.",
+   "type": "obligation",
+   "party": null,
+   "category": "eligibility",
+   "deadline": null,
+   "amount": null,
+   "note": "'will' in a policy that sets a binding rule (checks are mandatory for this staff), not a description of a tender process"
+  },
+  {
+   "quote": "Only the Chief Information Officer (CIO) or a designated appointee is authorized to make exceptions to this policy.",
+   "type": "permission",
+   "party": "CIO",
+   "category": "other",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Any requests for exceptions shall be made using the “Request for Policy Exception” form",
+   "type": "obligation",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "and a copy maintained by the CIO.",
+   "type": "obligation",
+   "party": "CIO",
+   "category": "other",
+   "deadline": null,
+   "amount": null,
+   "note": "elliptical second duty ('[shall be] maintained by the CIO'); split"
+  },
+  {
+   "quote": "A Supervisor, Department Manager, Dean, or Vice President will address violations of this policy by faculty and staff members",
+   "type": "obligation",
+   "party": "Supervisor, Department Manager, Dean, or Vice President",
+   "category": "penalties",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "and have full authority to sanction an immediate stop to the actions in question.",
+   "type": "permission",
+   "party": "Supervisor, Department Manager, Dean, or Vice President",
+   "category": "penalties",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Appeals from any formal disciplinary action taken against a staff member must follow the appeal procedures outlined in the Employee Manual.",
+   "type": "obligation",
+   "party": null,
+   "category": "penalties",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The Vice President of Student Development (or designee) will address violations of this policy by students.",
+   "type": "obligation",
+   "party": "Vice President of Student Development",
+   "category": "penalties",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The University makes no warranties of any kind, whether expressed or implied, with respect to the information technology services it provides.",
+   "type": "obligation",
+   "party": "University",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null,
+   "note": "liability/warranty disclaimer stated as a binding rule without a modal; recorded as obligation ('statements without a modal that set a rule'), category commercial"
+  },
+  {
+   "quote": "The University will not be responsible for damages resulting from the use of communication facilities and services, including, but not limited to, loss of data resulting from delays, non-deliveries, missed deliveries, service interruptions caused by the negligence of a University staff, or by the user's error or omissions.",
+   "type": "obligation",
+   "party": "University",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null,
+   "note": "liability/warranty disclaimer stated as a binding rule without a modal; recorded as obligation ('statements without a modal that set a rule'), category commercial"
+  },
+  {
+   "quote": "Use of any information obtained via the Internet is at the user's risk.",
+   "type": "obligation",
+   "party": "User",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null,
+   "note": "risk allocation stated as a binding rule without a modal"
+  },
+  {
+   "quote": "The University specifically denies any responsibility for the accuracy or quality of information obtained through its electronic communication facilities and services, except material represented as an official University record.",
+   "type": "obligation",
+   "party": "University",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null,
+   "note": "liability/warranty disclaimer stated as a binding rule without a modal; recorded as obligation ('statements without a modal that set a rule'), category commercial"
+  },
+  {
+   "quote": "The University also does not accept responsibility for removing material that some users may consider defamatory or otherwise offensive.",
+   "type": "obligation",
+   "party": "University",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null,
+   "note": "liability/warranty disclaimer stated as a binding rule without a modal; recorded as obligation ('statements without a modal that set a rule'), category commercial"
+  },
+  {
+   "quote": "Users: Use information resources with good judgment and in compliance with information security policies",
+   "type": "obligation",
+   "party": "User",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "responsibility table row; two duties split"
+  },
+  {
+   "quote": "and report any inappropriate use of information resources to the Information Technology Department",
+   "type": "obligation",
+   "party": "User",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Supervisors: Ensure that personnel understand and agree with this IT Acceptable Use Policy",
+   "type": "obligation",
+   "party": "Supervisor",
+   "category": "other",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Business Owners/Individuals on Senior Staff: Implement measures to protect their resources",
+   "type": "obligation",
+   "party": "Business Owners/Individuals on Senior Staff",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "and monitor them against inappropriate use",
+   "type": "obligation",
+   "party": "Business Owners/Individuals on Senior Staff",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "IT Staff: Help to implement security solutions in compliance with this policy",
+   "type": "obligation",
+   "party": "IT Staff",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "and assist business owners implementing measures to protect their resources against inappropriate use",
+   "type": "obligation",
+   "party": "IT Staff",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Chief Information Officer or their designates: Maintain the information security program",
+   "type": "obligation",
+   "party": "CIO",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "and monitor compliance with the Information Security Policies",
+   "type": "obligation",
+   "party": "CIO",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  }
+ ],
+ "traps": [
+  {
+   "type": "background",
+   "quote": "To accommodate users, Wittenberg University understands users will access the Internet for personal needs periodically",
+   "note": "'will' describes expected behaviour, not a duty or an explicit grant"
+  },
+  {
+   "type": "background",
+   "quote": "any questions regarding appropriate use will be decided by management.",
+   "note": "'will' describes how questions are handled"
+  },
+  {
+   "type": "hedge",
+   "quote": "and users should log off or lock their machines during extended periods of inactivity.",
+   "note": "'should' = recommendation"
+  },
+  {
+   "type": "heading",
+   "quote": "Unacceptable Use",
+   "note": "section heading that reads like a prohibition"
+  },
+  {
+   "type": "background",
+   "quote": "Personnel using Wittenberg University’s information resources in opposition to this policy may be subject to limitations on the use of these resources, suspension of privileges (including internet access), as well as disciplinary and/or legal action, including termination of employment.",
+   "note": "'may be subject to' = possible consequence, like 'may result in'"
+  },
+  {
+   "type": "background",
+   "quote": "Any user found to have violated this policy may be subject to disciplinary action, up to and including notifying the appropriate law enforcement authorities of any unlawful activity and to cooperate in any investigation of such activity.",
+   "note": "possible consequence"
+  },
+  {
+   "type": "background",
+   "quote": "Users are advised, however, that dissemination of such material may subject them to liability in other forums.",
+   "note": "warning of a possible consequence"
+  },
+  {
+   "type": "heading",
+   "quote": "Role: Responsibility",
+   "note": "table header containing a cue word"
+  },
+  {
+   "type": "background",
+   "quote": "This policy is a component of Wittenberg University information security program that is intended to comply with the PCI-DSS, FERPA, Gramm Leach Bliley Act and other regulations.",
+   "note": "describes purpose; 'comply' is not a duty here"
+  }
+ ]
+}

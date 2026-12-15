@@ -1,1 +1,4 @@
-{"version": "0.0.1", "configurations": [{"name": "slmresearch-page", "runtimeExecutable": "slmresearch/.venv/Scripts/python.exe", "runtimeArgs": ["-m", "slmresearch", "--config", "slmresearch/config.yaml", "serve"], "port": 8765}]}
+{"version": "0.0.1", "configurations": [
+  {"name": "slmresearch-page", "runtimeExecutable": "slmresearch/.venv/Scripts/python.exe", "runtimeArgs": ["-m", "slmresearch", "--config", "slmresearch/config.yaml", "serve"], "port": 8765},
+  {"name": "slmresearch-req", "runtimeExecutable": "slmresearch/.venv/Scripts/python.exe", "runtimeArgs": ["-m", "slmresearch", "--config", "slmresearch/config.yaml", "serve", "--port", "8766"], "port": 8766}
+]}

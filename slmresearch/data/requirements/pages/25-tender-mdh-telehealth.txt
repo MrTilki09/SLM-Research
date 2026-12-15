@@ -1,0 +1,194 @@
+Rev. 07.01.2025
+State of Minnesota
+Minnesota Department of Health
+
+REQUEST FOR PROPOSAL
+Rural Health Transformation Program: Rural Telehealth Services Center Needs Assessment
+Swift ID: 2000018606
+Date Posted: August 14, 2026
+• Responses must be received not later than 12:00 PM Central Time, September 14, 2026
+• Late responses will not be considered
+• As of July 1, 2025, certain terms are unenforceable in state contracts. See Session Laws, 2025 Regular Session,
+Chapter 39, Article 2, Sec. 45.
+
+Minnesota’s Commitment to Diversity and Inclusion
+The State of Minnesota is committed to diversity and inclusion in its public procurement process. The goal is to
+ensure that those providing goods and services to the State are representative of our Minnesota communities and
+include businesses owned by minorities, women, veterans, and those with substantial physical disabilities.
+Creating broader opportunities for historically under-represented groups provides for additional options and
+greater competition in the marketplace, creates stronger relationships and engagement within our communities,
+and fosters economic development and equality.
+To further this commitment, the Department of Administration operates a program for Minnesota-based small
+businesses owned by minorities, women, veterans, and those with substantial physical disabilities. For additional
+information on this program, or to determine eligibility, please call 651.201.2402 or go to the Office of Equity in
+Procurement home page, at https://mn.gov/admin/business/vendor-info/oep/.
+SPECIAL NOTICE: This is a request for proposal. It does not obligate the State of Minnesota to award a contract or
+complete the proposed program, and the State reserves the right to cancel this solicitation if it is considered in its best
+interest.
+This Request for Proposal is supported by the Centers for Medicare & Medicaid Services (CMS) of the U.S. Department
+of Health and Human Services (HHS) as part of a financial assistance award totaling $193,090,618.14 with 100 percent
+funded by CMS/HHS. The contents are those of the author(s) and do not necessarily represent the official views of,
+nor an endorsement, by CMS/HHS, or the U.S. Government.
+
+This Solicitation requires proposals to be submitted through the SWIFT Supplier Portal. Please
+note the security changes below that may impact responders from submitting a timely
+response.
+
+SWIFT SUPPLIER PORTAL SECURITY CHANGES
+There are new security measures that the Minnesota Management and Budget implemented
+on October 16, 2022. It is a new multi-factor authentication (MFA) to enhance the security of
+the State of Minnesota Supplier Portal. MFA is an authentication method that requires bidders
+and suppliers provide two verification factors to log into the SWIFT Supplier Portal. The goal of
+MFA is to create a layered defense that makes it more difficult for unauthorized system access
+to occur.
+For information about these changes, please refer to the SWIFT Supplier Portal Multi-Factor
+Authentication FAQ document.
+If you have not done so already, please make sure to log into the SWIFT Supplier Portal as
+soon as possible to get this authentication set up early so there are no issues when submitting
+a response to an RFP.
+You are strongly encouraged to set your MFA during business hours of 8:00 A.M. to 4:00 P.M.,
+Central Time, Monday through Friday. You may experience delay setting your MFA after
+hours.
+
+TABLE OF CONTENTS
+Solicitation Content
+
+Solicitation Attachments
+• Attachment A: Responder Declarations
+• Attachment B: Exceptions to State's Terms and Conditions
+• Attachment C: Cost Detail
+• Attachment D: Responder Form
+o Workforce and Equal Pay Declaration Page
+• Attachment E: Work Samples
+
+Sample Contract
+• Exhibit A: Contract Terms
+• Exhibit B: Insurance Requirements
+• Exhibit C: Specifications, Duties, and Scope of Work
+• Exhibit D: Pricing
+• Exhibit E: Federal Award Compliance Requirements
+
+SECTION 1 – INSTRUCTIONS TO RESPONDERS
+Steps for
+Completing Your
+Response
+Follow the steps below to complete your response to this Solicitation:
+Step 1: Read the solicitation documents and ask questions, if any
+Step 2: Write your response
+Step 3: Submit your response
+Incomplete
+Submittals
+A response must be submitted along with any required additional documents. Incomplete
+responses that materially deviate from the required format and content may be rejected.
+STEP 1 – READ THE SOLICITATION DOCUMENT & ASK QUESTIONS, IF ANY
+How to Ask
+Questions
+
+The contact person for questions is:
+Zomi Bloom, State Program Administrator Principal
+Minnesota Department of Health
+grants.ruraltransformation.mdh@state.mn.us
+Questions should be emailed to the contact by September 2, 2026
+Other personnel are not authorized to answer questions regarding this Solicitation.
+
+STEP 2 – WRITE YOUR RESPONSE
+
+The Response Content section is in this link to Section 4. Prepare a written response and
+supply all requested content. Responses should address the requested information and
+documents detailed in Section 4. DO NOT INCLUDE Non-Public/Trade Secret data (as defined in
+this link to Minn. Stat. § 13.37).
+Review, sign, and include the Responder Declarations with your response.
+STEP 3 –SUBMIT YOUR RESPONSE
+
+Where to Send
+Your Response
+
+All responses to this solicitation (termed an “Event” within SWIFT) must be submitted through
+SWIFT using the Supplier portal (https://mn.gov/supplier). Training and documentation on how
+to submit your response is available through the Supplier portal link above. Fax, e-mail, and
+printed responses will not be accepted or considered. All costs incurred in responding to this
+solicitation will be borne by the responder.
+Late responses will not be considered. Responses received after End Date above will not be
+considered, even if errors or delays were caused by issues outside of responders’ control. If
+you need assistance please contact the SWIFT Vendor Assistance Helpline at 651-201-8100,
+Option 1, and then Option 1.
+By submitting a response, your company is making a binding legal offer for the period of time
+set forth below in Section 6, Conditions of Offer.
+
+SECTION 2 – SUMMARY OF SCOPE
+Procurement Overview and Goals.
+The federal Rural Health Transformation Program (RHTP) was created by H.R.1 (Section 71401 of Public Law 119- 21) on
+July 4, 2025. It is a federal initiative to help state governments support rural communities in improving health care
+access, quality, and outcomes by transforming the health care delivery ecosystem. The RHTP focuses on promoting
+innovation, strategic partnerships, infrastructure development, and workforce investment in rural communities. The
+federal program will grant up to $50 billion to states over five budget periods.
+The Minnesota Department of Health (“MDH”) is requesting proposals to conduct a needs assessment and develop a
+design proposal for a potential Rural Telehealth Services Center (RTSC) in Minnesota. The needs assessment will identify
+gaps in services for rural providers in connecting with peers and patients via telehealth. The subsequent design proposal
+will outline options for a Minnesota-based RTSC or alternative models that meet the identified needs.
+The RTSC could coordinate and support regional telehealth needs, potentially in partnership with existing local
+telehealth hubs or providers. Focus areas for the RTSC could include:
+• Address fragmentation and gaps in services to rural healthcare facilities, emergency medical services, and
+communities
+• Facilitate connections to specialty services so patients can receive care close to home
+• Building structures to support operations, such as staffing; providers; pathways toward community buy-in and
+stakeholder engagement; credentialing; and compliance with state and federal laws, licensure boards, and
+healthcare organization policies.
+This request for proposal will serve the State of Minnesota in exploring the feasibility, structure, and potential
+development of a telehealth services center. The selected vendor will be responsible for conducting the needs
+assessment, developing RTSC design options, and producing all deliverables described in this solicitation.
+
+Tasks and Deliverables.
+The recipient of this RFP will use funds to design a work plan, conduct project management, develop an interim needs
+assessment, produce a final report, and summarize findings and recommendations in a PowerPoint slide deck. Details on
+the deliverables are as follows:
+
+Deliverable 1: Work Plan. The vendor will provide MDH with a comprehensive project work plan and timeline that
+includes a detailed schedule of all tasks.
+
+Deliverable 2: Project Management. The vendor will:
+• Participate in regular, virtual meetings with MDH, including a kick-off call within 5 days of contract execution
+and monthly project check-ins throughout the contract period.
+• Submit written progress reports that will also serve as agendas for each check-in meeting.
+• Provide ample time for MDH to provide input during the project period and review and provide feedback on the
+work plan, proposed methodology, and all draft content and deliverables. This includes at least 14 calendar days
+to review and provide feedback on the interim needs assessment, and 14 calendar days to review and provide
+feedback on the final report. The vendor should plan for an additional 14 calendar days to complete their edits
+in response to MDH feedback and return the deliverable by the deadline.
+Deliverable 3: Interim Needs Assessment. The vendor will deliver an interim needs assessment at the six-month mark.
+Methods will be identified by the vendor and approved by MDH in advance during a project management meeting. The
+report will include:
+
+o Identification of gaps in care that could be filled by the RTSC or coordinated by the RTSC
+o Standardized equipment needed for rural providers to connect with one another
+o Priority specialty service lines appropriate for telehealth delivery
+o Challenges faced by rural healthcare providers in ensuring continuity of care
+o Structural and regulatory barriers involved in providing services by telehealth, including but not limited
+to credentialing, regulatory environment, reimbursement, staffing needs, policies and procedures,
+organizational structure, and workflows
+o Identification of sustainable collaboration models between rural providers and specialty services,
+including support for complex care locally when a patient cannot be moved
+Deliverable 4: Final Report. At or before 12 months, the vendor will submit a written final report to MDH before final
+deliverables are approved for payment. Methods will be identified by the vendor and approved by MDH at a project
+management meeting. The report will include the following sections:
+• Finalized needs assessment: this includes content from the interim needs assessment with edits and additional
+content as directed by MDH
+• Proposal for a RTSC or alternative model of service delivery that could meet the identified needs. This section
+should include the following components:
+o Identification of regional and/or statewide partners for planning and operation of the RTSC
+o Proposed models for organizational structure with identification of strengths and weaknesses
+o Operational and capital investment costs for establishing the RTSC based on proposed organizational
+structure(s)
+o Barriers to creating a centralized set of programs and how to mitigate these
+The final report should be written in plain language. The report should follow the RHTP style guide that will be provided
+by MDH and be in an accessible format per the State of Minnesota Standards found
+here: https://osp.admin.mn.gov/sites/osp/files/pdf/accessibility_standard.pdf.
+Deliverable 5: Summary Presentation. The vendor will prepare and submit to MDH a PowerPoint presentation that
+summarizes findings and recommendations.
+Desired Vendor Qualifications.
+▪ Located in Minnesota or have demonstrated familiarity with Minnesota’s health care telehealth landscape
+▪ For-profit or not-for-profit entities that demonstrate extensive experience:
+▪ Conducting needs assessments and evaluations
+▪ Developing resources that support rural healthcare, especially in telehealth
+▪ Developing the structure for coalitions around service delivery
+▪ Organizations with sufficiently developed capacity and infrastructure to achieve the deliverables

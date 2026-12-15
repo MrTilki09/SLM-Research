@@ -10,8 +10,11 @@ SPLITS = ["dev", "heldout"]  # subtotal order; a page without "split" counts as 
 
 
 def gold_pages(config):
-    """[(page path, gold dict)] for every page in data/pages that has a gold file."""
+    """[(page path, gold dict)] for every page in data/pages that has a gold file (none if the folder is missing,
+    e.g. a user project with no test pages)."""
     out = []
+    if not config.pages.is_dir():
+        return out
     for page in sorted(config.pages.iterdir()):
         gold = config.gold / f"{page.stem}.json"
         if page.suffix.lower() in PAGE_SUFFIXES and gold.exists():
@@ -21,6 +24,18 @@ def gold_pages(config):
 
 def ratio(a, b):
     return round(a / b, 3) if b else None
+
+
+NOT_A_START = {"and", "but", "which", "who", "whom", "whose", "though", "while", "because", "after", "before",
+               "it", "its", "they", "their", "them", "this", "these", "those", "he", "she", "his", "her",
+               "or", "so", "then", "where", "when", "creating", "making", "including"}
+
+
+def is_standalone(claim):
+    """Readable on its own, by a code rule: at least 4 words and it does not start with a
+    connector or a pronoun (so it names what it is about)."""
+    words = claim.split()
+    return len(words) >= 4 and words[0].strip("\"'(").lower() not in NOT_A_START
 
 
 # scorer name -> (text matching mode in verify.py, one-to-one crediting)
@@ -71,8 +86,20 @@ def score_page(result, gold, threshold, one_to_one=False, claim_threshold=0.8):
     merged = [(f, [keys[i]["claim"] for i in hits]) for f, hits in zip(kept, kept_hits)]
     merged = [(f, cs) for f, cs in merged if len(cs) > 1]
     extra = clause_metrics(result, keys, traps, threshold) if result.get("units") else {}
+    # claim quality: a kept fact credited to a key fact whose claim covers >= threshold of the
+    # key's *claim* words (the quote is what earns the credit; this checks the readable claim)
+    claim_match = sum(1 for f, hits in zip(kept, kept_hits) for i in hits
+                      if keys[i].get("claim") and gold_overlap(keys[i]["claim"], f.get("claim") or f["quote"]) >= threshold)
+    if result.get("units") is not None:
+        from .pipeline import is_fragment
+        extra.update(standalone=sum(is_standalone(f.get("claim") or f["quote"]) for f in kept),
+                     fragments=sum(is_fragment(f) for f in kept),
+                     claims_written=sum(bool(f.get("claim_written")) for f in kept),
+                     claims_rejected=sum(bool(f.get("claim_error")) for f in kept),
+                     claim_calls=len(result.get("claim_calls") or []))
     return {
         **extra,
+        "claim_match": claim_match,
         "calls": len(calls),
         "call_errors": sum(c["call_failed"] for c in calls),
         "valid_outputs": sum(c["facts"] is not None for c in calls),
@@ -302,7 +329,8 @@ def eval_settings(job, config, runs, scorer, replay, baseline=None):
             "sentences_per_chunk": config.sentences_per_chunk,
             "sentence_overlap": config.sentence_overlap, "no_chunking": config.no_chunking,
             "votes": config.votes, "runs": runs, "match_threshold": config.match_threshold,
-            "scorer": scorer, "replay": replay or ""}
+            "scorer": scorer, "replay": replay or "", "write_claims": config.write_claims,
+            "clause_appositives": config.clause_appositives}
 
 
 def eval_and_report(job, client, config, runs=1, question="", scorer="new", replay=None, baseline=None):

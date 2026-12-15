@@ -1,0 +1,103 @@
+The Management of Health and Safety at Work Regulations 1999 (SI 1999/3242) - excerpt: regulations 3, 5, 8 and 10 (as made)
+
+Risk assessment
+
+3.—(1) Every employer shall make a suitable and sufficient assessment of—
+
+(a) the risks to the health and safety of his employees to which they are exposed whilst they are at work; and
+
+(b) the risks to the health and safety of persons not in his employment arising out of or in connection with the conduct by him of his undertaking,
+
+for the purpose of identifying the measures he needs to take to comply with the requirements and prohibitions imposed upon him by or under the relevant statutory provisions and by Part II of the Fire Precautions (Workplace) Regulations 1997.
+
+(2) Every self-employed person shall make a suitable and sufficient assessment of—
+
+(a) the risks to his own health and safety to which he is exposed whilst he is at work; and
+
+(b) the risks to the health and safety of persons not in his employment arising out of or in connection with the conduct by him of his undertaking,
+
+for the purpose of identifying the measures he needs to take to comply with the requirements and prohibitions imposed upon him by or under the relevant statutory provisions.
+
+(3) Any assessment such as is referred to in paragraph (1) or (2) shall be reviewed by the employer or self-employed person who made it if—
+
+(a) there is reason to suspect that it is no longer valid; or
+
+(b) there has been a significant change in the matters to which it relates; and where as a result of any such review changes to an assessment are required, the employer or self-employed person concerned shall make them.
+
+(4) An employer shall not employ a young person unless he has, in relation to risks to the health and safety of young persons, made or reviewed an assessment in accordance with paragraphs (1) and (5).
+
+(5) In making or reviewing the assessment, an employer who employs or is to employ a young person shall take particular account of—
+
+(a) the inexperience, lack of awareness of risks and immaturity of young persons;
+
+(b) the fitting-out and layout of the workplace and the workstation;
+
+(c) the nature, degree and duration of exposure to physical, biological and chemical agents;
+
+(d) the form, range, and use of work equipment and the way in which it is handled;
+
+(e) the organisation of processes and activities;
+
+(f) the extent of the health and safety training provided or to be provided to young persons; and
+
+(g) risks from agents, processes and work listed in the Annex to Council Directive 94/33/EC on the protection of young people at work.
+
+(6) Where the employer employs five or more employees, he shall record—
+
+(a) the significant findings of the assessment; and
+
+(b) any group of his employees identified by it as being especially at risk.
+
+Health and safety arrangements
+
+5.—(1) Every employer shall make and give effect to such arrangements as are appropriate, having regard to the nature of his activities and the size of his undertaking, for the effective planning, organisation, control, monitoring and review of the preventive and protective measures.
+
+(2) Where the employer employs five or more employees, he shall record the arrangements referred to in paragraph (1).
+
+Procedures for serious and imminent danger and for danger areas
+
+8.—(1) Every employer shall—
+
+(a) establish and where necessary give effect to appropriate procedures to be followed in the event of serious and imminent danger to persons at work in his undertaking;
+
+(b) nominate a sufficient number of competent persons to implement those procedures in so far as they relate to the evacuation from premises of persons at work in his undertaking; and
+
+(c) ensure that none of his employees has access to any area occupied by him to which it is necessary to restrict access on grounds of health and safety unless the employee concerned has received adequate health and safety instruction.
+
+(2) Without prejudice to the generality of paragraph (1)(a), the procedures referred to in that sub-paragraph shall—
+
+(a) so far as is practicable, require any persons at work who are exposed to serious and imminent danger to be informed of the nature of the hazard and of the steps taken or to be taken to protect them from it;
+
+(b) enable the persons concerned (if necessary by taking appropriate steps in the absence of guidance or instruction and in the light of their knowledge and the technical means at their disposal) to stop work and immediately proceed to a place of safety in the event of their being exposed to serious, imminent and unavoidable danger; and
+
+(c) save in exceptional cases for reasons duly substantiated (which cases and reasons shall be specified in those procedures), require the persons concerned to be prevented from resuming work in any situation where there is still a serious and imminent danger.
+
+(3) A person shall be regarded as competent for the purposes of paragraph (1)(b) where he has sufficient training and experience or knowledge and other qualities to enable him properly to implement the evacuation procedures referred to in that sub-paragraph.
+
+Information for employees
+
+10.—(1) Every employer shall provide his employees with comprehensible and relevant information on—
+
+(a) the risks to their health and safety identified by the assessment;
+
+(b) the preventive and protective measures;
+
+(c) the procedures referred to in regulation 8(1)(a) and the measures referred to in regulation 4(2)(a) of the Fire Precautions (Workplace) Regulations 1997;
+
+(d) the identity of those persons nominated by him in accordance with regulation 8(1)(b) and regulation 4(2)(b) of the Fire Precautions (Workplace) Regulations 1997; and
+
+(e) the risks notified to him in accordance with regulation 11(1)(c).
+
+(2) Every employer shall, before employing a child, provide a parent of the child with comprehensible and relevant information on—
+
+(a) the risks to his health and safety identified by the assessment;
+
+(b) the preventive and protective measures; and
+
+(c) the risks notified to him in accordance with regulation 11(1)(c).
+
+(3) The reference in paragraph (2) to a parent of the child includes—
+
+(a) in England and Wales, a person who has parental responsibility, within the meaning of section 3 of the Children Act 1989, for him; and
+
+(b) in Scotland, a person who has parental rights, within the meaning of section 8 of the Law Reform (Parent and Child) (Scotland) Act 1986 for him.

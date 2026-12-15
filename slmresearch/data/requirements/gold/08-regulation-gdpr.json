@@ -1,0 +1,302 @@
+{
+ "page": "08-regulation-gdpr.txt",
+ "split": "heldout",
+ "doc_type": "regulation",
+ "requirements": [
+  {
+   "quote": "Where processing is to be carried out on behalf of a controller, the controller shall use only processors providing sufficient guarantees to implement appropriate technical and organisational measures in such a manner that processing will meet the requirements of this Regulation and ensure the protection of the rights of the data subject.",
+   "type": "obligation",
+   "party": "controller",
+   "category": "eligibility",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The processor shall not engage another processor without prior specific or general written authorisation of the controller.",
+   "type": "prohibition",
+   "party": "processor",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "In the case of general written authorisation, the processor shall inform the controller of any intended changes concerning the addition or replacement of other processors, thereby giving the controller the opportunity to object to such changes.",
+   "type": "obligation",
+   "party": "processor",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Processing by a processor shall be governed by a contract or other legal act under Union or Member State law, that is binding on the processor with regard to the controller and that sets out the subject-matter and duration of the processing, the nature and purpose of the processing, the type of personal data and categories of data subjects and the obligations and rights of the controller.",
+   "type": "obligation",
+   "party": null,
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "processes the personal data only on documented instructions from the controller, including with regard to transfers of personal data to a third country or an international organisation, unless required to do so by Union or Member State law to which the processor is subject;",
+   "type": "obligation",
+   "party": "processor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "List item of 'That contract ... shall stipulate ... that the processor:' (lead-in not a separate item). Point (a) holds two independent duties; split."
+  },
+  {
+   "quote": "in such a case, the processor shall inform the controller of that legal requirement before processing, unless that law prohibits such information on important grounds of public interest;",
+   "type": "obligation",
+   "party": "processor",
+   "category": "technical",
+   "deadline": "before processing",
+   "amount": null
+  },
+  {
+   "quote": "ensures that persons authorised to process the personal data have committed themselves to confidentiality or are under an appropriate statutory obligation of confidentiality;",
+   "type": "obligation",
+   "party": "processor",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "takes all measures required pursuant to Article 32;",
+   "type": "obligation",
+   "party": "processor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "respects the conditions referred to in paragraphs 2 and 4 for engaging another processor;",
+   "type": "obligation",
+   "party": "processor",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "taking into account the nature of the processing, assists the controller by appropriate technical and organisational measures, insofar as this is possible, for the fulfilment of the controller’s obligation to respond to requests for exercising the data subject’s rights laid down in Chapter III;",
+   "type": "obligation",
+   "party": "processor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "assists the controller in ensuring compliance with the obligations pursuant to Articles 32 to 36 taking into account the nature of processing and the information available to the processor;",
+   "type": "obligation",
+   "party": "processor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "at the choice of the controller, deletes or returns all the personal data to the controller after the end of the provision of services relating to processing,",
+   "type": "obligation",
+   "party": "processor",
+   "category": "technical",
+   "deadline": "after the end of the provision of services relating to processing",
+   "amount": null,
+   "note": "Point (g) split: delete-or-return, and delete existing copies."
+  },
+  {
+   "quote": "and deletes existing copies unless Union or Member State law requires storage of the personal data;",
+   "type": "obligation",
+   "party": "processor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "makes available to the controller all information necessary to demonstrate compliance with the obligations laid down in this Article",
+   "type": "obligation",
+   "party": "processor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "Point (h) split: make information available, and allow for/contribute to audits."
+  },
+  {
+   "quote": "allow for and contribute to audits, including inspections, conducted by the controller or another auditor mandated by the controller.",
+   "type": "obligation",
+   "party": "processor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "the processor shall immediately inform the controller if, in its opinion, an instruction infringes this Regulation or other Union or Member State data protection provisions.",
+   "type": "obligation",
+   "party": "processor",
+   "category": "technical",
+   "deadline": "immediately",
+   "amount": null
+  },
+  {
+   "quote": "Taking into account the state of the art, the costs of implementation and the nature, scope, context and purposes of processing as well as the risk of varying likelihood and severity for the rights and freedoms of natural persons, the controller and the processor shall implement appropriate technical and organisational measures to ensure a level of security appropriate to the risk,",
+   "type": "obligation",
+   "party": "controller and the processor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "Lead-in states its own requirement (security appropriate to the risk), so it is an item; the four points listed 'inter alia as appropriate' are also counted as items (measures to implement where appropriate), a borderline call versus 'example'."
+  },
+  {
+   "quote": "the pseudonymisation and encryption of personal data;",
+   "type": "obligation",
+   "party": "controller and the processor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "the ability to ensure the ongoing confidentiality, integrity, availability and resilience of processing systems and services;",
+   "type": "obligation",
+   "party": "controller and the processor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "the ability to restore the availability and access to personal data in a timely manner in the event of a physical or technical incident;",
+   "type": "obligation",
+   "party": "controller and the processor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "a process for regularly testing, assessing and evaluating the effectiveness of technical and organisational measures for ensuring the security of the processing.",
+   "type": "obligation",
+   "party": "controller and the processor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "In assessing the appropriate level of security account shall be taken in particular of the risks that are presented by processing, in particular from accidental or unlawful destruction, loss, alteration, unauthorised disclosure of, or access to personal data transmitted, stored or otherwise processed.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Adherence to an approved code of conduct as referred to in Article 40 or an approved certification mechanism as referred to in Article 42 may be used as an element by which to demonstrate compliance with the requirements set out in paragraph 1 of this Article.",
+   "type": "permission",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "'may be used' gives controllers/processors an option for demonstrating compliance; counted as permission."
+  },
+  {
+   "quote": "The controller and processor shall take steps to ensure that any natural person acting under the authority of the controller or the processor who has access to personal data does not process them except on instructions from the controller, unless he or she is required to do so by Union or Member State law.",
+   "type": "obligation",
+   "party": "controller and processor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "In the case of a personal data breach, the controller shall without undue delay and, where feasible, not later than 72 hours after having become aware of it, notify the personal data breach to the supervisory authority competent in accordance with Article 55, unless the personal data breach is unlikely to result in a risk to the rights and freedoms of natural persons.",
+   "type": "obligation",
+   "party": "controller",
+   "category": "technical",
+   "deadline": "without undue delay and, where feasible, not later than 72 hours after having become aware of it",
+   "amount": null
+  },
+  {
+   "quote": "Where the notification to the supervisory authority is not made within 72 hours, it shall be accompanied by reasons for the delay.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": "within 72 hours",
+   "amount": null
+  },
+  {
+   "quote": "The processor shall notify the controller without undue delay after becoming aware of a personal data breach.",
+   "type": "obligation",
+   "party": "processor",
+   "category": "technical",
+   "deadline": "without undue delay after becoming aware of a personal data breach",
+   "amount": null
+  },
+  {
+   "quote": "describe the nature of the personal data breach including where possible, the categories and approximate number of data subjects concerned and the categories and approximate number of personal data records concerned;",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "List item of 'The notification referred to in paragraph 1 shall at least:' (lead-in not a separate item)."
+  },
+  {
+   "quote": "communicate the name and contact details of the data protection officer or other contact point where more information can be obtained;",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "describe the likely consequences of the personal data breach;",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "describe the measures taken or proposed to be taken by the controller to address the personal data breach, including, where appropriate, measures to mitigate its possible adverse effects.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Where, and in so far as, it is not possible to provide the information at the same time, the information may be provided in phases without undue further delay.",
+   "type": "permission",
+   "party": null,
+   "category": "schedule",
+   "deadline": "without undue further delay",
+   "amount": null
+  },
+  {
+   "quote": "The controller shall document any personal data breaches, comprising the facts relating to the personal data breach, its effects and the remedial action taken.",
+   "type": "obligation",
+   "party": "controller",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "That documentation shall enable the supervisory authority to verify compliance with this Article.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  }
+ ],
+ "traps": [
+  {
+   "type": "reference",
+   "quote": "(81) The Use of Processors",
+   "note": "Recital pointer."
+  },
+  {
+   "type": "reference",
+   "quote": "(85) Notification Obligation of Breaches to the Supervisory Authority (87) Promptness of Reporting / Notification (88) Format and Procedures of the Notification",
+   "note": "List of recital titles; contains 'Obligation' but only points elsewhere."
+  },
+  {
+   "type": "heading",
+   "quote": "Suitable Recitals",
+   "note": "Section heading of the web page."
+  }
+ ]
+}

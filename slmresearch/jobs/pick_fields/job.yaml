@@ -1,0 +1,9 @@
+name: pick_fields
+description: J4+J5 in one call. For one kept requirement, the model picks the party (from the closed list of parties code found in the same document, or none) and the category (closed list). The party enum is replaced per document. Saves one call per requirement against pick_party + pick_category.
+inputs: [clause, sentence, question]
+unit: claims
+prompt: prompt.md
+schema: schema.json
+checks: checks.py
+model_settings:
+  temperature: 0

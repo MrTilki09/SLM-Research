@@ -3,6 +3,7 @@ import datetime as dt
 import http.client
 import importlib.util
 import json
+import threading
 import time
 import urllib.parse
 from pathlib import Path
@@ -43,6 +44,8 @@ def load_job(config, name):
     return Job(config.jobs / name)
 
 
+REASONING_EFFORT = {}   # model -> reasoning_effort sent to LM Studio (reqeval model-lever runs); empty = not sent
+
 ENGINE_HICCUPS = ("Engine protocol predict request failed", "\"terminated\"")
 
 
@@ -55,8 +58,32 @@ class LMStudioClient:
         self.netloc, self.base = url.netloc, url.path
         self.timeout = timeout
         self.tries = tries
-        self.retries = 0  # connection drops retried, for the run log
-        self.conn = None
+        # one keep-alive connection and retry counter per thread, so `workers` threads can call at once
+        # (LM Studio serves up to its PARALLEL setting together; answers are the same as one at a time)
+        self._local = threading.local()
+        self._lock = threading.Lock()
+        self.total_retries = 0
+
+    parallel_safe = True
+
+    @property
+    def conn(self):
+        return getattr(self._local, "conn", None)
+
+    @conn.setter
+    def conn(self, value):
+        self._local.conn = value
+
+    @property
+    def retries(self):
+        """Connection drops retried by this thread (call_job logs the change per call)."""
+        return getattr(self._local, "retries", 0)
+
+    @retries.setter
+    def retries(self, value):
+        with self._lock:
+            self.total_retries += value - self.retries
+        self._local.retries = value
 
     def _request(self, path, body=None):
         """One keep-alive connection, reused for every call. On this Windows machine
@@ -104,6 +131,8 @@ class LMStudioClient:
                 "messages": [{"role": "user", "content": prompt}],
                 "response_format": {"type": "json_schema",
                                     "json_schema": {"name": "output", "strict": True, "schema": schema}}}
+        if model in REASONING_EFFORT:      # thinking models (qwen3.5): "none" turns thinking off
+            body["reasoning_effort"] = REASONING_EFFORT[model]
         return self._request("/chat/completions", body)["choices"][0]["message"]["content"]
 
 
@@ -124,10 +153,14 @@ class ReplayClient:
     re-scored without the model. Same prompt seen several times (votes, --runs) -> answers in
     order. A prompt that isn't in the log, or whose call failed then, raises (logged as an error)."""
 
-    def __init__(self, calls_path):
+    def __init__(self, calls_path, run=None):
+        """run: only use the calls logged with this run tag (a calls.jsonl can hold several runs with the
+        same prompts, e.g. a no-model baseline and a model run)."""
         self.answers = {}
         for line in Path(calls_path).read_text(encoding="utf-8").splitlines():
             r = json.loads(line)
+            if run is not None and str(r.get("run")) != str(run):
+                continue
             self.answers.setdefault(r["prompt"], []).append(r)
         self.last_seconds = None
 
@@ -140,6 +173,22 @@ class ReplayClient:
         if r.get("call_failed"):
             raise RuntimeError(f"failed in the original run: {r['error']}")
         return r["raw_output"]
+
+
+class FallbackClient:
+    """Replay first, live model for any prompt the log does not have (to rerun only a new step)."""
+
+    def __init__(self, replay, live):
+        self.replay, self.live = replay, live
+        self.last_seconds = None
+
+    def chat(self, model, prompt, schema, temperature):
+        if self.replay.answers.get(prompt):
+            out = self.replay.chat(model, prompt, schema, temperature)
+            self.last_seconds = self.replay.last_seconds
+            return out
+        self.last_seconds = None
+        return self.live.chat(model, prompt, schema, temperature)
 
 
 class RunLog:
@@ -155,9 +204,22 @@ class RunLog:
         self.folder.mkdir(parents=True, exist_ok=True)
         self.path = self.folder / "calls.jsonl"
 
+    _lock = threading.Lock()
+
     def write(self, record):
-        with open(self.path, "a", encoding="utf-8") as f:
+        with self._lock, open(self.path, "a", encoding="utf-8") as f:
             f.write(json.dumps(record, ensure_ascii=False) + "\n")
+
+
+def parallel_map(fn, items, client, workers):
+    """list(map(fn, items)), in order, with up to `workers` threads when the client is safe for that
+    (LMStudioClient). Replay and test clients keep per-call state, so they run one at a time."""
+    items = list(items)
+    if workers <= 1 or len(items) < 2 or not getattr(client, "parallel_safe", False):
+        return [fn(x) for x in items]
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(min(workers, len(items))) as ex:
+        return list(ex.map(fn, items))
 
 
 def call_job(job, chunk, question, client, config, log, page="", run=1, vote=1):

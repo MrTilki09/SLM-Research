@@ -41,9 +41,56 @@ def test_cleaner_html(tmp_path):
     p.write_text("<html><head><title>Kestrel</title><style>x{}</style></head><body>"
                  "<nav>Home | About</nav><h1>Plant</h1><p>It opened   in 1998.</p>"
                  "<p>It has <b>40</b> staff.</p><script>evil()</script></body></html>", encoding="utf-8")
-    page = cleaner.clean_page(p)
+    page = cleaner.clean_page(p, "basic")                     # round-1 reader, unchanged
     assert page["title"] == "Kestrel" and page["source"] == "page.html"
     assert page["text"] == "Plant\n\nIt opened in 1998.\n\nIt has 40 staff.\n"
+    main = cleaner.clean_page(p)                              # trafilatura main text (default)
+    assert main["title"] == "Kestrel"
+    assert "It opened in 1998.\n\nIt has 40 staff.\n" in main["text"]   # inline <b> does not cut the sentence
+    assert "evil" not in main["text"] and "x{}" not in main["text"]
+
+
+def test_cleaner_furniture_rules():
+    text = ("Intro paragraph about the bridge.\n[edit]\n| Opened | 26 July 1820 |\n|---|---|\n"
+            "It opened in 1820.[3] It is 137 m long.[a][12]\n" + "Body text. " * 30 +
+            "\nReferences\n^ Smith 2001. Retrieved 1 May 2020.\n")
+    out = cleaner.strip_furniture(text)
+    assert "[edit]" not in out and "|---|" not in out and "Opened: 26 July 1820" in out
+    assert "It opened in 1820. It is 137 m long." in out
+    assert "Retrieved" not in out and "References" not in out
+    early = cleaner.strip_furniture("See also\nThe real text starts here." + " More text." * 50)
+    assert early.startswith("See also")                       # a heading in the first 30% does not cut
+
+
+def test_gold_pages_unchanged_by_cleaner():
+    for p in sorted(CONFIG.pages.glob("*.txt")):
+        assert cleaner.clean_page(p)["text"] == cleaner.clean_page(p, "basic")["text"], p.name
+
+
+def test_lines_to_paragraphs():
+    assert cleaner.lines_to_paragraphs("It has\n40\nstaff.\nHistory\nOpened: 1820") == \
+        "It has 40 staff.\n\nHistory\n\nOpened: 1820"
+
+
+def test_pdf_reader(tmp_path):
+    pypdf = pytest.importorskip("pypdf")
+    from pypdf import PdfWriter
+    from pypdf.generic import NameObject, DecodedStreamObject, DictionaryObject
+    w = PdfWriter()
+    page = w.add_blank_page(width=300, height=200)
+    font = DictionaryObject({NameObject("/Type"): NameObject("/Font"), NameObject("/Subtype"): NameObject("/Type1"),
+                             NameObject("/BaseFont"): NameObject("/Helvetica")})
+    page[NameObject("/Resources")] = DictionaryObject({NameObject("/Font"): DictionaryObject({NameObject("/F1"): font})})
+    stream = DecodedStreamObject()
+    stream.set_data(b"BT /F1 12 Tf 20 150 Td (The plant cost 41 million euros.) Tj 0 -20 Td (It em-) Tj "
+                    b"0 -20 Td (ploys 23 staff.) Tj ET")
+    page[NameObject("/Contents")] = w._add_object(stream)
+    f = tmp_path / "doc.pdf"
+    with open(f, "wb") as fh:
+        w.write(fh)
+    out = cleaner.clean_page(f)
+    assert out["source"] == "doc.pdf" and "The plant cost 41 million euros." in out["text"]
+    assert "employs 23 staff." in out["text"]                 # hyphen at a line end joined
 
 
 def test_cleaner_text_uses_file_name_as_title():
@@ -537,7 +584,7 @@ def test_clauses_are_exact_slices_with_parent_sentence():
         "The observatory sits 1,840 metres up", "about 12 km north of Orrel.",
         "A fare costs 3.20 pounds", "children travel free.",
         "Mr. Okoye said it opened in May", "and employs 85 staff", "though more may come.",
-        "It was built in 1902", "after a fire in 1974", "and closed", "before 2001."]
+        "It was built in 1902", "after a fire in 1974", "and closed before 2001."]   # "before <number>": a time word
 
 
 def test_clause_rules():
@@ -546,7 +593,7 @@ def test_clause_rules():
     assert "A fare costs 3.20 pounds" in texts                       # decimal kept, cut at ;
     assert "Mr. Okoye said it opened in May" in texts                # abbreviation kept
     assert "and employs 85 staff" in texts and "though more may come." in texts
-    assert "after a fire in 1974" in texts and "before 2001." in texts
+    assert "after a fire in 1974" in texts and "and closed before 2001." in texts   # no cut before a number
     assert "rebuilt" not in texts                                    # 1-word piece dropped
     assert all(len(t.split()) >= 2 for t in texts)
 
@@ -686,7 +733,8 @@ def test_web_state_eval_and_runs(tmp_path):
     from slmresearch.web import App
     app = App(_web_project(tmp_path), FakeModels([out(("23 staff", "It employs 23 staff"))], cycle=True))
     st = app.state()
-    assert st["models"] == ["fake-model"] and st["jobs"] == ["extract_facts", "label_clauses"] and st["runs"] == []
+    assert st["models"] == ["fake-model"] and st["runs"] == [] and st["jobs"] == sorted(st["jobs"])
+    assert {"extract_facts", "label_clauses", "label_requirements", "write_claims"} <= set(st["jobs"])
     assert st["defaults"]["chunk_mode"] == "words"
     res = app.evaluate({"settings": {"chunk_mode": "sentences", "sentences_per_chunk": 1,
                                      "no_chunking": False}, "runs": 1})
@@ -743,7 +791,7 @@ def test_web_http_round_trip(tmp_path):
                 conn.close()
         raise AssertionError("no connection")
     try:
-        status, page = call("GET", "/")
+        status, page = call("GET", "/stage1")
         assert status == 200 and b"<title>slmresearch eval</title>" in page
         status, body = call("POST", "/api/eval", {"settings": {"no_chunking": True}})
         assert status == 200 and json.loads(body)["report"]["settings"]["no_chunking"] is True

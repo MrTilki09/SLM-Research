@@ -1,0 +1,9 @@
+name: write_claims
+description: Turn one kept clause into one short standalone sentence, using only words from its parent sentence. Code checks every word before the claim is used.
+inputs: [clause, sentence]
+unit: claims
+prompt: prompt.md
+schema: schema.json
+checks: checks.py
+model_settings:
+  temperature: 0

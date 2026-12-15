@@ -1,0 +1,143 @@
+Data ownership model (GOV.UK) - excerpt: section 9 and appendices
+
+9. A checklist for your organisation
+
+Your organisation must:
+
+- have an enterprise-level data ownership model and supporting guidance in place that recognises that:
+
+  - data ownership is the responsibility of the business and not the technology domain
+
+  - the responsibilities of ownership are not exclusive to a single person and require close collaboration across organisational levels, including the delegation of responsibilities from the senior owners
+
+- ensure that enterprise-level ownership policies include monitoring and reporting arrangements as part of their organisation’s broader risk management practices (for example, identify and counter any internal or external potential vulnerabilities and threats, which may be incorporated into the broader information asset risk management processes)
+
+- ensure data assets are included in their organisation’s asset registers and considered in their organisation’s asset and knowledge asset management strategies
+
+- consider where data assets may have value to wider government, society and the economy, and the protection and exploitation approaches required to realise it
+
+- have named owners for all data assets determined to be critical at an enterprise level
+
+- have a nominated accountable individual data owner for each data asset determined to be a critical data asset (as defined in published guidance)
+
+- ensure every critical data asset has accurate metadata, which must include the name and roles of responsible data owners and data steward(s)
+
+- include information about critical data assets (cross-government and enterprise-level) and any critical data elements they include within a central register or catalogue managed by the enterprise, linking the name of the owner with the asset
+
+- ensure that each critical data asset (cross-government and enterprise-level) has an owner who understands what they are accountable for – owners must ensure that stewards and process owners understand their responsibilities
+
+- ensure that where data is shared between public sector organisations and with other sectors it includes agreed roles, accountabilities and responsibilities in line with this model
+
+- ensure the interoperability (the ability to share and use between different computer systems and software) of all its data, with its critical data prioritised, through common standards and practical steps such as data owners recognising the importance of maintaining good quality reference data
+
+  - where common data is used across business processes, services, products and systems, organisations should consider establishing an enterprise data model with data ownership agreed at a conceptual data model layer
+
+10. Appendices
+
+Appendix A: Comparing accountabilities and responsibilities of data owners and IAOs
+
+Area | Data owner | IAO
+Overall accountability | Accountable for the value, quality, life cycle and strategic use of a data asset | Accountable for protecting, managing, and governing an information asset
+Understanding of data | Understand how data is used, who uses it, lineage and flow of data | Maintain understanding of information asset: what is held, added, removed, how it moves, who accesses it and why
+Cultural leadership | Promotes culture of data ownership, value realisation and cross-government sharing | Fosters a culture of information protection, lawful processing, compliance
+Data or information asset governance | Approves strategic changes to data; influences governance practices | Ensures information asset is governed according to security policy, risk frameworks, data protection legislation
+Ownership scope | Logical grouping of data or data domain (data as product) | Entire information asset (including data, documents, records, ICT systems, paper assets)
+Business strategy alignment | Aligns data use with business strategy; influences strategic direction of data | Ensures information asset supports business needs, ensures legal and security alignment
+Merged or shared data sets | Defines ownership and sharing rules for merged or shared data sets; manages value realisation | Approves shared use of information asset; ensures ongoing compliance with data-sharing policies
+Responsibility for third-party data | Accountable when data is received from third parties; becomes owner of the copy held | Accountable for information asset when third-party data forms part of it; ensures appropriate controls are in place
+Responsibility for third-party data | Accountable when data is received from third parties; becomes owner of the copy held | Accountable for information asset when third-party data forms part of it; ensures appropriate controls are in place
+Data product life cycle | Accountable for continuous improvement and iterative evolution of data as a product | Focus is on maintaining integrity and protection of information asset across its life cycle (does not treat information asset as a ‘product’)
+Data sharing | Approves conditions for data sharing; ensures licensing terms are respected | Approves sharing of information asset data; ensures data sharing is lawful, proportionate, necessary
+Data standards | Ensures data is defined, FAIR (findable, accessible, interoperable, reusable), standardised | Ensures information asset complies with policy and process standards
+Engagement with enterprise data models or reference data | Leads alignment with enterprise data models, ensures authoritative sources | Not typically responsible for driving enterprise data model alignment (information asset manager or technical roles may support)
+Security and protection | Ensures data security (in transit, at rest, when shared); ensures security measures are implemented | Maintains and monitors information asset security: access control, physical and logical protections, incident response
+Data definition | Defines centralised data definitions; provides guidance to stewards to manage definitions | Not explicitly accountable for data definition
+Data quality | Accountable for quality of data across life cycle; monitoring and improving quality | Not explicitly accountable for data quality
+Training and awareness | Embeds data governance awareness, promotes data culture | Must complete IAO training; responsible for fostering culture of protection and compliance in business area
+Working with stewards / information asset manager | Provides strategic guidance to data stewards who manage day-to-day data activities | Appoints information asset manager to manage day-to-day information asset management and monitoring (including training and culture)
+Collaboration with custodians | Works with data custodians for technical implementation of governance | Information asset manager works with information technology systems and information asset governance for technical controls on information asset systems
+Engagement with SIRO / chief data officer / DPO | Collaborates with SIRO, chief data officer, DPO for UK GDPR and strategic data governance | Accountable to SIRO; works with DPO, chief data officer, information asset managers, information asset governance for compliance and reporting
+Innovation and value realisation | Actively drives opportunities for data innovation, re-use, cross-sector value | Typically focused on safeguarding, not exploitation of value
+Licensing | Accountable for ensuring the use of the data asset complies with licensing agreements | Accountable for ensuring any data shared from information asset complies with legal or licensing terms
+Incident management | Works with stewards on incident prevention and response; ensures data breach processes exist | Accountable for data incident investigation and reporting; ensures staff awareness of incident policies
+Risk management | Understands and manages data-related risks; ensures risk management is part of governance | Undertakes risk impact assessments on information asset; manages and reports risks to SIRO, ensures mitigations are in place
+Access control | Limits access to data (especially personal or sensitive data); monitors data access practices | maintains log of information asset access; ensures authorised access only; monitors handling activities
+Retention and archival | Ensures appropriate retention schedule; complies with legal requirements on archival or disposal | Sets information asset retention or review period; ensures disposal mechanisms are approved and lawful
+Audit and monitoring | Ensures monitoring and reporting of data management activities | Ensures compliance monitoring is conducted on information asset; participates in regular assurance processes (information asset governance, SIRO)
+
+Appendix B: RACI matrix for data owners and IAOs
+
+Legend:
+
+- R = Responsible (does the work)
+
+- A = Accountable (owns the outcome)
+
+- C = Consulted (provides input)
+
+- I = Informed (kept up to date)
+
+Responsibility area | Data owner | IAO
+Define data ownership model and data domains | A | I
+Define information asset structure and register | I | A
+Understand data flow, lineage, usage | A | C
+Understand information asset flow, movement, and access | I | A
+Ensure data compliance with the UK GDPR, the Data Protection Act 2018 and licensing | A | A
+Ensure information asset compliance with the UK GDPR, the Data protection Act 2018 and licensing | C | A
+Approve strategic changes to data | A | I
+Approve information asset -related changes (systems, processes) | I | A
+Define and maintain data definitions and standards | A | C
+Maintain information asset register | I | A
+Implement data security measures (logical) | A | C
+Implement information asset security measures (physical and logical) | C | A
+Approve data sharing agreements | A | C
+Approve information asset data sharing agreements | C | A
+Data risk identification and mitigation | A | C
+Information asset risk identification and mitigation | C | A
+Monitor and report data quality | A | I
+Monitor and report information asset compliance | I | A
+Define and monitor data retention and disposal | A | C
+Define and monitor information asset retention and disposal | C | A
+Lead data governance forums | A | I
+Participate in information asset governance forums | C | A
+Drive value realisation from data | A | I
+Safeguard integrity of information asset | I | A
+Respond to data incidents | R/A | R/A
+Respond to information asset -related incidents | I | R/A
+Ensure training and awareness for data management | A | C
+Ensure training and awareness for information asset management | C | A
+Engage with SIRO, chief data officer, DPO | A | A
+Promote a culture of data ownership | A | C
+Promote a culture of information protection | C | A
+
+Summary of patterns
+
+Data owners are typically A for:
+
+- data definitions
+
+- data quality
+
+- strategic direction
+
+- data sharing
+
+- value realisation
+
+- data governance
+
+- data risk
+
+IAOs are typically A for:
+
+- compliance and legal obligations
+
+- physical and logical information asset security
+
+- information asset retention and disposal
+
+- information asset sharing approval
+
+- risk and incident management (information asset-level)
+
+- oversight of information asset register

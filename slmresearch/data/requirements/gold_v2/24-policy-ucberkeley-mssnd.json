@@ -1,0 +1,604 @@
+{
+ "page": "24-policy-ucberkeley-mssnd.txt",
+ "split": "next",
+ "doc_type": "policy",
+ "requirements": [
+  {
+   "quote": "Implementation of the MSSND must be completed by Dec. 31, 2022.",
+   "type": "obligation",
+   "party": null,
+   "category": "schedule",
+   "deadline": "Dec. 31, 2022",
+   "amount": null
+  },
+  {
+   "quote": "All UC Berkeley IT Resources and all devices, independent of their location or ownership, when connected to a UC Berkeley network, or when storing, processing, or accessing Institutional Information hosted at any location, must comply with the MSSND requirements below.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Devices that handle Protected Data or require a high level of Availability as defined in the Campus Information Security Policy Glossary are required to conform to more rigorous security standards.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "An exception is required for any configurations that do not comply with the MSSND.",
+   "type": "obligation",
+   "party": null,
+   "category": "other",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Departments, Units, or individuals with devices that cannot meet the requirements of the MSSND may request an exception to this Standard.",
+   "type": "permission",
+   "party": "Departments, Units, or individuals",
+   "category": "other",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "All exceptions are temporary",
+   "type": "obligation",
+   "party": null,
+   "category": "other",
+   "deadline": null,
+   "amount": null,
+   "note": "rule without modal"
+  },
+  {
+   "quote": "systems must ultimately be brought into compliance.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Use the Request for Exception to the Campus Minimum Security Standards website to submit requests.",
+   "type": "obligation",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Devices connected to a UC Berkeley network, including personal devices, must only run supported software and operating systems for which security patches are made available in a timely fashion.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "All currently available security patches must be applied on a schedule appropriate to the severity of the risk they mitigate.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Where extended vendor support is available for software or operating systems deemed “end-of-life”, enrollment is required",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "an exception must be requested.",
+   "type": "obligation",
+   "party": null,
+   "category": "other",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "When built-in anti-malware features are available in operating systems, such as with current versions of Windows and macOS, they must be enabled.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "This requirement does not apply to mobile devices.",
+   "type": "permission",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "exemption = 'no duty' statement (v2 rule 4)"
+  },
+  {
+   "quote": "Network attached systems must, wherever possible, utilize host-based firewalls or access control lists (ACLs).",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "These controls must be enabled",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "configured to block all inbound traffic that is not explicitly required for the intended use of the device.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Use of a network-based firewall does not obviate the need for host-based firewalls.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "binding rule without modal"
+  },
+  {
+   "quote": "Where available, these must be enabled.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Network services and local (console) device access must require authentication by means of passphrases or other secure authentication mechanisms (e.g. biometrics).",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Notably, the following network services must require authentication: proxy and gateway services, email (SMTP) relays, wireless access points, remote desktop, SSH shell access, and printer administrative interfaces.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Services and devices that explicitly provide unauthenticated access to Protection Level 1 data (for example: public web servers and public kiosks) are an exception to this requirement, provided they can do so without allowing it to be used by attackers.",
+   "type": "permission",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "conditional exemption (v2 rule 4)"
+  },
+  {
+   "quote": "Simple devices like printers, game consoles, DVRs, media extenders, network attached storage, and router/firewalls that don't support local authentication are exempt from this requirement provided that physical access is restricted.",
+   "type": "permission",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "conditional exemption (v2 rule 4)"
+  },
+  {
+   "quote": "This exemption does not extend to network-facing services running on the device.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "limits the exemption, so those services stay bound"
+  },
+  {
+   "quote": "Wireless access points must require industry-standard, strong encryption to connect (such as WPA2), or use a captive portal or some other strong mechanism to keep casual users near the access point from using it to get full access to the UC Berkeley network.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "WEP or MAC address restrictions do not meet this requirement.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "binding rule without modal"
+  },
+  {
+   "quote": "All network-based authentication must be encrypted in transit using industry-standard, strong encryption mechanisms.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Unencrypted services such as HTTP, Telnet, FTP, SNMP, POP, and IMAP must be replaced by their encrypted equivalents if authentication, confidentiality, or integrity are required.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "When passphrases* are used, they must meet or exceed the following complexity specifications:",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "lead-in of a sliding scale of alternatives (v2 rule 1 exception)"
+  },
+  {
+   "quote": "Passphrases MUST contain eight (8) characters or more following this sliding scale:",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": "eight (8) characters",
+   "note": "scale lines are alternatives, not separate items"
+  },
+  {
+   "quote": "PINs for mobile devices must be at least 6 characters in length.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": "6 characters"
+  },
+  {
+   "quote": "Authentication using the integrated biometric capabilities of supported devices from major vendors is also acceptable.",
+   "type": "permission",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Multi-user systems must be configured to enforce these complexity requirements where technically possible.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "All pre-assigned passphrases must be changed at the time of the initial login.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": "at the time of the initial login",
+   "amount": null
+  },
+  {
+   "quote": "Multi-user systems must be configured to enforce this requirement.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Default and blank passphrases are prohibited",
+   "type": "prohibition",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "must be changed to a passphrase that meets the requirements in this Standard.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "If an account has a default or blank passphrase that cannot be changed, that account must be disabled.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Individuals must not share user account passphrases, PINs, devices used to authenticate the user (e.g., mobile phones) or tokens (e.g. multifactor tokens, smartcards, etc.) with others.",
+   "type": "prohibition",
+   "party": "Individuals",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Passphrases must be changed immediately if independently discovered, publicly disclosed, a suspected compromise has occurred, or a device on which they were used or stored has been lost or stolen.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": "immediately",
+   "amount": null
+  },
+  {
+   "quote": "The same or substantively similar passphrases must not be used across multiple accounts.",
+   "type": "prohibition",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Device and account credentials such as passphrases, PINs, or account recovery questions & answers must never be stored in plain text",
+   "type": "prohibition",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "and must be encrypted.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Authentication credential stores on servers must be made resistant to offline attacks according to NIST guidelines (NIST SP 800-63B, Sec. 5.1.1.2)",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Devices must be configured to \"lock\" or log out and require a user to re-authenticate with a strong passphrase/PIN, smart card or biometric lock if left unattended for more than 15 minutes, except in the following cases:",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": "more than 15 minutes",
+   "amount": null
+  },
+  {
+   "quote": "Devices that do not support a configuration that automatically locks or logs off users after a specified period of time (such as network appliances and consumer electronics) may meet this standard through alternate controls, such as physical access restrictions (e.g., device stored in a locked office not accessible by unauthorized users).",
+   "type": "permission",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Devices configured to satisfy the Campus Guidelines for Kiosk Workstations (e.g., public-use workstations in libraries and room/event scheduling panels) are exempt from this requirement.",
+   "type": "permission",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "exemption (v2 rule 4)"
+  },
+  {
+   "quote": "Only network services, ports, and protocols necessary for the intended purpose or operation of a device may be running.",
+   "type": "prohibition",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "'Only ... may' restricts: read as a prohibition on anything else"
+  },
+  {
+   "quote": "All others must be disabled or removed.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Remote desktop, interactive shell, or terminal-level access that allows broad access from the public Internet to a system is not allowed and must be restricted.",
+   "type": "prohibition",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "'not allowed and must be restricted' state one duty; one item"
+  },
+  {
+   "quote": "Indirect access using a gateway or proxy service, or other Managed Access Control Point approved for campus use by the CISO is allowed.",
+   "type": "permission",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Unit-approved remote access that meets the configuration requirements below is also allowed.",
+   "type": "permission",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Only remote access services, such as proxy servers and VPN gateways, whose configuration and use have been approved by the CISO, or through documented Unit policy, are allowed to provide broad access to the UC Berkeley network from the public Internet.",
+   "type": "prohibition",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "'Only ... are allowed' restricts"
+  },
+  {
+   "quote": "These remote access services must meet the configuration requirements below.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "All approved remote access to individual systems or the UC Berkeley network must be configured according to the Remote Access Services Implementation Requirements.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Devices must be configured with separate accounts for privileged (administrator) and non-privileged (user) access.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Non-privileged user accounts must be used",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "only elevated to root or Administrator when necessary.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "A secure mechanism to escalate privileges (e.g., via User Account Control or via sudo) with a standard account is acceptable to meet this requirement.",
+   "type": "permission",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Privileged and super-user accounts (Administrator, root, etc.) must not be used for non-administrator activities.",
+   "type": "prohibition",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Network services must run under accounts assigned the minimum necessary privileges.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Devices that do not provide separate facilities for privileged and unprivileged access (e.g., some network appliances and printers with embedded operating systems) are exempt from this requirement, provided they do not handle P3 or P4 data and are not on a network containing P4 data.",
+   "type": "permission",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "conditional exemption (v2 rule 4)"
+  }
+ ],
+ "traps": [
+  {
+   "type": "background",
+   "quote": "Devices that do not meet these standards may be disconnected from the UC Berkeley network and/or hosted services.",
+   "note": "consequence (v2 rule 7)"
+  },
+  {
+   "type": "reference",
+   "quote": "(See the Minimum Security Standards for Electronic Information.)",
+   "note": "points elsewhere"
+  },
+  {
+   "type": "hedge",
+   "quote": "Non-networked devices should meet the MSSND requirements as applicable, e.g. device lockout, passphrase requirements, use of authentication, etc.",
+   "note": "'should'"
+  },
+  {
+   "type": "definition",
+   "quote": "Berkeley's guest Wi-Fi network (CalVisitor) is not considered a \"UC Berkeley network\" for the purposes of this standard.",
+   "note": "scopes a term"
+  },
+  {
+   "type": "background",
+   "quote": "Non-compliant systems that do not obtain exception approval may face removal from the UC Berkeley network and/or other take-down action.",
+   "note": "consequence (v2 rule 7)"
+  },
+  {
+   "type": "reference",
+   "quote": "Definitions of Key Terms used in this standard are included in UC Berkeley’s Information Security Policy Glossary",
+   "note": "points to the glossary"
+  },
+  {
+   "type": "heading",
+   "quote": "II. Updated MSSND Requirements 1. Patching and Updates",
+   "note": "heading with a cue word"
+  },
+  {
+   "type": "hedge",
+   "quote": "Otherwise, separate anti-malware software that supports real-time scanning is recommended, including for network storage appliances.",
+   "note": "'recommended'"
+  },
+  {
+   "type": "reference",
+   "quote": "Please refer to the Guidelines for specific use cases, including Linux.",
+   "note": "points elsewhere"
+  },
+  {
+   "type": "background",
+   "quote": "Microsoft Windows, macOS, and Linux/Unix devices are all equipped with firewalls though they may not have them enabled by default.",
+   "note": "fact; 'may not' as possibility"
+  },
+  {
+   "type": "background",
+   "quote": "Many printers and network attached equipment have access controls to restrict connections to a limited number of hosts or networks in compliance with this policy.",
+   "note": "fact before the actual duty"
+  },
+  {
+   "type": "heading",
+   "quote": "Use of Authentication Guidelines 5. Passphrase Requirements",
+   "note": "heading with a cue word"
+  },
+  {
+   "type": "hedge",
+   "quote": "Application secrets such as database credentials and API keys should be protected according to industry best practices such as OWASP.",
+   "note": "'should'"
+  },
+  {
+   "type": "definition",
+   "quote": "* These Passphrase Requirements apply to environments that use the term, \"password,\" or other terminology variations.",
+   "note": "scopes the term passphrase"
+  },
+  {
+   "type": "heading",
+   "quote": "Configuration requirements:",
+   "note": "heading with a cue word"
+  },
+  {
+   "type": "definition",
+   "quote": "This requirement does not apply to:",
+   "note": "lead-in to a list of exclusions (v2 rule 1); its items are not requirements"
+  },
+  {
+   "type": "heading",
+   "quote": "Remote Access Services Implementation Requirements 9. Privileged Accounts",
+   "note": "heading with a cue word"
+  }
+ ]
+}

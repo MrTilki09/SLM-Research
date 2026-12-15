@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stage 2 chat</title>
+<style>
+  :root {
+    --bg: #f6f6f3; --panel: #ffffff; --ink: #1c1c1a; --muted: #6a6a64; --line: #dfdfd8;
+    --soft: #f1f1ec; --accent: #2b5fd9; --accent-ink: #ffffff; --kept: #dff0e3; --kept-ink: #1f6b35;
+    --drop: #ececea; --drop-ink: #8a8a84; --bad: #b3261e; --badbg: #fbe7e5; --warn: #8a5a00; --warnbg: #fff3d6;
+    --ok: #1f7a3a; --okbg: #e3f3e6; --user: #e8eefc;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161614; --panel: #1f1f1c; --ink: #ecece6; --muted: #a2a29a; --line: #34342f;
+      --soft: #262622; --accent: #6f95f0; --accent-ink: #0d1424; --kept: #1d3324; --kept-ink: #8fdca4;
+      --drop: #2a2a27; --drop-ink: #8c8c85; --bad: #f2948d; --badbg: #3a1f1d; --warn: #f0c46a; --warnbg: #3a2f17;
+      --ok: #7fd497; --okbg: #1d3324; --user: #1f2a44;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  /* body is a column so the phone top bar (nav.html) takes its own height and the chat fills the rest */
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+         display: flex; flex-direction: column; height: 100vh; height: 100dvh; }
+  .app { display: flex; flex-direction: column; flex: 1; min-height: 0; width: 100%; max-width: 980px; margin: 0 auto; padding: 0 16px; }
+  header { display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap; padding: 12px 0 8px; }
+  header h1 { margin: 0; font-size: 17px; }
+  header .muted { font-size: 13px; }
+  .muted { color: var(--muted); }
+  details.panel { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; margin-bottom: 8px; }
+  details.panel summary { cursor: pointer; font-size: 14px; font-weight: 600; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 8px 12px; margin-top: 8px; }
+  label { display: block; font-size: 12px; color: var(--muted); margin-bottom: 3px; }
+  input[type=text], select, textarea { width: 100%; font: inherit; padding: 6px 8px; border: 1px solid var(--line);
+    border-radius: 6px; background: var(--panel); color: var(--ink); }
+  textarea { resize: vertical; }
+  .check { display: flex; gap: 6px; align-items: center; font-size: 14px; color: var(--ink); }
+  .check input { width: auto; }
+  button { font: inherit; font-size: 13px; padding: 5px 10px; border-radius: 6px; border: 1px solid var(--line);
+    background: var(--panel); color: var(--ink); cursor: pointer; }
+  button:hover { background: var(--soft); }
+  button.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 600; }
+  button:disabled { opacity: .5; cursor: default; }
+  .hint { font-size: 12px; color: var(--muted); margin-top: 4px; }
+  #messages { flex: 1; overflow-y: auto; padding: 4px 2px 12px; }
+  .msg { margin: 12px 0; }
+  .user { background: var(--user); border-radius: 10px; padding: 10px 12px; margin-left: 12%; }
+  .user .t { font-weight: 600; margin-bottom: 4px; }
+  .user .body { white-space: pre-wrap; max-height: 9em; overflow: hidden; font-size: 14px; }
+  .user.open .body { max-height: none; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; margin-right: 6%; }
+  .card h3 { font-size: 14px; margin: 14px 0 6px; }
+  .card h3:first-child { margin-top: 0; }
+  ol.facts { margin: 0; padding-left: 26px; }
+  ol.facts li { margin: 0 0 10px; }
+  .fact { font-size: 15px; }
+  .fact.fragment { color: var(--muted); }
+  .fact.fragment b { color: var(--ink); }
+  .inf { color: var(--muted); font-style: italic; }
+  .links { font-size: 12.5px; margin-top: 3px; display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; }
+  .links a { color: var(--accent); cursor: pointer; text-decoration: none; }
+  .links a:hover { text-decoration: underline; }
+  .grp { color: var(--muted); }
+  .status { font-size: 11px; font-weight: 600; padding: 1px 6px; border-radius: 4px; }
+  .s-unreviewed { background: var(--warnbg); color: var(--warn); }
+  .s-approved { background: var(--okbg); color: var(--ok); }
+  .s-rejected { background: var(--badbg); color: var(--bad); }
+  .actions { display: inline-flex; gap: 4px; margin-left: 4px; }
+  .actions button { font-size: 11.5px; padding: 1px 7px; }
+  .err { color: var(--bad); font-size: 13px; }
+  .nums { display: flex; flex-wrap: wrap; gap: 6px; }
+  .num { border: 1px solid var(--line); border-radius: 6px; padding: 4px 9px; font-size: 13px; }
+  .num b { font-variant-numeric: tabular-nums; }
+  .notice { background: var(--warnbg); color: var(--warn); border-radius: 6px; padding: 6px 10px; font-size: 13px; margin: 6px 0; }
+  .text { white-space: pre-wrap; background: var(--soft); border-radius: 6px; padding: 10px; font-size: 14px; line-height: 1.7; }
+  .kept { background: var(--kept); color: var(--kept-ink); border-radius: 3px; padding: 1px 0; }
+  .dropped { background: var(--drop); color: var(--drop-ink); border-radius: 3px; padding: 1px 0; }
+  .dropped small { font-size: 10.5px; font-weight: 600; margin-left: 4px; }
+  .dropped button { font-size: 10.5px; padding: 0 5px; margin-left: 3px; vertical-align: 1px; }
+  table { border-collapse: collapse; font-size: 13px; font-variant-numeric: tabular-nums; }
+  th, td { padding: 4px 10px; border-bottom: 1px solid var(--line); text-align: right; }
+  th:first-child, td:first-child { text-align: left; }
+  th { color: var(--muted); font-weight: 600; }
+  ul.plain { margin: 4px 0; padding-left: 18px; font-size: 14px; }
+  .composer { border-top: 1px solid var(--line); padding: 10px 0 14px; background: var(--bg); }
+  .composer .row { display: flex; gap: 8px; align-items: flex-end; }
+  .composer textarea { min-height: 70px; max-height: 40vh; }
+  .composer .side { display: flex; flex-direction: column; gap: 6px; width: 120px; }
+  #progress { font-size: 13px; color: var(--muted); min-height: 1.3em; margin-top: 4px; }
+  #progress.err { color: var(--bad); }
+  .drawer { position: fixed; top: 0; right: 0; bottom: 0; width: min(520px, 100%); background: var(--panel);
+    border-left: 1px solid var(--line); box-shadow: -6px 0 18px rgba(0,0,0,.12); padding: 14px; overflow: auto; z-index: 60; }
+  .drawer pre { white-space: pre-wrap; word-break: break-word; font: 12.5px/1.5 ui-monospace, Consolas, monospace;
+    background: var(--soft); padding: 10px; border-radius: 6px; }
+  .drawer pre a { color: var(--accent); cursor: pointer; }
+  .vaultline { font-size: 13px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  code { font-size: 12.5px; background: var(--soft); padding: 1px 4px; border-radius: 4px; word-break: break-all; }
+  @media (max-width: 760px) { .user { margin-left: 0; } .card { margin-right: 0; } .composer .side { width: 92px; } }
+</style>
+</head>
+<body>
+<div class="app">
+  <header><h1>Stage 2 · chat</h1><span class="muted" id="headline"></span></header>
+
+  <details class="panel" id="settings">
+    <summary>Settings</summary>
+    <div class="grid">
+      <div><label for="method">Extraction method</label><select id="method"></select>
+        <div class="hint" id="methodhint"></div></div>
+      <div><label for="model">Model</label><select id="model"></select><div class="hint" id="modelhint"></div></div>
+      <div><label for="host">Server URL</label><input id="host" type="text">
+        <button id="reloadmodels" style="margin-top:4px">Reload models</button></div>
+      <div><label>&nbsp;</label><label class="check"><input type="checkbox" id="compare"> Compare all methods</label>
+        <div class="hint">Runs all three on the same text. The vault is written from the chosen method only.</div></div>
+    </div>
+    <div style="margin-top:8px"><label for="expected">Expected facts (optional, one per line)</label>
+      <textarea id="expected" rows="3" placeholder="Used to count what was missed for this message"></textarea></div>
+  </details>
+
+  <details class="panel" id="vaultpanel">
+    <summary>Vault</summary>
+    <div class="vaultline" style="margin-top:8px">
+      <span>Folder: <code id="vaultpath"></code></span>
+      <span class="muted">Open it in Obsidian with "Open folder as vault".</span>
+    </div>
+    <div class="vaultline" style="margin-top:6px">
+      <span id="statuscounts"></span>
+      <button id="relink">Relink</button><button id="check">Check vault</button>
+    </div>
+    <div id="checkresult" class="hint"></div>
+    <div class="hint" id="feedbackline"></div>
+  </details>
+
+  <div id="messages"></div>
+
+  <div class="composer">
+    <input id="title" type="text" placeholder="Title (optional)" style="margin-bottom:6px">
+    <div class="row">
+      <textarea id="text" placeholder="Paste text here. It is treated as data, never as instructions."></textarea>
+      <div class="side"><button class="primary" id="send">Send</button></div>
+    </div>
+    <div id="progress"></div>
+  </div>
+</div>
+
+<div class="drawer" id="drawer" hidden>
+  <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+    <b id="drawertitle"></b><button id="closedrawer">Close</button></div>
+  <div class="hint" id="drawerfolder"></div>
+  <pre id="drawertext"></pre>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+let state = null, busy = false;
+const cards = {};   // message id -> card (for buttons)
+
+async function api(path, body) {
+  const r = await fetch(path, body ? {method: "POST", headers: {"Content-Type": "application/json"},
+                                      body: JSON.stringify(body)} : {});
+  const data = await r.json();
+  if (!r.ok) throw new Error(data.error || r.statusText);
+  return data;
+}
+
+function progress(text, err = false) { $("progress").textContent = text; $("progress").className = err ? "err" : ""; }
+
+async function loadState(host) {
+  state = await api("/api/stage2/state" + (host ? "?host=" + encodeURIComponent(host) : ""));
+  if (!$("method").options.length) {
+    for (const m of state.methods) $("method").add(new Option(m.name + (m.id === state.default_method ? " (default)" : ""), m.id));
+    $("method").value = state.default_method;
+    $("host").value = state.host;
+  }
+  const keep = $("model").value || state.model;
+  $("model").innerHTML = "";
+  const models = state.models.includes(state.model) ? state.models : [state.model, ...state.models];
+  for (const m of models) $("model").add(new Option(m, m));
+  $("model").value = models.includes(keep) ? keep : state.model;
+  $("modelhint").textContent = state.models_error ? "LM Studio not reachable: " + state.models_error : "";
+  $("headline").textContent = state.models_error ? "LM Studio not reachable (the no-model method still works)"
+                                                 : `LM Studio: ${state.models.length} model(s)`;
+  $("vaultpath").textContent = state.vault_path;
+  showCounts(state.status_counts);
+  showFeedback(state.feedback);
+  showMethodHint();
+}
+
+function showMethodHint() {
+  const m = state.methods.find(x => x.id === $("method").value);
+  $("methodhint").textContent = (m ? m.about : "") + ($("method").value === state.default_method ? ". Default: " + state.default_reason : "");
+}
+$("method").onchange = showMethodHint;
+$("reloadmodels").onclick = () => loadState($("host").value).catch(e => progress(e.message, true));
+
+function showCounts(c) {
+  $("statuscounts").innerHTML = `Facts: <b>${c.unreviewed}</b> unreviewed · <b>${c.approved}</b> approved · <b>${c.rejected}</b> rejected`;
+}
+function showFeedback(f) {
+  $("feedbackline").textContent = `Your marks so far: ${f.missed || 0} marked missed, ${f.wrong || 0} marked wrong. ` +
+    `Saved to ${state ? state.feedback_path : "data/user-feedback.jsonl"}. This file is not part of any test set and is never fed back into prompts or rules automatically.`;
+}
+
+function linkHtml(title) { return `<a data-note="${esc(title)}">[[${esc(title)}]]</a>`; }
+
+// The fact's readable text: for a fragment, its sentence with the clause in bold. The bold is
+// built from the offsets (every piece escaped), never from HTML in the data.
+function displayHtml(f) {
+  const d = f.display;
+  if (!d || !d.bold) return `<div class="fact">${esc(d ? d.text : f.quote)}</div>`;
+  const [a, b] = d.bold;
+  return `<div class="fact fragment" title="fragment: the clause (bold) inside its sentence">${esc(d.text.slice(0, a))}<b>${esc(d.text.slice(a, b))}</b>${esc(d.text.slice(b))}</div>`;
+}
+
+function inferredHtml(f) {
+  return (f.inferred || []).map(x => (x.note ? linkHtml(x.note) : `<span>${esc(x.name)} (no note)</span>`) +
+    ` <span class="inf">via "${esc(x.via)}"</span>`).join(" ");
+}
+
+function factsHtml(card) {
+  if (!card.facts.length) return '<p class="muted">No facts kept.</p>';
+  return `<ol class="facts">${card.facts.map((f, i) => {
+    const L = f.links || {};
+    const groups = [["source", "source"], ["entities", "entities"], ["same sentence", "same sentence"], ["related", "related"]];
+    const parts = groups.filter(([k]) => (L[k] || []).length)
+      .map(([k, name]) => `<span class="grp">${name}:</span> ${L[k].map(linkHtml).join(" ")}`);
+    if ((f.inferred || []).length) parts.splice(2, 0, `<span class="grp">possible (inferred):</span> ${inferredHtml(f)}`);
+    const links = parts.join(" · ");
+    const st = f.status ? `<span class="status s-${esc(f.status)}" data-status-for="${esc(f.title)}">${esc(f.status)}</span>` : "";
+    const actions = f.title ? `<span class="actions">
+        <button data-act="approved" data-title="${esc(f.title)}">Approve</button>
+        <button data-act="rejected" data-title="${esc(f.title)}">Reject</button>
+        <button data-mark="wrong" data-clause="${esc(f.quote)}" data-label="fact" data-msg="${esc(card.id)}">Not a fact</button></span>` : "";
+    return `<li>${displayHtml(f)}
+      <div class="links">${links || '<span class="grp">no links</span>'} ${st}${actions}</div>
+      ${f.title ? `<div class="hint">note: ${linkHtml(f.title)}</div>` : ""}
+      ${f.error ? `<div class="err">${esc(f.error)}</div>` : ""}</li>`;
+  }).join("")}</ol>`;
+}
+
+function numbersHtml(card) {
+  const n = card.numbers, v = card.vault;
+  const byLabel = Object.entries(n.dropped_by_label || {}).map(([k, c]) => `${c} ${esc(k)}`).join(", ") || "none";
+  const num = (b, t) => `<span class="num"><b>${b}</b> ${t}</span>`;
+  return `<div class="nums">${num(n.units, n.unit)}${num(n.kept, "kept as facts")}${num(n.dropped, "dropped (" + byLabel + ")")}
+    ${num(n.calls, "model calls")}${num(n.errors, "errors")}${num(n.seconds + " s", "model time")}</div>
+    <div class="hint" style="margin-top:6px">Method: ${esc(card.method_name)}${card.model ? " · model " + esc(card.model) : " · no model"} · prompt ${esc(card.prompt_version)}</div>
+    <div class="hint">Vault: ${v.error ? `<span class="err">${esc(v.error)}</span>` :
+      `${v.notes_created} notes created (1 source${v.source ? ": " + linkHtml(v.source) : ""}), ${v.links ?? 0} links in the vault after relink ` +
+      `(${v.certain_entity_links ?? "?"} certain entity, ${v.inferred_links ?? "?"} inferred entity, ${v.related_links ?? "?"} related), ` +
+      `${v.entity_notes_created ?? 0} new entity notes (${v.entity_notes ?? 0} in total), ${v.files_changed ?? 0} files updated by relink`}</div>`;
+}
+
+function missedHtml(card) {
+  let h = "";
+  const t = card.test_page;
+  if (t) h += `<div class="notice">This text is the test page <b>${esc(t.page)}</b> (${esc(t.split)}). It must not be used to tune anything.</div>
+    <div class="hint">From the test page's key (scorer new-1to1):</div>
+    <div class="nums"><span class="num"><b>${t.found}/${t.gold}</b> found</span><span class="num"><b>${t.missed}</b> missed</span><span class="num"><b>${t.trapped}</b> trapped</span></div>
+    ${t.missed_facts.length ? `<ul class="plain">${t.missed_facts.map(x => `<li>missed: ${esc(x)}</li>`).join("")}</ul>` : ""}
+    ${t.trapped_facts.length ? `<ul class="plain">${t.trapped_facts.map(x => `<li>trapped: ${esc(x)}</li>`).join("")}</ul>` : ""}`;
+  const e = card.expected;
+  if (e) h += `<div class="hint" style="margin-top:6px">From your expected facts (one-to-one, 60% of the expected fact's words):</div>
+    <div class="nums"><span class="num"><b>${e.found}/${e.expected}</b> found</span><span class="num"><b>${e.missed}</b> missed</span>
+      <span class="num"><b>${e.labeller_dropped.length}</b> the labeller dropped</span><span class="num"><b>${e.no_clause.length}</b> no clause had it</span></div>
+    <ul class="plain">
+      ${e.labeller_dropped.map(x => `<li>dropped by the labeller (${esc(x.label)}): ${esc(x.expected)} <span class="muted">← "${esc(x.clause)}"</span></li>`).join("")}
+      ${e.no_clause.map(x => `<li>no clause had it (the splitter cut it apart, or it is not in the text): ${esc(x.expected)}</li>`).join("")}
+      ${e.kept_but_used.map(x => `<li>only matches a kept fact already used for another expected fact: ${esc(x.expected)}</li>`).join("")}
+    </ul>`;
+  const f = card.feedback || {};
+  h += `<div class="hint" style="margin-top:6px">From your marks on this message: <b data-fb="${esc(card.id)}">${f.missed || 0} marked missed, ${f.wrong || 0} marked wrong</b>. Marks go to data/user-feedback.jsonl only.</div>`;
+  return h;
+}
+
+function compareHtml(card) {
+  if (!card.compare) return "";
+  return `<h3>All methods on this text</h3><table><tr><th>method</th><th>kept</th><th>dropped</th><th>calls</th><th>seconds</th></tr>
+    ${card.compare.map(r => `<tr><td>${esc(r.name)}${r.uses_model ? "" : " (no model)"}</td><td>${r.kept}</td><td>${r.dropped}</td><td>${r.calls}</td><td>${r.seconds}</td></tr>`).join("")}</table>`;
+}
+
+function textHtml(card) {
+  return `<div class="text">${card.segments.map(s => s.kind === "kept" ? `<span class="kept">${esc(s.text)}</span>`
+    : s.kind === "dropped" ? `<span class="dropped">${esc(s.text)}<small>${esc(s.label)}</small><button data-mark="missed" data-clause="${esc(s.text)}" data-label="${esc(s.label)}" data-msg="${esc(card.id)}">this was a fact</button></span>`
+    : esc(s.text)).join("")}</div>`;
+}
+
+function render(msg) {
+  const card = msg.card;
+  cards[card.id] = card;
+  document.querySelector("#messages > p.muted")?.remove();
+  const div = document.createElement("div");
+  div.className = "msg";
+  div.innerHTML = `<div class="user"><div class="t">${esc(msg.title || "Message")}</div><div class="body">${esc(msg.text)}</div></div>
+    <div class="card" style="margin-top:8px">
+      <h3>Facts (${card.facts.length}), in page order</h3>${factsHtml(card)}
+      ${card.facts.some(f => f.title) ? `<button data-allmsg="${esc(card.id)}">Approve all from this message</button>` : ""}
+      <h3>Numbers</h3>${numbersHtml(card)}
+      <h3>Missed</h3>${missedHtml(card)}
+      ${compareHtml(card)}
+      <h3>The text</h3>${textHtml(card)}
+      <div class="hint">Green: kept as a fact. Grey: dropped, with its label.</div>
+    </div>`;
+  $("messages").appendChild(div);
+  div.querySelector(".user").onclick = e => e.currentTarget.classList.toggle("open");
+}
+
+$("messages").addEventListener("click", async e => {
+  const t = e.target;
+  try {
+    if (t.dataset.note) return openNote(t.dataset.note);
+    if (t.dataset.act) {
+      const r = await api("/api/stage2/status", {title: t.dataset.title, status: t.dataset.act});
+      updateStatuses(r);
+      await reloadHistory(r.relink);
+    } else if (t.dataset.allmsg) {
+      const r = await api("/api/stage2/status", {message_id: t.dataset.allmsg, status: "approved"});
+      updateStatuses(r);
+      await reloadHistory(r.relink);
+    } else if (t.dataset.mark) {
+      const c = await api("/api/stage2/mark", {message_id: t.dataset.msg, clause: t.dataset.clause, label: t.dataset.label, mark: t.dataset.mark});
+      t.disabled = true; t.textContent = "marked";
+      const el = document.querySelector(`[data-fb="${CSS.escape(t.dataset.msg)}"]`);
+      if (el) el.textContent = `${c.missed || 0} marked missed, ${c.wrong || 0} marked wrong`;
+      const st = await api("/api/stage2/state" + ($("host").value ? "?host=" + encodeURIComponent($("host").value) : ""));
+      showFeedback(st.feedback);
+    }
+  } catch (err) { progress(err.message, true); }
+});
+
+function updateStatuses(r) {
+  for (const [title, status] of Object.entries(r.statuses)) {
+    for (const el of document.querySelectorAll(`[data-status-for="${CSS.escape(title)}"]`)) {
+      el.textContent = status; el.className = "status s-" + status;
+    }
+  }
+  showCounts(r.status_counts);
+}
+
+// After approve / reject the server has relinked: re-fetch every card so all links are current.
+async function reloadHistory(relink) {
+  const box = $("messages"), top = box.scrollTop;
+  const hist = await api("/api/stage2/history");
+  box.innerHTML = "";
+  for (const m of hist) render(m);
+  box.scrollTop = top;
+  if (relink) $("checkresult").textContent = relinkText(relink);
+}
+function relinkText(r) {
+  return `Relink: ${r.files_changed} files changed, ${r.entity_notes_created} entity notes created, ${r.links} links ` +
+    `(${r.certain_entity_links} certain entity, ${r.inferred_links} inferred entity, ${r.related_links} related` +
+    `${r.use_inferred ? ", inferred entities count for related" : ""}).`;
+}
+
+async function openNote(title) {
+  try {
+    const n = await api("/api/stage2/note?title=" + encodeURIComponent(title));
+    $("drawertitle").textContent = n.title;
+    $("drawerfolder").textContent = "vault/" + n.folder + "/";
+    $("drawertext").innerHTML = esc(n.text).replace(/\[\[([^\[\]|#]+?)(?:[#|][^\[\]]*)?\]\]/g,
+      (m, t) => `<a data-note="${t}">${m}</a>`);
+    $("drawer").hidden = false;
+  } catch (err) { progress(err.message, true); }
+}
+$("drawertext").onclick = e => { if (e.target.dataset.note) openNote(e.target.dataset.note); };
+$("closedrawer").onclick = () => { $("drawer").hidden = true; };
+
+$("relink").onclick = async () => {
+  try { const r = await api("/api/stage2/relink", {});
+    $("checkresult").textContent = relinkText(r);
+    await reloadHistory();
+  } catch (err) { $("checkresult").textContent = err.message; }
+};
+$("check").onclick = async () => {
+  try {
+    const c = await api("/api/stage2/check");
+    const parts = [`${c.ok ? "OK" : "Problems found"}: ${c.notes} notes`,
+      `${c.broken_links.length} broken links`, `${c.duplicate_names.length} duplicate names`,
+      `${c.bad_frontmatter.length} bad frontmatter`, `${c.facts_without_source.length} facts without a source`,
+      `${c.facts_without_links.length} facts with no links`];
+    const lists = [...c.broken_links, ...c.duplicate_names, ...c.bad_frontmatter, ...c.facts_without_source].slice(0, 12);
+    $("checkresult").innerHTML = esc(parts.join(" · ")) + (lists.length ? "<br>" + lists.map(esc).join("<br>") : "") +
+      (c.facts_without_links.length ? "<br>No links: " + c.facts_without_links.slice(0, 10).map(esc).join("; ") : "");
+  } catch (err) { $("checkresult").textContent = err.message; }
+};
+
+$("send").onclick = async () => {
+  const text = $("text").value;
+  if (!text.trim() || busy) return;
+  busy = true; $("send").disabled = true;
+  const t0 = Date.now();
+  try {
+    const expected = $("expected").value.split("\n").map(s => s.trim()).filter(Boolean);
+    const {job} = await api("/api/stage2/message", {text, title: $("title").value, method: $("method").value,
+      compare_all: $("compare").checked, expected, model: $("model").value, host: $("host").value});
+    let st;
+    while (true) {
+      await new Promise(r => setTimeout(r, 600));
+      st = await api("/api/stage2/status?job=" + job);
+      const secs = Math.round((Date.now() - t0) / 1000);
+      progress(st.state === "running" ? `Working… ${st.done}/${st.total || "?"} model calls · ${secs} s` : "");
+      if (st.state !== "running") break;
+    }
+    if (st.state === "error") throw new Error(st.error);
+    render({text, title: $("title").value, card: st.card});
+    showCounts(st.card.vault.status_counts);
+    $("text").value = ""; $("title").value = "";
+    progress(`Done in ${Math.round((Date.now() - t0) / 1000)} s.`);
+    $("messages").scrollTop = $("messages").scrollHeight;
+  } catch (err) { progress("Error: " + err.message, true); }
+  finally { busy = false; $("send").disabled = false; }
+};
+
+(async () => {
+  try {
+    await loadState();
+    for (const m of await api("/api/stage2/history")) render(m);
+    $("messages").scrollTop = $("messages").scrollHeight;
+    if (!$("messages").children.length) $("messages").innerHTML =
+      '<p class="muted" style="margin-top:24px">Paste some text below. The reply lists the facts kept, their vault links and the counts.</p>';
+  } catch (err) { progress("Could not load: " + err.message, true); }
+})();
+</script>
+</body>
+</html>

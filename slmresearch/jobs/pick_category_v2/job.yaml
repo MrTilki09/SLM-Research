@@ -1,0 +1,9 @@
+name: pick_category_v2
+description: "J5 v2 (Stage 13 tie-breaks for conduct rules, disclaimers, rejection rights). For one kept requirement, the model picks its category from a closed list (submission, eligibility, technical, commercial, schedule, penalties, other). Definitions are the annotation rules' definitions."
+inputs: [clause, sentence, question]
+unit: claims
+prompt: prompt.md
+schema: schema.json
+checks: checks.py
+model_settings:
+  temperature: 0

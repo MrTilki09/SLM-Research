@@ -1,0 +1,650 @@
+{
+ "page": "01-tender-tompkins.txt",
+ "split": "dev",
+ "doc_type": "tender",
+ "requirements": [
+  {
+   "quote": "DEADLINE FOR QUESTIONS: August 6, 2026 BEFORE 5:00 pm",
+   "type": "obligation",
+   "party": null,
+   "category": "schedule",
+   "deadline": "August 6, 2026 BEFORE 5:00 pm",
+   "amount": null,
+   "note": "cover-page field without modal that sets the question deadline; counted as a rule statement like 'Bids are due by ...'"
+  },
+  {
+   "quote": "PROPOSALS DUE: August 13, 2026 BEFORE 2:00 pm",
+   "type": "obligation",
+   "party": null,
+   "category": "submission",
+   "deadline": "August 13, 2026 BEFORE 2:00 pm",
+   "amount": null,
+   "note": "statement without modal setting the due date"
+  },
+  {
+   "quote": "Responses submitted to any Request for Bids, Request for Proposals, or Request for Qualifications become the property of Tompkins County and are subject to Public Information Policy.",
+   "type": "obligation",
+   "party": null,
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Any confidential information, such as a company’s financial status, if required by the specifications, shall be submitted in a separate sealed envelope with the word “CONFIDENTIAL” on the outside.",
+   "type": "obligation",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "nor shall the County be responsible for any cost or expense that may be incurred by the respondent in preparing and submitting their response or any cost incurred prior to the execution of a contract.",
+   "type": "obligation",
+   "party": "County",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null,
+   "note": "liability/warranty disclaimer stated as a binding rule without a modal; recorded as obligation ('statements without a modal that set a rule'), category commercial; the first half of the sentence (no commitment to award) is kept as a background trap"
+  },
+  {
+   "quote": "Bid Due Date/Time: August 13, 2026, 2 PM ET",
+   "type": "obligation",
+   "party": null,
+   "category": "submission",
+   "deadline": "August 13, 2026, 2 PM ET",
+   "amount": null,
+   "note": "repeats the due date in a second place; listed again per the 'repeated requirement' rule"
+  },
+  {
+   "quote": "Complete sets of Bid Documents must be used in preparing bids.",
+   "type": "obligation",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The County does not assume any responsibility for errors or misinterpretations resulting from the use of incomplete sets of Documents.",
+   "type": "obligation",
+   "party": "County",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null,
+   "note": "liability/warranty disclaimer stated as a binding rule without a modal; recorded as obligation ('statements without a modal that set a rule'), category commercial"
+  },
+  {
+   "quote": "Respondents shall read all documents contained in this specification package.",
+   "type": "obligation",
+   "party": "Respondent",
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Failure to do so does not excuse respondent from abiding by all instructions, terms or conditions.",
+   "type": "obligation",
+   "party": "Respondent",
+   "category": "other",
+   "deadline": null,
+   "amount": null,
+   "note": "binding rule: respondent must abide by all instructions even if it did not read them"
+  },
+  {
+   "quote": "The County reserves the right to amend the specifications prior to the due date by written “Addenda”.",
+   "type": "permission",
+   "party": "County",
+   "category": "other",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "It is the respondent’s responsibility to ascertain whether any addenda have been issued prior to submitting their proposal.",
+   "type": "obligation",
+   "party": "Respondent",
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Bids and any other required documents shall be submitted online through the Tompkins County website at: https://www.tompkinscountyny.gov/All-Departments/Finance-Department/Purchasing-Division and selecting ‘Open Solicitations’.",
+   "type": "obligation",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Bidders who do not have or cannot obtain internet access must contact the Purchasing Division via email (preferred), purchase@tompkins-co.org or by telephone, (607) 274-5500 for further instructions.",
+   "type": "obligation",
+   "party": "Bidder",
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Bids shall be uploaded and responded to no later than the date and time indicated in the Notice to Bidders and/or the Bid Identification section above.",
+   "type": "obligation",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Respondents shall submit all forms that require signatures with their proposal response.",
+   "type": "obligation",
+   "party": "Respondent",
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Tompkins County reserves the right to reject any or all bids in whole or in part",
+   "type": "permission",
+   "party": "County",
+   "category": "penalties",
+   "deadline": null,
+   "amount": null,
+   "note": "sentence lists three independent rights (reject / waive / disregard); split into three items"
+  },
+  {
+   "quote": "to waive all informalities",
+   "type": "permission",
+   "party": "County",
+   "category": "other",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "and to disregard all non-conforming, non-responsive or conditional bids.",
+   "type": "permission",
+   "party": "County",
+   "category": "penalties",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "If you experience difficulty submitting your bid, contact the Purchasing Division via email (preferred), purchase@tompkins-co.org or by telephone, (607) 274-5500.",
+   "type": "obligation",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null,
+   "note": "conditional imperative addressed to the bidder ('you'); imperative = obligation cue"
+  },
+  {
+   "quote": "The term of this bid/contract shall be awarded for a term of one (1) year, with services commencing on September 1, 2026 and extending through August 31, 2027.",
+   "type": "obligation",
+   "party": null,
+   "category": "schedule",
+   "deadline": "one (1) year",
+   "amount": null
+  },
+  {
+   "quote": "This contract may be extended by written mutual consent via a contract amendment for (2) one-year extension options with an escalation clause based on CPI pricing.",
+   "type": "permission",
+   "party": null,
+   "category": "schedule",
+   "deadline": "one-year",
+   "amount": "(2)"
+  },
+  {
+   "quote": "The bid security for this project shall be 0 % of the total amount bid, including alternates.",
+   "type": "obligation",
+   "party": null,
+   "category": "commercial",
+   "deadline": null,
+   "amount": "0 %"
+  },
+  {
+   "quote": "(a) Failure to comply with any pre-qualification regulations of the County, if such regulations were cited, or otherwise included in the Bidding Documents as a requirement for bidding.",
+   "type": "permission",
+   "party": "County",
+   "category": "penalties",
+   "deadline": null,
+   "amount": null,
+   "note": "lead-in 'The County reserves the right to refuse to award a contract ... for any of the following reasons:' with a list of separate grounds; one item per list item (each ground is its own refusal right), the lead-in is not a separate item"
+  },
+  {
+   "quote": "(b) Bidder’s failure to pay, or satisfactorily settle, all bills due for labor and materials on former contracts in force (with the Owner) at the time the County issues Bidding Documents to a prospective bidder.",
+   "type": "permission",
+   "party": "County",
+   "category": "penalties",
+   "deadline": null,
+   "amount": null,
+   "note": "list item under the County's right-to-refuse lead-in"
+  },
+  {
+   "quote": "(c) Bidder’s default under previous contracts with the County.",
+   "type": "permission",
+   "party": "County",
+   "category": "penalties",
+   "deadline": null,
+   "amount": null,
+   "note": "list item under the County's right-to-refuse lead-in"
+  },
+  {
+   "quote": "(d) Bidder’s unsatisfactory work on previous contracts with the County.",
+   "type": "permission",
+   "party": "County",
+   "category": "penalties",
+   "deadline": null,
+   "amount": null,
+   "note": "list item under the County's right-to-refuse lead-in"
+  },
+  {
+   "quote": "Bids/proposals received from bidders who have previously failed to complete contracts within the time required, or who have previously performed similar work in an unsatisfactory manner, may be rejected.",
+   "type": "permission",
+   "party": null,
+   "category": "penalties",
+   "deadline": null,
+   "amount": null,
+   "note": "'may' grants the issuer a power to reject -> permission; passive, no agent named"
+  },
+  {
+   "quote": "A bid may be rejected if the bidder cannot show that it has the necessary ability to commence the work at the time prescribed and thereafter to perform and complete the work at the rate or time specified.",
+   "type": "permission",
+   "party": null,
+   "category": "penalties",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "A bid may be rejected if the bidder is already obligated for the performance of other work which would delay the commencement, performance or completion of the work if the bidder is not able to demonstrate the ability to fulfill the requirements of the bid/proposal in a manner agreed upon by the County and the Bidder.",
+   "type": "permission",
+   "party": null,
+   "category": "penalties",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Tompkins County reserves the right to reject any bid if the information submitted by, or investigation of, such bidder fails to satisfy the County that such bidder is properly qualified to carry out the obligations of the contract and to complete the work contemplated therein.",
+   "type": "permission",
+   "party": "County",
+   "category": "penalties",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "(a) If the bid is on a form other than furnished within the specifications by Tompkins County.",
+   "type": "obligation",
+   "party": null,
+   "category": "penalties",
+   "deadline": null,
+   "amount": null,
+   "note": "lead-in 'Bids will be considered irregular and shall be subject to rejection for the following reasons:' with separate grounds; one item per list item, typed from the lead-in ('shall be subject to rejection')"
+  },
+  {
+   "quote": "(b) If there are unauthorized additions, conditional or alternate pay items, or irregularities of any kind which make the bid incomplete, indefinite, or otherwise ambiguous.",
+   "type": "obligation",
+   "party": null,
+   "category": "penalties",
+   "deadline": null,
+   "amount": null,
+   "note": "list item under the 'subject to rejection' lead-in"
+  },
+  {
+   "quote": "(c) If the bid is not accompanied by a bid security, if specified, by the County.",
+   "type": "obligation",
+   "party": null,
+   "category": "penalties",
+   "deadline": null,
+   "amount": null,
+   "note": "list item under the 'subject to rejection' lead-in"
+  },
+  {
+   "quote": "The successful bidder is responsible for complying with all current labor rates and regulations throughout the duration of any contract resulting from this solicitation.",
+   "type": "obligation",
+   "party": "Bidder",
+   "category": "other",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "No payments on Prevailing Wage projects will be made to any bidder under this contract prior to the bidder supplying the County with Certified Payrolls in accordance with the New York State Labor Laws in effect during the term of the project.",
+   "type": "prohibition",
+   "party": null,
+   "category": "commercial",
+   "deadline": null,
+   "amount": null,
+   "note": "binding 'No ... will' about payment, not a description of process"
+  },
+  {
+   "quote": "Vendors currently on the NYS Department of Labor Debarred list will not be considered for award of this contract.",
+   "type": "prohibition",
+   "party": null,
+   "category": "eligibility",
+   "deadline": null,
+   "amount": null,
+   "note": "binding eligibility exclusion ('will not'), not a mere process description"
+  },
+  {
+   "quote": "By submitting a bid the bidder indicates that they are currently in good standing with the NYS Department of Labor at the time of the bid.",
+   "type": "obligation",
+   "party": "Bidder",
+   "category": "eligibility",
+   "deadline": null,
+   "amount": null,
+   "note": "deemed representation: a condition that must hold for the bidder"
+  },
+  {
+   "quote": "Bids must be made on the Bid Form provided by the County",
+   "type": "obligation",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "and must be completed in ink or typed.",
+   "type": "obligation",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Bids completed in ink must be legible",
+   "type": "obligation",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null,
+   "note": "the rest of the sentence ('are open to interpretation by the County') is a statement of effect, not listed"
+  },
+  {
+   "quote": "The Bid Form must be signed by an authorized representative of the bidder.",
+   "type": "obligation",
+   "party": "Bidder",
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Bids by corporations must be executed in the corporate name by the president or a vice-president (or other corporate officer accompanied by evidence of authority to sign on behalf of the corporation)",
+   "type": "obligation",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "and the corporate seal must be affixed.",
+   "type": "obligation",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The corporate address and state of incorporation must be shown below the signature.",
+   "type": "obligation",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Bids by partnerships must be executed in the partnership name and signed by a partner",
+   "type": "obligation",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "whose title must appear under the signature.",
+   "type": "obligation",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The official address of the partnership must be shown below the signature.",
+   "type": "obligation",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "All names must be printed or typed below the signature.",
+   "type": "obligation",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The address to which communications regarding the bid are to be directed must be included on the Bid Form.",
+   "type": "obligation",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Deviations to the specifications shall be so noted and fully explained on a separate document and provided with the bid.",
+   "type": "obligation",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "All pricing shall include delivery.",
+   "type": "obligation",
+   "party": null,
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Bidders are to indicate on their bid forms the number of days’ delivery shall occur after receipt of order.",
+   "type": "obligation",
+   "party": "Bidder",
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The respondent shall not re-assign any portion of the contract that results from this solicitation without the express written consent of the County.",
+   "type": "prohibition",
+   "party": "Respondent",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The contract may not be amended or modified except in writing by mutual agreement",
+   "type": "prohibition",
+   "party": null,
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "nor may any obligations be waived orally.",
+   "type": "prohibition",
+   "party": null,
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Bidders must provide literature with their bids for the product(s) they are bidding.",
+   "type": "obligation",
+   "party": "Bidder",
+   "category": "eligibility",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Requests for clarification to the specifications must be submitted via Bidnet Direct.com, no later than seven (7) days prior to the bid due date (August 6, 2026) before 5 PM ET.",
+   "type": "obligation",
+   "party": null,
+   "category": "submission",
+   "deadline": "no later than seven (7) days prior to the bid due date (August 6, 2026) before 5 PM ET",
+   "amount": null
+  },
+  {
+   "quote": "The County will be bound only by responses given by formal written Addenda.",
+   "type": "obligation",
+   "party": "County",
+   "category": "other",
+   "deadline": null,
+   "amount": null,
+   "note": "'will' here states a binding legal effect (only Addenda bind), not a process step"
+  },
+  {
+   "quote": "The County reserves the right to accept or reject any or all Bids, or separable portions of Bids",
+   "type": "permission",
+   "party": "County",
+   "category": "penalties",
+   "deadline": null,
+   "amount": null,
+   "note": "sentence holds two rights (accept/reject; waive); split"
+  },
+  {
+   "quote": "and waive technicalities, irregularities, and omissions if the County determines the best interests of the County will be served.",
+   "type": "permission",
+   "party": "County",
+   "category": "other",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The County, in its sole discretion, may accept or reject illegible, incomplete or vague Bids",
+   "type": "permission",
+   "party": "County",
+   "category": "penalties",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "the County’s decision shall be final.",
+   "type": "obligation",
+   "party": "County",
+   "category": "other",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "A conditional or revocable Bid which clearly communicates the terms or limitations of acceptance may be considered",
+   "type": "permission",
+   "party": null,
+   "category": "other",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "and Contract award may be made in compliance with the Bidder’s conditional or revocable terms in the Bid.",
+   "type": "permission",
+   "party": null,
+   "category": "other",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Bids shall remain valid until: (a) The execution of a contract by Tompkins County; or (b) The issue of a purchase order by Tompkins County; or (c) Otherwise rejected by Tompkins County.",
+   "type": "obligation",
+   "party": null,
+   "category": "schedule",
+   "deadline": null,
+   "amount": null,
+   "note": "the list items are alternative end points of one validity period, not separate requirements; one item"
+  },
+  {
+   "quote": "The County reserves the right to award this contract per item, or on a category or aggregate basis, whichever is most beneficial to Tompkins County.",
+   "type": "permission",
+   "party": "County",
+   "category": "other",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The County reserves the right to purchase items pursuant to General Municipal Law 104 from New York State Contracts, other government contracts, or New York State Preferred Sources within its discretion.",
+   "type": "permission",
+   "party": "County",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Bids may be modified or withdrawn at any time prior to the opening of bids by an appropriate document duly executed in the manner that a bid must be executed and delivered to the place where bids are submitted.",
+   "type": "permission",
+   "party": null,
+   "category": "submission",
+   "deadline": "at any time prior to the opening of bids",
+   "amount": null
+  },
+  {
+   "quote": "If, prior to awarding of the contract or within three days after opening, whichever period is shorter, any bidder files a duly signed written notice with the County and promptly thereafter demonstrates to the reasonable satisfaction of the County that there was a material and substantial mistake in the preparation of its bid, the bidder may withdraw their bid.",
+   "type": "permission",
+   "party": "Bidder",
+   "category": "submission",
+   "deadline": "within three days after opening",
+   "amount": null
+  },
+  {
+   "quote": "Any attempt to withdraw a bid after an award is made shall not be allowed.",
+   "type": "prohibition",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  }
+ ],
+ "traps": [
+  {
+   "type": "background",
+   "quote": "This invitation to respond does not commit the County to award a contract",
+   "note": "states the nature of the invitation (no commitment); no party is required or allowed to act"
+  },
+  {
+   "type": "hedge",
+   "quote": "Minority Business Enterprises (MBE) and Women Business Enterprises (WBE) are encouraged to respond.",
+   "note": "'encouraged' = recommendation"
+  },
+  {
+   "type": "definition",
+   "quote": "NOTE: Bidder/Proposer/Respondent/Contractor are used interchangeably in this document and refer to a person or organization making a formal offer. The terms Contract and Agreement may also be used interchangeably.",
+   "note": "terminology note; 'may' is not a permission"
+  },
+  {
+   "type": "background",
+   "quote": "This will take you to Bidnet Direct where the Bid information is posted for the public.",
+   "note": "'will' describes what happens, not a duty"
+  },
+  {
+   "type": "background",
+   "quote": "Projects that are out for bid that require Prevailing Wages as indicated by the New York State Department of Labor, will have a copy of the Prevailing Wage Rate Schedule attached to the specifications.",
+   "note": "describes the issuer's documents/process"
+  },
+  {
+   "type": "example",
+   "quote": "This may include manufacturing location, materials, and durability or other testing.",
+   "note": "illustrates what the literature may contain; 'may' = possibility"
+  },
+  {
+   "type": "background",
+   "quote": "Answers will be posted to Bidnet Direct.com as available.",
+   "note": "issuer's process"
+  },
+  {
+   "type": "background",
+   "quote": "Questions received less than seven (7) days prior to the date of submission of bids will not be answered.",
+   "note": "describes the County's own handling of late questions ('will' process); the actual deadline is captured in the clarification requirement"
+  },
+  {
+   "type": "background",
+   "quote": "Consideration will be given to questions/concerns submitted less than seven (7) days before the bid opening if Tompkins County feels it warrants an addendum.",
+   "note": "issuer's process"
+  },
+  {
+   "type": "background",
+   "quote": "Bids received will be evaluated by Tompkins County and will be based, as a minimum, upon the following criteria:",
+   "note": "describes the evaluation process; criteria list is not a requirement"
+  }
+ ]
+}

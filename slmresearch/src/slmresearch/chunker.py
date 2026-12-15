@@ -56,16 +56,22 @@ OPENERS = "\"'“‘("
 # end mark, optional closing quotes/brackets, whitespace, then a capital letter or an opening quote
 BOUNDARY = re.compile(r"[.!?][\"'”’)\]]*(?=\s+[A-Z" + re.escape(OPENERS) + "])")
 PARAGRAPH = re.compile(r"\n[ \t]*\n")
+# a line that starts with a list or section marker starts a new sentence (PDF lists have no full stops):
+# (a)  a.  1.  12)  iv.  (iii)  •  -  –  *  L-2  B.3.1  1.2.3
+LIST_ITEM = re.compile(r"\n[ \t]*(?=(?:\(?(?:\d{1,3}|[a-z]|[ivx]{1,5})[.)]|[•●▪\-–*]|[A-Z]{1,3}-\d+(?:\.\d+)*"
+                       r"|[A-Z]\.\d+(?:\.\d+)*|\d+\.\d+(?:\.\d+)*)\s)")
 
 
 def _is_abbreviation(text, dot):
     """True when the '.' at index `dot` ends an abbreviation or a single-letter initial."""
     if text[dot] != ".":
         return False
-    m = re.search(r"(\S+)$", text[:dot])
-    if not m:
+    start = dot            # the word right before the dot (walk back, not a regex over the whole text)
+    while start > 0 and not text[start - 1].isspace():
+        start -= 1
+    if start == dot:
         return False
-    word = m.group(1).lstrip(OPENERS).lower()
+    word = text[start:dot].lstrip(OPENERS).lower()
     return word in ABBREVIATIONS or (len(word) == 1 and word.isalpha())
 
 
@@ -73,9 +79,11 @@ def split_sentences(text):
     """[(start, end)] character spans of sentences, whitespace trimmed. A sentence ends at
     . ! ? (plus any closing quotes) followed by whitespace and a capital letter or an opening
     quote, unless the word is a known abbreviation or a single initial; a blank line also
-    ends one. A '.' with no space after it (1.2-metre, 3.20) never ends a sentence."""
+    ends one, and so does a line break before a list or section marker (LIST_ITEM). A '.' with
+    no space after it (1.2-metre, 3.20) never ends a sentence."""
     cuts = {m.end() for m in BOUNDARY.finditer(text) if not _is_abbreviation(text, m.start())}
     cuts |= {m.start() for m in PARAGRAPH.finditer(text)}
+    cuts |= {m.start() for m in LIST_ITEM.finditer(text)}
     spans, start = [], 0
     for cut in sorted(cuts) + [len(text)]:
         piece = text[start:cut]
@@ -111,24 +119,100 @@ def chunk_sentences(text, size, sentences_per_chunk=0, sentence_overlap=0):
 # ---------- clauses (round 3) ----------
 
 CONNECTORS = ["and", "but", "which", "who", "though", "while", "because", "after", "before"]
-# a cut after "," or ";" (but not a comma between two digits, as in 1,840), or a cut just
-# before a connector word (the word starts the next clause)
-CLAUSE_CUT = re.compile(r"(?<!\d),|,(?!\d)|;|\b(?=(?:" + "|".join(CONNECTORS) + r")\b)", re.IGNORECASE)
+# a cut after "," or ";" (but not a comma between two digits, as in 1,840, nor the comma between a day and a
+# year, as in "August 13, 2026"), or a cut just before a connector word (the word starts the next clause);
+# "before" / "after" followed by a time or number ("before 2:00 pm", "after 30 days") are time words, not cuts
+CLAUSE_CUT = re.compile(r"(?<!\d),|,(?!\d)|;"
+                        r"|\b(?=(?:and|but|which|who|though|while|because)\b)"
+                        r"|\b(?=(?:after|before)\b(?!\s+(?:\d|noon\b|midnight\b)))", re.IGNORECASE)
 STRIP = " \t\r\n,;"
+# "August 13, 2026": the comma inside a written date is not a cut
+DATE_COMMA = re.compile(r"\b(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\.?\s+\d{1,2}(?:st|nd|rd|th)?,\s+\d{4}\b")
 
 
-def split_clauses(text):
+DETERMINERS = {"the", "a", "an", "its", "his", "her", "their", "our", "this", "that", "these", "those"}
+# a finite verb inside the phrase means it is a clause, not an appositive
+AUXILIARIES = {"is", "are", "was", "were", "be", "been", "being", "has", "have", "had", "will", "would",
+               "can", "could", "may", "might", "must", "shall", "should", "do", "does", "did"}
+APPOSITIVE_MAX_WORDS = 8
+INTRO_MAX_WORDS = 6
+# words that start an introductory phrase (adverbs, prepositions, subordinators), not a subject
+INTRO_STARTS = {"however", "in", "on", "at", "by", "for", "from", "after", "before", "during", "since", "as",
+                "when", "while", "although", "though", "if", "because", "unlike", "like", "despite", "with",
+                "without", "under", "over", "within", "through", "throughout", "upon", "once", "until",
+                "meanwhile", "moreover", "furthermore", "therefore", "thus", "instead", "also", "still", "yet",
+                "today", "now", "then", "later", "finally", "first", "second", "third", "eventually", "here",
+                "there", "nevertheless", "nonetheless", "otherwise", "indeed", "besides", "overall", "according"}
+
+
+def is_intro(words):
+    """An opener before the first comma that is introductory, not the sentence's subject."""
+    if not words or len(words) > INTRO_MAX_WORDS:
+        return False
+    first = words[0].strip("\"'(").lower()
+    return first in INTRO_STARTS or first.endswith("ly") or first.endswith("ing")
+
+
+def appositive_spans(sentence):
+    """(start, end) of appositives: text right after a comma that starts with a determiner,
+    has at most APPOSITIVE_MAX_WORDS words and is closed by the next comma, as in
+    "Its first vessel, the paddle steamer Wren, was built ...". Not an appositive:
+    - a phrase that ends the sentence instead of a comma (it usually states a fact of its own);
+    - a phrase containing an auxiliary verb (is, was, has, will, ...): it is a clause;
+    - a phrase after an introductory opener at the sentence start ("However,", "In practice,",
+      "As word count increases,", "Linking A and B,"; see is_intro): the phrase is then the
+      subject of the main clause, not an appositive. A short subject ("Its first vessel,",
+      "Two streams,") is not an opener."""
+    commas = [m.start() for m in re.finditer(r"(?<!\d),|,(?!\d)", sentence)]
+    spans = []
+    for i, (a, b) in enumerate(zip(commas, commas[1:])):
+        words = [w.strip("\"'()").lower() for w in sentence[a + 1:b].split()]
+        if not words or words[0] not in DETERMINERS or len(words) > APPOSITIVE_MAX_WORDS:
+            continue
+        if any(w in AUXILIARIES for w in words):
+            continue
+        if i == 0 and is_intro(sentence[:a].split()):
+            continue
+        spans.append((a, b))
+    return spans
+
+
+def intro_end(sentence):
+    """End (the comma) of an introductory phrase at the sentence start ("In 1827,", "However,",
+    "With the abolition of turnpike tolls in 1883,"), or None. The phrase belongs to the clause
+    after it, so its date or condition is not lost when the sentence is split."""
+    m = re.search(r"(?<!\d),|,(?!\d)", sentence)
+    if m and is_intro(sentence[:m.start()].split()):
+        return m.start()
+    return None
+
+
+def split_clauses(text, appositives=True, intros=False):
     """[{"start", "end", "text", "sentence", "sentence_id", "sentence_start", "sentence_end"}].
     Each sentence (split_sentences) is cut at "," and ";" (not inside numbers like 1,840) and
     just before the words and / but / which / who / though / while / because / after / before.
+    With appositives=True an appositive (see appositive_spans) is not cut off: the cuts at its
+    opening comma and inside it are removed, so it stays with the clause it renames.
+    With intros=True an introductory phrase at the sentence start (see intro_end) is not cut
+    off from the clause after it.
     Each piece is trimmed of spaces, commas and semicolons at its ends; pieces shorter than
     2 words are dropped (they stay only inside the parent sentence). Every clause, and every
     parent sentence, is an exact slice of `text`."""
     clauses = []
     for sid, (s0, s1) in enumerate(split_sentences(text), 1):
         sentence = text[s0:s1]
-        cuts = sorted({0, len(sentence)} | {m.end() if m.group() in ",;" else m.start()
-                                             for m in CLAUSE_CUT.finditer(sentence)})
+        cuts = {m.end() if m.group() in ",;" else m.start() for m in CLAUSE_CUT.finditer(sentence)}
+        for d in DATE_COMMA.finditer(sentence):
+            cuts = {c for c in cuts if not (d.start() < c < d.end())}
+        if appositives:
+            for a, b in appositive_spans(sentence):
+                cuts = {c for c in cuts if not (a < c <= b)}   # keep the cut after the closing comma
+                cuts.add(b + 1)
+        if intros:
+            e = intro_end(sentence)
+            if e is not None:
+                cuts = {c for c in cuts if c > e + 1}           # the opener stays with the next clause
+        cuts = sorted({0, len(sentence)} | {c for c in cuts if 0 < c < len(sentence)})
         for a, b in zip(cuts, cuts[1:]):
             piece = sentence[a:b]
             lead = len(piece) - len(piece.lstrip(STRIP))
@@ -140,6 +224,91 @@ def split_clauses(text):
                             "sentence": sentence, "sentence_id": sid,
                             "sentence_start": s0, "sentence_end": s1})
     return clauses
+
+
+# ---------- requirement units (hybrid: sentences, split only where a sentence holds several requirements) ----------
+
+# a modal cue that makes a clause a requirement of its own; a conditional "if required", "as required by ..."
+# is not one (it qualifies another requirement)
+MODAL_CUE = re.compile(r"\b(?:shall|must|(?<!\d\s)may(?!\s+\d)|will|agrees?|responsible|entitled|prohibited|permitted|cannot)\b"
+                       r"|(?<!\bif )(?<!\bas )(?<!\bwhere )(?<!\bwhen )(?<!\bunless )\brequired\b(?!\s+by\b)"
+                       r"|\breserves?\s+the\s+right\b", re.IGNORECASE)
+# an inline list marker "(a) ", "(ii) ", "(3) " only after a sentence start, ":", ";", ",", "and" or "or"
+# (not the number in "twelve (12) buoys")
+INLINE_ITEM = re.compile(r"(?:(?<=^)|(?<=[:;,])|(?<=[:;,]\s)|(?<=\band\s)|(?<=\bor\s))\((?:[a-z]|[ivx]{1,4}|\d{1,2})\)\s")
+
+
+# several rights / duties in one sentence: "reserves the right to reject ..., to waive ..., and to disregard ..."
+# and "... shall not ..., nor shall ...": each is its own requirement (GUIDELINES: one item per requirement)
+NOT_VERB = (r"(?:the|a|an|any|all|its|their|his|her|this|that|these|those|such|each|every|other|our|your|my|"
+            r"which|whom|what|which|it|them|him|us|me|date|time|extent|end|following)")
+TO_ITEM = re.compile(rf",\s*(?:and\s+|or\s+)?(?=to\s+(?!{NOT_VERB}\b)[a-z]{{3,}}\b)", re.IGNORECASE)
+NOR_ITEM = re.compile(r"[,;]?\s*(?=\bnor\s+(?:shall|will|may|must|can|is|are|does|do)\b)", re.IGNORECASE)
+GRANT = re.compile(r"\b(?:right|rights|entitled|agrees?|authori[sz]ed|permitted|required|obliged|reserves?|"
+                   r"shall|must|may|will)\b[^,;]{0,40}?\bto\s+[a-z]+", re.IGNORECASE)
+
+
+def split_coordinated(text, a, b):
+    """[(start, end)] for text[a:b], cut before each extra infinitive of a grant/duty and before "nor shall".
+    (The Stage 9 chain split of "must be A, B, and C" / "...; and document ..." series was dropped in Stage 11
+    and again in Stage 18b, and removed in Stage 20.)"""
+    piece = text[a:b]
+    cuts = set()
+    g = GRANT.search(piece)
+    if g:
+        cuts |= {m.start() for m in TO_ITEM.finditer(piece) if m.start() > g.end()}
+    cuts |= {m.start() for m in NOR_ITEM.finditer(piece) if m.start() > 0}
+    if not cuts:
+        return [(a, b)]
+    edges = sorted({0, len(piece)} | cuts)
+    return [(a + x, a + y) for x, y in zip(edges, edges[1:]) if piece[x:y].strip(STRIP)]
+
+
+def requirement_units(text, appositives=True, intros=True):
+    """Units for requirement labelling, each an exact slice with its parent sentence:
+    - a sentence with 2 or more inline list markers "(a) ... (b) ..." is cut before each marker
+      (the lead-in before the first marker is its own unit);
+    - otherwise, a sentence whose clauses (split_clauses) include 2 or more clauses with their own
+      modal cue (shall, must, may, will, required, ...) is cut into those clauses; a clause without a
+      cue stays attached to the clause before it (or the one after, at the start);
+    - every other sentence is one unit."""
+    units = []
+    clauses = split_clauses(text, appositives, intros)
+    by_sentence = {}
+    for c in clauses:
+        by_sentence.setdefault(c["sentence_id"], []).append(c)
+    for sid, (s0, s1) in enumerate(split_sentences(text), 1):
+        sentence = text[s0:s1]
+        pieces = []
+        marks = [m.start() for m in INLINE_ITEM.finditer(sentence)]
+        if len(marks) >= 2:
+            cuts = sorted({0, len(sentence)} | set(marks))
+            pieces = [(s0 + a, s0 + b) for a, b in zip(cuts, cuts[1:])]
+        else:
+            cs = by_sentence.get(sid, [])
+            if sum(bool(MODAL_CUE.search(c["text"])) for c in cs) >= 2:
+                groups = []
+                for c in cs:
+                    if MODAL_CUE.search(c["text"]) or not groups:
+                        groups.append([c["start"], c["end"], bool(MODAL_CUE.search(c["text"]))])
+                    else:
+                        groups[-1][1] = c["end"]
+                if len(groups) > 1 and not groups[0][2]:        # a cue-less start joins the next group
+                    groups[1][0] = groups[0][0]
+                    groups.pop(0)
+                pieces = [(a, b) for a, b, _ in groups]
+        if not pieces:
+            pieces = [(s0, s1)]
+        pieces = [q for a, b in pieces for q in split_coordinated(text, a, b)]
+        for a, b in pieces:
+            piece = text[a:b]
+            lead = len(piece) - len(piece.lstrip(STRIP))
+            core = piece.strip(STRIP)
+            if not core:
+                continue
+            units.append({"start": a + lead, "end": a + lead + len(core), "text": core, "sentence": sentence,
+                          "sentence_id": sid, "sentence_start": s0, "sentence_end": s1})
+    return units
 
 
 def chunk_text(text, size, overlap, whole=False, mode="words", sentences_per_chunk=0, sentence_overlap=0):

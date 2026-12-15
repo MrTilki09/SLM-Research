@@ -1,4 +1,8 @@
 pydantic>=2
 pyyaml
 beautifulsoup4
+trafilatura>=2
+pypdf>=5
+numpy
+scikit-learn
 pytest

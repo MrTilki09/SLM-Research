@@ -1,0 +1,405 @@
+{
+ "page": "05-tender-doe-section-l.txt",
+ "split": "heldout",
+ "doc_type": "tender",
+ "requirements": [
+  {
+   "quote": "The offeror will be required to provide consent for TIN validation to the Government as a part of the SAM registration process",
+   "type": "obligation",
+   "party": "offeror",
+   "category": "eligibility",
+   "deadline": null,
+   "amount": null,
+   "note": "Inside the definition of 'Registered in SAM', but it commits the offeror to give consent ('will be required to'); counted as obligation."
+  },
+  {
+   "quote": "By submission of an offer, the offeror acknowledges the requirement that a prospective awardee shall be registered in the SAM database prior to award, during performance, and through final payment of any contract, basic agreement, basic ordering agreement, or blanket purchasing agreement resulting from this solicitation.",
+   "type": "obligation",
+   "party": "prospective awardee",
+   "category": "eligibility",
+   "deadline": "prior to award, during performance, and through final payment",
+   "amount": null
+  },
+  {
+   "quote": "The Offeror shall enter, in the block with its name and address on the cover page of its offer, the annotation “Unique Entity Identifier” followed by the unique entity identifier that identifies the Offeror’s name and address exactly as stated in the offer.",
+   "type": "obligation",
+   "party": "Offeror",
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The Offeror also shall enter its EFT indicator, if applicable.",
+   "type": "obligation",
+   "party": "Offeror",
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Offerors shall acknowledge receipt of any amendment to this solicitation by the date and time specified in the amendment(s).",
+   "type": "obligation",
+   "party": "Offerors",
+   "category": "submission",
+   "deadline": "by the date and time specified in the amendment(s)",
+   "amount": null
+  },
+  {
+   "quote": "Unless other methods (e.g., electronic commerce or facsimile) are permitted in the solicitation, proposals and modifications to proposals shall be submitted in paper media in sealed envelopes or packages",
+   "type": "obligation",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null,
+   "note": "Lead-in states its own requirement (paper media, sealed envelopes), so it is an item besides its two list items."
+  },
+  {
+   "quote": "addressed to the office specified in the solicitation",
+   "type": "obligation",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "showing the time and date specified for receipt, the solicitation number, and the name and address of the offeror.",
+   "type": "obligation",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The solicitation number;",
+   "type": "obligation",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The name, address, and telephone and facsimile numbers of the offeror (and electronic address if available);",
+   "type": "obligation",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "A statement specifying the extent of agreement with all terms, conditions, and provisions included in the solicitation and agreement to furnish any or all items upon which prices are offered at the price set opposite each item;",
+   "type": "obligation",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Names, titles, and telephone and facsimile numbers (and electronic addresses if available) of persons authorized to negotiate on the offeror’s behalf with the Government in connection with this solicitation;",
+   "type": "obligation",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Name, title, and signature of person authorized to sign the proposal.",
+   "type": "obligation",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Proposals signed by an agent shall be accompanied by evidence of that agent’s authority, unless that evidence has been previously furnished to the issuing office.",
+   "type": "obligation",
+   "party": null,
+   "category": "eligibility",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Offerors are responsible for submitting proposals, and any modification, or revisions, so as to reach the Government office designated in the solicitation by the time specified in the solicitation.",
+   "type": "obligation",
+   "party": "Offerors",
+   "category": "submission",
+   "deadline": "by the time specified in the solicitation",
+   "amount": null
+  },
+  {
+   "quote": "If no time is specified in the solicitation, the time for receipt is 4:30 p.m., local time, for the designated Government office on the date that proposal or revision is due.",
+   "type": "obligation",
+   "party": null,
+   "category": "schedule",
+   "deadline": "4:30 p.m., local time",
+   "amount": null,
+   "note": "No modal, but sets the default deadline rule (like 'Bids are due by ...')."
+  },
+  {
+   "quote": "Any proposal, modification, or revision received at the Government office designated in the solicitation after the exact time specified for receipt of offers is “late” and will not be considered unless it is received before award is made, the Contracting Officer determines that accepting the late offer would not unduly delay the acquisition",
+   "type": "prohibition",
+   "party": null,
+   "category": "penalties",
+   "deadline": null,
+   "amount": null,
+   "note": "Binding late-proposal rule ('will not be considered') rather than a description of process; the numbered sub-conditions (1)-(3) are conditions of this one rule, not separate items."
+  },
+  {
+   "quote": "a late modification of an otherwise successful proposal that makes its terms more favorable to the Government, will be considered at any time it is received and may be accepted.",
+   "type": "permission",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null,
+   "note": "Grants the Government discretion to accept a favorable late modification; counted as one permission."
+  },
+  {
+   "quote": "the time specified for receipt of proposals will be deemed to be extended to the same time of day specified in the solicitation on the first work day on which normal Government processes resume.",
+   "type": "obligation",
+   "party": null,
+   "category": "schedule",
+   "deadline": "the same time of day specified in the solicitation on the first work day on which normal Government processes resume",
+   "amount": null,
+   "note": "Deadline-setting rule for emergencies; counted as obligation (condition that holds), not process description."
+  },
+  {
+   "quote": "Proposals may be withdrawn by written notice received at any time before award.",
+   "type": "permission",
+   "party": null,
+   "category": "submission",
+   "deadline": "at any time before award",
+   "amount": null
+  },
+  {
+   "quote": "Oral proposals in response to oral solicitations may be withdrawn orally.",
+   "type": "permission",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "If the solicitation authorizes facsimile proposals, proposals may be withdrawn via facsimile received at any time before award, subject to the conditions specified in the provision at 52.215-5, Facsimile Proposals.",
+   "type": "permission",
+   "party": null,
+   "category": "submission",
+   "deadline": "at any time before award",
+   "amount": null
+  },
+  {
+   "quote": "Proposals may be withdrawn in person by an offeror or an authorized representative, if the identity of the person requesting withdrawal is established and the person signs a receipt for the proposal before award.",
+   "type": "permission",
+   "party": "offeror or an authorized representative",
+   "category": "submission",
+   "deadline": "before award",
+   "amount": null
+  },
+  {
+   "quote": "Unless otherwise specified in the solicitation, the offeror may propose to provide any item or combination of items.",
+   "type": "permission",
+   "party": "offeror",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Offerors shall submit proposals in response to this solicitation in English, unless otherwise permitted by the solicitation,",
+   "type": "obligation",
+   "party": "Offerors",
+   "category": "submission",
+   "deadline": null,
+   "amount": null,
+   "note": "Sentence split into two independent requirements: English language and U.S. dollars."
+  },
+  {
+   "quote": "and in U.S. dollars, unless the provision at FAR 52.225-17, Evaluation of Foreign Currency Offers, is included in the solicitation.",
+   "type": "obligation",
+   "party": "Offerors",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null,
+   "note": "Second half of the split sentence (currency requirement)."
+  },
+  {
+   "quote": "Offerors may submit modifications to their proposals at any time before the solicitation closing date and time,",
+   "type": "permission",
+   "party": "Offerors",
+   "category": "submission",
+   "deadline": "at any time before the solicitation closing date and time",
+   "amount": null,
+   "note": "Sentence split into two independent permissions (before closing; after amendment / to correct mistakes before award)."
+  },
+  {
+   "quote": "may submit modifications in response to an amendment, or to correct a mistake at any time before award.",
+   "type": "permission",
+   "party": "Offerors",
+   "category": "submission",
+   "deadline": "at any time before award",
+   "amount": null
+  },
+  {
+   "quote": "Offerors may submit revised proposals only if requested or allowed by the Contracting Officer.",
+   "type": "permission",
+   "party": "Offerors",
+   "category": "submission",
+   "deadline": null,
+   "amount": null,
+   "note": "'may ... only if' read as a conditional permission by its cue; it also restricts unsolicited revisions."
+  },
+  {
+   "quote": "Proposals may be withdrawn at any time before award.",
+   "type": "permission",
+   "party": null,
+   "category": "submission",
+   "deadline": "at any time before award",
+   "amount": null
+  },
+  {
+   "quote": "Proposals in response to this solicitation will be valid for the number of days specified on the solicitation cover sheet (unless a different period is proposed by the offeror).",
+   "type": "obligation",
+   "party": null,
+   "category": "schedule",
+   "deadline": "the number of days specified on the solicitation cover sheet",
+   "amount": null,
+   "note": "Commits the offeror's proposal to an acceptance period; counted as obligation, not a description."
+  },
+  {
+   "quote": "Mark the title page with the following legend:",
+   "type": "obligation",
+   "party": "Offerors",
+   "category": "submission",
+   "deadline": null,
+   "amount": null,
+   "note": "List item under the lead-in 'Offerors that include in their proposals data that they do not want disclosed ... shall –'."
+  },
+  {
+   "quote": "Mark each sheet of data it wishes to restrict with the following legend:",
+   "type": "obligation",
+   "party": "Offerors",
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  }
+ ],
+ "traps": [
+  {
+   "type": "definition",
+   "quote": "“Electronic Funds Transfer (EFT) indicator” means a four-character suffix to the unique entity identifier.",
+   "note": "Definition."
+  },
+  {
+   "type": "definition",
+   "quote": "“Registered in the System for Award Management (SAM) database” means that",
+   "note": "Definition lead-in."
+  },
+  {
+   "type": "definition",
+   "quote": "The Offeror has entered all mandatory information, including the unique entity identifier and the EFT indicator, if applicable, the Commercial and Government Entity (CAGE) code, as well as data required by the Federal Funding Accountability and Transparency Act of 2006 (see subpart 4.14) into the SAM database;",
+   "note": "Part of the definition of 'Registered', not an instruction."
+  },
+  {
+   "type": "definition",
+   "quote": "The offeror has completed the Core, Assertions, and Representations and Certifications, and Points of Contact sections of the registration in the SAM database;",
+   "note": "Part of the definition of 'Registered'."
+  },
+  {
+   "type": "definition",
+   "quote": "“Unique entity identifier” means a number or other identifier used to identify a specific commercial, nonprofit, or Government entity.",
+   "note": "Definition."
+  },
+  {
+   "type": "reference",
+   "quote": "See www.sam.gov for the designated entity for establishing unique entity identifiers.",
+   "note": "Pointer only."
+  },
+  {
+   "type": "background",
+   "quote": "The unique entity identifier will be used by the Contracting Officer to verify that the Offeror is registered in the SAM database.",
+   "note": "Issuer's process ('will')."
+  },
+  {
+   "type": "hedge",
+   "quote": "If the Offeror does not have a unique entity identifier, it should contact the entity designated at www.sam.gov for establishment of the unique entity identifier directly to obtain one.",
+   "note": "'should'."
+  },
+  {
+   "type": "hedge",
+   "quote": "The Offeror should be prepared to provide the following information:",
+   "note": "'should'; the list that follows is informational."
+  },
+  {
+   "type": "background",
+   "quote": "If the Offeror does not become registered in the SAM database in the time prescribed by the Contracting Officer, the Contracting Officer will proceed to award to the next otherwise successful registered Offeror.",
+   "note": "Issuer's process / consequence ('will'); the registration duty itself is item (b)(1)."
+  },
+  {
+   "type": "hedge",
+   "quote": "Processing time, which normally takes 48 hours, should be taken into consideration when registering.",
+   "note": "'should'."
+  },
+  {
+   "type": "hedge",
+   "quote": "Offerors who are not registered should consider applying for registration immediately upon receipt of this solicitation.",
+   "note": "'should consider'."
+  },
+  {
+   "type": "reference",
+   "quote": "Offerors may obtain information on registration at https://www.acquisition.gov.",
+   "note": "'may' only points to an information source; grants no right."
+  },
+  {
+   "type": "heading",
+   "quote": "INSTRUCTIONS TO OFFERORS",
+   "note": "Clause title."
+  },
+  {
+   "type": "definition",
+   "quote": "“Discussions” are negotiations that occur after establishment of the competitive range that may, at the Contracting Officer’s discretion, result in the offeror being allowed to revise its proposal.",
+   "note": "Definition containing 'may'."
+  },
+  {
+   "type": "definition",
+   "quote": "“In writing,” “writing,” or “written” means any worded or numbered expression which can be read, reproduced, and later communicated, and includes electronically transmitted and stored information.",
+   "note": "Definition."
+  },
+  {
+   "type": "definition",
+   "quote": "“Time,” if stated as a number of days, is calculated using calendar days, unless otherwise specified, and will include Saturdays, Sundays, and legal holidays.",
+   "note": "Definition with 'will'."
+  },
+  {
+   "type": "definition",
+   "quote": "However, if the last day falls on a Saturday, Sunday, or legal holiday, then the period shall include the next working day.",
+   "note": "'shall' inside the definition of Time (computation rule), not a party duty."
+  },
+  {
+   "type": "background",
+   "quote": "If this solicitation is amended, all terms and conditions that are not amended remain unchanged.",
+   "note": "Statement of effect."
+  },
+  {
+   "type": "hedge",
+   "quote": "Offerors using commercial carriers should ensure that the proposal is marked on the outermost wrapper with the information in paragraphs (c)(1)(i) and (c)(1)(ii) of this provision.",
+   "note": "'should ensure'."
+  },
+  {
+   "type": "heading",
+   "quote": "Restriction on disclosure and use of data.",
+   "note": "Paragraph heading."
+  },
+  {
+   "type": "background",
+   "quote": "This proposal includes data that shall not be disclosed outside the Government and shall not be duplicated, used, or disclosed -- in whole or in part -- for any purpose other than to evaluate this proposal.",
+   "note": "Text of the legend the offeror is to copy onto its proposal, not a requirement of this solicitation."
+  },
+  {
+   "type": "background",
+   "quote": "the Government shall have the right to duplicate, use, or disclose the data to the extent provided in the resulting contract.",
+   "note": "Legend text to be copied."
+  },
+  {
+   "type": "background",
+   "quote": "This restriction does not limit the Government’s right to use information contained in this data if it is obtained from another source without restriction.",
+   "note": "Legend text to be copied."
+  }
+ ]
+}

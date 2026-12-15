@@ -1,0 +1,29 @@
+{"page": "44-tender-findatender-wyca-generators.txt", "split": "check4", "doc_type": "tender",
+ "requirements": [
+  {"quote": "Suppliers may tender for any number or combination of Lots.", "type": "permission", "party": "Suppliers", "category": "eligibility", "deadline": null, "amount": null},
+  {"quote": "The right to additional purchases while the contract is valid.", "type": "permission", "party": null, "category": "commercial", "deadline": null, "amount": null, "note": "Option right of the buyer (no party named); a bid manager would note it. Read as 'has the right to' (v4)."},
+  {"quote": "The provision to extend for up two (2) periods of twelve (12) months each is available to all Lots.", "type": "permission", "party": null, "category": "schedule", "deadline": null, "amount": "two (2)", "note": "Extension option under 'Options', read as a right to extend; deadline null since it only states a duration."},
+  {"quote": "The Contractor will provide a full service, inspection and report for all systems and requirements in strict compliance with:", "type": "obligation", "party": "Contractor", "category": "technical", "deadline": null, "amount": null, "note": "Lead-in states its own duty (full service, inspection, report) beyond introducing the list. Same text appears for Lot 1 and Lot 2; annotated once because v5 forbids the same quote twice in a file."},
+  {"quote": "BS 7671 Requirements for Electrical Installations (IET Wiring Regulations current revision).", "type": "obligation", "party": "Contractor", "category": "technical", "deadline": null, "amount": null, "note": "Each standard in the 'strict compliance with:' list is a condition that must hold (one item per list item). Repeated under Lot 2; annotated once (v5)."},
+  {"quote": "BS EN 62040 current revision uninterruptible power systems (UPS).", "type": "obligation", "party": "Contractor", "category": "technical", "deadline": null, "amount": null},
+  {"quote": "General and safety requirements for UPS", "type": "obligation", "party": "Contractor", "category": "technical", "deadline": null, "amount": null},
+  {"quote": "Unit-specific / manufacturer's requirements.", "type": "obligation", "party": "Contractor", "category": "technical", "deadline": null, "amount": null},
+  {"quote": "Planned Preventative Maintenance and reactive repairs are required for these generators.", "type": "obligation", "party": null, "category": "technical", "deadline": null, "amount": null, "note": "Scope statement with 'are required'; read as what the Lot 3 contractor must deliver."},
+  {"quote": "Enquiry deadline 11 January 2027, 1:00pm", "type": "obligation", "party": null, "category": "schedule", "deadline": "11 January 2027, 1:00pm", "amount": null, "note": "Title-block date line setting when suppliers must act (questions due), v2.5."},
+  {"quote": "Tender submission deadline 25 January 2027, 1:00pm", "type": "obligation", "party": null, "category": "schedule", "deadline": "25 January 2027, 1:00pm", "amount": null, "note": "Title-block date line, v2.5."},
+  {"quote": "Suppliers must be registered at https://atamis-7459.my.site.com/login in order to access the tender documentation.", "type": "obligation", "party": "Suppliers", "category": "submission", "deadline": null, "amount": null},
+  {"quote": "Completed Tender documentation must be submitted via the Atamis e-tendering portal as per the instructions provided in the Tender Pack.", "type": "obligation", "party": null, "category": "submission", "deadline": null, "amount": null},
+  {"quote": "Suppliers must also be registered on the Central Digital Platform.", "type": "obligation", "party": "Suppliers", "category": "eligibility", "deadline": null, "amount": null},
+  {"quote": "Tenders may be submitted electronically\n\nYes", "type": "permission", "party": null, "category": "submission", "deadline": null, "amount": null, "note": "Form field with a cue word in the label, typed by its cue 'may' with value Yes (Clarifications v6); was a heading trap."},
+  {"quote": "Languages that may be used for submission\n\nEnglish", "type": "permission", "party": null, "category": "submission", "deadline": null, "amount": null, "note": "Form field with a cue word in the label, typed by its cue 'may' with value English (Clarifications v6); was a heading trap."}
+ ],
+ "traps": [
+  {"type": "reference", "quote": "Please refer to the Tender Pack for more information on the requirements.", "note": "Only points to the Tender Pack."},
+  {"type": "background", "quote": "Current UPS Systems requiring maintenance under this Lot are Riello and Dale.", "note": "Fact about installed equipment."},
+  {"type": "background", "quote": "Current UPS Systems requiring maintenance under this Lot are Vertiv.", "note": "Fact about installed equipment."},
+  {"type": "reference", "quote": "Legal and financial capacity conditions of participation (Lots 1, 2 and 3)\n\nSee Tender Pack for details", "note": "Form field whose value only points to the Tender Pack; quote = label + value (Clarifications v6)."},
+  {"type": "reference", "quote": "Technical ability conditions of participation (Lots 1, 2 and 3)\n\nSee Tender Pack for details", "note": "Form field whose value only points to the Tender Pack; quote = label + value, so it stays apart from the field above (Clarifications v6)."},
+  {"type": "heading", "quote": "Submission address and any special instructions", "note": "Label line with no value of its own (section label), cue-word label named in Clarifications v6."},
+  {"type": "background", "quote": "If any UPS or Standby Generator fails, there may be a requirement for a replacement to be installed.", "note": "Risk description, possibility 'may'."},
+  {"type": "background", "quote": "there is a possibility that over the life of this contract additional equipment may require replacement where repairs are not able to fix an issue or prolong usage.", "note": "Risk description, possibility 'may'."}
+ ]}

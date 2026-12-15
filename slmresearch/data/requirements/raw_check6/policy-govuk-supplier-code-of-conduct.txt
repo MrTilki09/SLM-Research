@@ -1,0 +1,69 @@
+Supplier Code of Conduct (Cabinet Office, GOV.UK) - excerpt: Compliance and sections 1-2.8
+
+Compliance
+
+The Supplier Code of Conduct is intended to set out the way in which we and our suppliers will behave towards each other. It is not intended to be legally enforceable, to create any legal obligations or rights, or to undermine our contracts with suppliers or the rules we set out when we procure our goods and services, which at all times shall take precedence. For the avoidance of doubt, the Supplier Code of Conduct does not take precedence where the courts or other institutions such as a regulatory agency, authority or body have jurisdiction.
+
+All central government departments, agencies and public bodies (referred collectively to in this Supplier Code of Conduct as "government") and suppliers who have entered into a contractual relationship to provide goods and services to those organisations, either directly or through sub contractors, are expected to comply with all aspects of this Supplier Code of Conduct.
+
+Both parties should be open and transparent with each other, and report any instances of non-compliance. In these circumstances, the first step is for the relevant government organisation and the supplier to discuss and, where appropriate, agree suitable remedial actions. If a party considers that an issue has not been resolved by discussion, it may escalate it to the Central Commercial Teams in Cabinet Office and in extreme cases to the Government Chief Commercial Officer.
+
+1. Employees and Service Users
+
+1.1 Respectful treatment
+
+Our employees, those of our suppliers, and service users have the right to respectful treatment. We will not tolerate discrimination, harassment or victimisation in the workplace or in connection with any government service. We expect our suppliers to provide the same commitment, including to their own employees. The Equality Act 2010 protects against discrimination, harassment and victimisation.
+
+1.2 Professional behaviour
+
+We will work constructively and collaboratively with our suppliers. We expect suppliers to be prepared to invest in their relationships with government, and establish trust with our staff, and with other suppliers involved in delivery. We also expect suppliers to be able to speak out when government officials, civil servants or other suppliers are not upholding the values embedded in the Civil Service Code or this Supplier Code of Conduct. We also expect suppliers to speak out, without fear of consequences, when a project or service is unlikely to succeed because of our behaviours or a lack of good governance. We expect the same behaviour when a contract is no longer fit for purpose, for example, in its contractual stipulations or measures.
+
+1.3 Meeting user needs
+
+It is important that contracts with our suppliers meet the needs of service users. We will work together with suppliers to articulate these outcomes to ensure that the goods and services being provided meet the needs of users and we expect fully reciprocal behaviour from suppliers.
+
+1.4 Vulnerable users
+
+Some public contracts deliver services to service users with particular needs such as physical or mental disabilities, medical conditions or other factors that place them in a vulnerable position. Suppliers will ensure that these service users are treated at all times with courtesy and that their dignity, safety, security and well being is always treated as a priority concern.
+
+1.5 Human rights and employment law
+
+Government and suppliers must both comply with all applicable human rights and employment laws in the jurisdictions in which they work. This includes complying with the provisions of the Modern Slavery Act 2015 and PPN 02/23: Tackling Modern Slavery in Government Supply Chains. In addition, suppliers must have robust means of ensuring that the subcontractors in their supply chain also comply.
+
+2. Business Practices
+
+2.1 Management of Risk
+
+Our aim is to ensure that risk is allocated to the party best able to manage it. To assist us in making that judgement we will, where appropriate, engage with the market to understand its views in order to make informed decisions. We do not expect suppliers or government to be made responsible for managing a risk that is best managed by the other party. We expect suppliers not to pass down risk inappropriately to subcontractors, and not to assert that they can manage risk that is in fact better managed by government. All parties should be prepared to share intelligence of supply chain risks, so that material commercial and operational risks, for example the impact of losing a key supplier, can be mitigated. We expect risks that are highlighted through the supply chain by sub-contractors and direct contracted entities are brought to light in a transparent and timely manner. We require suppliers of critical services to develop resolution plans, deployable in the event of a corporate insolvency to ensure that critical services continue.
+
+2.2 Continuous Improvement
+
+We expect our suppliers to use recognised industry practices in the delivery of goods and services to, or on behalf of, government. We also expect suppliers to continuously improve these goods and services and bring innovation, ideas and expertise to help government address its strategic challenges and to support growth and prosperity in the UK. We will endeavour to create the right conditions to allow suppliers to innovate both during the procurement process and the life of a contract and where appropriate we will inform suppliers of our innovation requirements during the procurement process.
+
+2.3 Future Plans
+
+In order to give guidance to suppliers on future opportunities and the associated resource implications, we will publish our pipelines and plans for future services. Although we will update them regularly, suppliers should understand that these are only estimates.
+
+2.4 End-to-end Delivery
+
+Some of the services that government requires are complex, and no single supplier will have complete contractual responsibility for every element of what is needed to deliver to the end service user. In such cases, we will endeavour to create and maintain a culture that facilitates collaboration between all suppliers and government to ensure that the right service outcomes are achieved. In order to achieve this, we expect suppliers to be aware of how they contribute to that overall delivery, and to work collaboratively with government and other suppliers to manage mutual dependencies and ensure that their product or service is used effectively in the delivery of a high quality service.
+
+2.5 Data Quality
+
+A robust delivery model including its pricing structure is dependent on the quality of data on which it is based. Government will provide accurate data and/or build in flexibility (consistent with procurement legislation) to allow for subsequent validation of data, particularly where new services are being provided, for example, through the use of pilots. For government to be able to do this, where a contract is being re-procured, we will require incumbent suppliers to act in a timely manner and be forthcoming with information required for scoping the re-procurement and the tendering process (for example workforce information) and to behave in accordance with any required standards. As per the contractual obligations, this information should be provided promptly when requested by government and updated as required, for example, during any transitional phase leading to transfer of the provision of the services.
+
+2.6 Value
+
+The public expects government to obtain value for every taxpayer pound and to be able to demonstrate that long-term value to the taxpayer. This means that contracts should be priced to offer sustainable value throughout their life, including when changes are needed. Whilst we accept that our suppliers make a fair profit margin in return for the risk they are accepting and the commitments and investments they make in order to be able to deliver services for us, we expect suppliers not to exploit an incumbent or monopoly position, an urgent situation or an asymmetry of capability or information to impose opportunistic pricing.
+
+We will engage constructively with suppliers in relation to any required changes and we expect suppliers to reciprocate this. We expect suppliers to work in good faith to resolve any disputes promptly and fairly during the life of a contract through good relationship management and, where appropriate, contractual dispute resolution mechanisms, recognising that taxpayer and supplier interests are rarely best served by protracted litigation.
+
+We will seek to award contracts based on value for money, that includes price and quality, as well as appropriate social value criteria. We will measure supplier performance on relevant and proportionate indicators and apply proportionate contractual remedies for non-compliance.
+
+2.7 Reputation and Public Trust
+
+We want to work with suppliers who are proud of their reputation for fair dealing and quality delivery. We want working with government to be seen as reputation enhancing for the supplier. We expect all parties to be mindful of the need to maintain public trust and protective of government's reputation, and ensure that neither they, nor any of their partners or subcontractors, bring government into disrepute by engaging in any act or omission which is reasonably likely to diminish the trust that the public places in government. This is not intended to limit any supplier's legal obligations, or constrain whistleblowing or their ability to fairly criticise a government body or policy.
+
+2.8 Cyber Security
+
+It is essential that suppliers safeguard the integrity and security of their systems and comply with the relevant government standards and guidance. Suppliers must inform the National Cyber Security Centre if they become aware of any cyber security incident that affects or has the potential to affect government data.

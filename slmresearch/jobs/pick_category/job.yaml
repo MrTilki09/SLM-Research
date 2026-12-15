@@ -1,0 +1,9 @@
+name: pick_category
+description: J5. For one kept requirement, the model picks its category from a closed list (submission, eligibility, technical, commercial, schedule, penalties, other). Definitions are the annotation rules' definitions.
+inputs: [clause, sentence, question]
+unit: claims
+prompt: prompt.md
+schema: schema.json
+checks: checks.py
+model_settings:
+  temperature: 0

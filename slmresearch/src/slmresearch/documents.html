@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Documents to notes</title>
+<style>
+  :root {
+    --bg: #f6f6f3; --panel: #ffffff; --ink: #1c1c1a; --muted: #6a6a64; --line: #dfdfd8;
+    --soft: #f1f1ec; --accent: #2b5fd9; --accent-ink: #ffffff; --bad: #b3261e; --badbg: #fbe7e5;
+    --ok: #1f7a3a; --okbg: #e3f3e6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161614; --panel: #1f1f1c; --ink: #ecece6; --muted: #a2a29a; --line: #34342f;
+      --soft: #262622; --accent: #6f95f0; --accent-ink: #0d1424; --bad: #f2948d; --badbg: #3a1f1d;
+      --ok: #7fd497; --okbg: #1d3324;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .app { max-width: 980px; margin: 0 auto; padding: 0 16px 40px; }
+  header { padding: 14px 0 6px; }
+  header h1 { margin: 0; font-size: 17px; }
+  .muted { color: var(--muted); font-size: 13px; }
+  .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; margin: 10px 0; }
+  label { display: block; font-size: 12px; color: var(--muted); margin: 8px 0 3px; }
+  textarea, input[type=text] { width: 100%; font: 14px/1.4 ui-monospace, Consolas, monospace; padding: 7px 9px;
+    border: 1px solid var(--line); border-radius: 6px; background: var(--panel); color: var(--ink); }
+  textarea { min-height: 64px; resize: vertical; }
+  .row { display: flex; gap: 16px; flex-wrap: wrap; align-items: center; margin-top: 10px; }
+  .check { display: flex; gap: 6px; align-items: center; font-size: 14px; }
+  button { font: inherit; padding: 7px 16px; border-radius: 6px; border: 1px solid var(--accent);
+    background: var(--accent); color: var(--accent-ink); cursor: pointer; font-weight: 600; }
+  button:disabled { opacity: .55; cursor: default; }
+  #status { font-size: 14px; margin-top: 8px; min-height: 1.3em; }
+  #status.err { color: var(--bad); }
+  #log { font: 12.5px/1.5 ui-monospace, Consolas, monospace; white-space: pre-wrap; word-break: break-word;
+    background: var(--soft); border-radius: 6px; padding: 8px 10px; margin: 8px 0 0; max-height: 220px; overflow: auto; }
+  #log:empty { display: none; }
+  .report h2 { font-size: 16px; margin: 16px 0 6px; } .report h3 { font-size: 15px; margin: 14px 0 4px; }
+  .report p, .report li { font-size: 14px; } .report ul { margin: 4px 0 8px; padding-left: 20px; }
+  .tablewrap { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: 13px; font-variant-numeric: tabular-nums; }
+  th, td { border-bottom: 1px solid var(--line); padding: 5px 8px; text-align: left; white-space: nowrap; }
+  th { color: var(--muted); font-weight: 600; }
+  .facts td { white-space: normal; vertical-align: top; } .facts td.q { min-width: 260px; }
+  .facts td.c { color: var(--muted); } .facts td.n { color: var(--muted); }
+  .facts h2 { font-size: 16px; margin: 4px 0 8px; }
+  .tools { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-bottom: 8px; }
+  .tools input[type=search] { flex: 1 1 260px; font: 14px/1.4 system-ui, sans-serif; padding: 6px 9px;
+    border: 1px solid var(--line); border-radius: 6px; background: var(--panel); color: var(--ink); }
+  button.ghost { background: transparent; color: var(--accent); }
+  #factcount { font-size: 13px; color: var(--muted); }
+  .facts h3 { font-size: 15px; margin: 14px 0 2px; } .doccount { margin-bottom: 6px; }
+  #maxfacts { width: 80px; font: 14px/1.4 system-ui, sans-serif; padding: 4px 6px; border: 1px solid var(--line);
+    border-radius: 6px; background: var(--panel); color: var(--ink); }
+  a { color: var(--accent); }
+  code { font: 12.5px ui-monospace, Consolas, monospace; background: var(--soft); padding: 1px 4px; border-radius: 4px; }
+</style>
+</head>
+<body>
+<div class="app">
+  <header>
+    <h1>Documents to notes</h1>
+    <div class="muted">Each .txt, .md, .html or .pdf is cleaned, split into clauses, labelled by the local model and written to the vault as quoted facts (status <code>unreviewed</code>). Same as <code>python -m slmresearch run</code>.</div>
+  </header>
+
+  <div class="panel">
+    <label for="paths">Files, folders or web links (https://…), one per line; folders are searched recursively, links
+      are fetched once and saved under data/fetched/</label>
+    <textarea id="paths" placeholder="D:\documents\reports&#10;C:\Users\me\Downloads\paper.pdf"></textarea>
+    <label for="vault">Vault folder (optional; empty = the project vault, <code>vault/</code>)</label>
+    <input type="text" id="vault" placeholder="vault">
+    <div class="row">
+      <label class="check"><input type="checkbox" id="claims" checked> Write a standalone claim for each fragment</label>
+      <label class="check" for="maxfacts">Max facts to show
+        <input type="number" id="maxfacts" value="20" min="1" max="1000" step="1"></label>
+      <button id="run">Run</button>
+    </div>
+    <div id="status"></div>
+    <div id="log"></div>
+  </div>
+
+  <div class="panel facts" id="facts" hidden>
+    <h2 id="factshead">Facts found</h2>
+    <div class="muted" style="margin-bottom:8px">Kept facts in page order, up to "Max facts to show" per document. The
+      quote is exact; a claim is the standalone sentence the model wrote for a fragment (not checked). The note link
+      opens the fact's vault note. The downloads hold every fact.</div>
+    <div class="tools">
+      <input type="search" id="factsearch" placeholder="Search quotes, claims, labels, notes…">
+      <span id="factcount"></span>
+      <button class="ghost" id="dlcsv">Download all facts (CSV)</button>
+      <button class="ghost" id="dlmd">Download all facts (Markdown)</button>
+    </div>
+    <div id="factdocs"></div>
+  </div>
+
+  <div class="panel report" id="report" hidden></div>
+</div>
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+function inline(s) { return esc(s).replace(/`([^`]+)`/g, "<code>$1</code>").replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>"); }
+
+// tiny renderer for the report's markdown: headings, tables, lists, paragraphs
+function render(md) {
+  const out = []; const lines = md.split("\n"); let i = 0;
+  while (i < lines.length) {
+    const l = lines[i];
+    if (l.startsWith("|")) {
+      const rows = [];
+      while (i < lines.length && lines[i].startsWith("|")) { rows.push(lines[i]); i++; }
+      const cells = r => r.replace(/^\||\|$/g, "").split("|").map(c => c.trim());
+      const body = rows.filter(r => !/^\|[\s|:-]+\|$/.test(r));
+      out.push('<div class="tablewrap"><table><thead><tr>' + cells(body[0]).map(c => `<th>${inline(c)}</th>`).join("") +
+               "</tr></thead><tbody>" + body.slice(1).map(r => "<tr>" + cells(r).map(c => `<td>${inline(c)}</td>`).join("") + "</tr>").join("") +
+               "</tbody></table></div>");
+      continue;
+    }
+    if (l.startsWith("- ")) {
+      const items = [];
+      while (i < lines.length && lines[i].startsWith("- ")) { items.push(lines[i].slice(2)); i++; }
+      out.push("<ul>" + items.map(x => `<li>${inline(x)}</li>`).join("") + "</ul>");
+      continue;
+    }
+    if (l.startsWith("## ")) out.push(`<h3>${inline(l.slice(3))}</h3>`);
+    else if (l.startsWith("# ")) out.push(`<h2>${inline(l.slice(2))}</h2>`);
+    else if (l.trim()) out.push(`<p>${inline(l)}</p>`);
+    i++;
+  }
+  return out.join("");
+}
+
+// ----- every kept fact (from /api/documents/facts)
+let facts = [], factJob = null;
+function maxFacts() {             // the "Max facts to show" field: 1-1000 per document, default 20
+  const v = parseInt($("maxfacts").value, 10);
+  return Number.isFinite(v) ? Math.min(1000, Math.max(1, v)) : 20;
+}
+function drawFacts() {
+  const q = $("factsearch").value.trim().toLowerCase(), max = maxFacts();
+  const all = facts.map((f, i) => ({...f, i}));
+  const hit = all.filter(f => !q || [f.quote, f.claim, f.label, f.note, f.document].some(v => String(v || "").toLowerCase().includes(q)));
+  const docs = [...new Set(all.map(f => f.document))];
+  $("factdocs").innerHTML = docs.map(doc => {
+    const mine = hit.filter(f => f.document === doc), total = all.filter(f => f.document === doc).length;
+    const rows = mine.slice(0, max);
+    const line = `showing ${rows.length} of ${q ? `${mine.length} matching (${total} facts)` : total}`;
+    return `<h3>${esc(doc)}</h3><div class="muted doccount">${line}</div>` +
+      (rows.length ? '<div class="tablewrap"><table><thead><tr><th>#</th><th>quote</th><th>claim</th><th>label</th><th>note</th></tr></thead><tbody>' +
+        rows.map(f => `<tr><td class="n">${f.n}</td><td class="q">${esc(f.quote)}</td><td class="c">${esc(f.claim)}</td><td>${esc(f.label)}</td>` +
+          `<td>${f.has_note ? `<a href="/documents/note?job=${encodeURIComponent(factJob)}&i=${f.i}" target="_blank" title="${esc(f.note)}">note</a>` : ""}</td></tr>`).join("") +
+        "</tbody></table></div>" : "");
+  }).join("");
+  $("factcount").textContent = q ? `${hit.length} of ${facts.length} facts match` : `${facts.length} facts in all`;
+}
+async function loadFacts(job) {
+  const r = await fetch("/api/documents/facts?job=" + encodeURIComponent(job)); const d = await r.json();
+  if (!r.ok) throw new Error(d.error || r.statusText);
+  facts = d.facts; factJob = job; $("factsearch").value = "";
+  $("factshead").textContent = `Facts found (${facts.length})`;
+  $("facts").hidden = false; drawFacts();
+}
+$("factsearch").oninput = () => drawFacts();
+$("maxfacts").oninput = () => { if (facts.length) drawFacts(); };
+const FACT_COLS = ["document", "n", "label", "quote", "claim", "note", "source_url"];
+function download(name, text, type) {
+  const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([text], {type})); a.download = name;
+  document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+$("dlcsv").onclick = () => {
+  const cell = v => { const s = String(v ?? ""); return /[",\r\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; };
+  download("facts.csv", "\ufeff" + [FACT_COLS.join(","), ...facts.map(f => FACT_COLS.map(c => cell(f[c])).join(","))].join("\r\n") + "\r\n",
+           "text/csv;charset=utf-8");
+};
+$("dlmd").onclick = () => {
+  const cell = v => String(v ?? "").split(/\s+/).join(" ").trim().replace(/\|/g, "\\|");
+  const out = ["# Facts found", "", `${facts.length} facts. Each quote is exact; a claim is the standalone sentence the model wrote for a fragment (not checked).`, ""];
+  for (const doc of [...new Set(facts.map(f => f.document))]) {
+    const mine = facts.filter(f => f.document === doc);
+    out.push(`## ${doc} (${mine.length} facts)`, ...(mine[0].source_url ? [`Link: <${mine[0].source_url}>`] : []), "",
+             "| # | quote | claim | label | note |", "|---|---|---|---|---|",
+             ...mine.map(f => `| ${f.n} | ${cell(f.quote)} | ${cell(f.claim)} | ${cell(f.label)} | ${cell(f.note)} |`), "");
+  }
+  download("facts.md", out.join("\n") + "\n", "text/markdown;charset=utf-8");
+};
+
+function status(text, err = false) { $("status").textContent = text; $("status").className = err ? "err" : ""; }
+
+$("run").onclick = async () => {
+  $("run").disabled = true; $("log").textContent = ""; $("report").hidden = true; $("facts").hidden = true;
+  try {
+    const r = await fetch("/api/documents/run", {method: "POST", headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({paths: $("paths").value, vault: $("vault").value.trim() || null, claims: $("claims").checked})});
+    const start = await r.json();
+    if (!r.ok) throw new Error(start.error || r.statusText);
+    const t0 = Date.now();
+    status(`running ${start.files} file(s)…` + (start.missing.length ? ` (not found: ${start.missing.join("; ")})` : ""));
+    while (true) {
+      await new Promise(res => setTimeout(res, 1000));
+      const s = await (await fetch("/api/documents/status?job=" + encodeURIComponent(start.job))).json();
+      $("log").textContent = s.lines.join("\n");
+      if (s.state === "running") { status(`running: ${s.lines.length} of ${s.files} file(s) done · ${Math.round((Date.now() - t0) / 1000)} s`); continue; }
+      if (s.state === "error") throw new Error(s.error);
+      status(`done in ${Math.round((Date.now() - t0) / 1000)} s · report: ${s.report_path} · vault: ${s.vault}`);
+      $("report").innerHTML = render(s.markdown); $("report").hidden = false;
+      await loadFacts(start.job);
+      break;
+    }
+  } catch (e) { status("error: " + e.message, true); }
+  finally { $("run").disabled = false; }
+};
+</script>
+</body>
+</html>

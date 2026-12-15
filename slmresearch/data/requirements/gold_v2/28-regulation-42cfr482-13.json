@@ -1,0 +1,601 @@
+{
+ "page": "28-regulation-42cfr482-13.txt",
+ "split": "check",
+ "doc_type": "regulation",
+ "requirements": [
+  {
+   "quote": "A hospital must protect and promote each patient's rights.",
+   "type": "obligation",
+   "party": "hospital",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "A hospital must inform each patient, or when appropriate, the patient's representative (as allowed under State law), of the patient's rights, in advance of furnishing or discontinuing patient care whenever possible.",
+   "type": "obligation",
+   "party": "hospital",
+   "category": "technical",
+   "deadline": "in advance of furnishing or discontinuing patient care",
+   "amount": null
+  },
+  {
+   "quote": "The hospital must establish a process for prompt resolution of patient grievances",
+   "type": "obligation",
+   "party": "hospital",
+   "category": "technical",
+   "deadline": "prompt",
+   "amount": null
+  },
+  {
+   "quote": "must inform each patient whom to contact to file a grievance.",
+   "type": "obligation",
+   "party": "hospital",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The hospital's governing body must approve and be responsible for the effective operation of the grievance process",
+   "type": "obligation",
+   "party": "hospital's governing body",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "must review and resolve grievances, unless it delegates the responsibility in writing to a grievance committee.",
+   "type": "obligation",
+   "party": "hospital's governing body",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The grievance process must include a mechanism for timely referral of patient concerns regarding quality of care or premature discharge to the appropriate Utilization and Quality Control Quality Improvement Organization.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": "timely",
+   "amount": null
+  },
+  {
+   "quote": "The hospital must establish a clearly explained procedure for the submission of a patient's written or verbal grievance to the hospital.",
+   "type": "obligation",
+   "party": "hospital",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The grievance process must specify time frames for review of the grievance and the provision of a response.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "In its resolution of the grievance, the hospital must provide the patient with written notice of its decision that contains the name of the hospital contact person, the steps taken on behalf of the patient to investigate the grievance, the results of the grievance process, and the date of completion.",
+   "type": "obligation",
+   "party": "hospital",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The patient has the right to participate in the development and implementation of his or her plan of care.",
+   "type": "permission",
+   "party": "patient",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The patient or his or her representative (as allowed under State law) has the right to make informed decisions regarding his or her care.",
+   "type": "permission",
+   "party": "patient or his or her representative",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The patient's rights include being informed of his or her health status",
+   "type": "permission",
+   "party": "patient",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "being involved in care planning and treatment",
+   "type": "permission",
+   "party": "patient",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "being able to request or refuse treatment.",
+   "type": "permission",
+   "party": "patient",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "This right must not be construed as a mechanism to demand the provision of treatment or services deemed medically unnecessary or inappropriate.",
+   "type": "permission",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "no-duty statement: hospital need not provide unnecessary treatment (Clarification v2.4)"
+  },
+  {
+   "quote": "The patient has the right to formulate advance directives",
+   "type": "permission",
+   "party": "patient",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "to have hospital staff and practitioners who provide care in the hospital comply with these directives, in accordance with § 489.100 of this part (Definition), § 489.102 of this part (Requirements for providers), and § 489.104 of this part (Effective dates).",
+   "type": "permission",
+   "party": "patient",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The patient has the right to have a family member or representative of his or her choice and his or her own physician notified promptly of his or her admission to the hospital.",
+   "type": "permission",
+   "party": "patient",
+   "category": "technical",
+   "deadline": "promptly",
+   "amount": null
+  },
+  {
+   "quote": "The patient has the right to personal privacy.",
+   "type": "permission",
+   "party": "patient",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The patient has the right to receive care in a safe setting.",
+   "type": "permission",
+   "party": "patient",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The patient has the right to be free from all forms of abuse or harassment.",
+   "type": "permission",
+   "party": "patient",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The patient has the right to the confidentiality of his or her clinical records.",
+   "type": "permission",
+   "party": "patient",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The patient has the right to access their medical records, including current medical records, upon an oral or written request, in the form and format requested by the individual, if it is readily producible in such form and format (including in an electronic form or format when such medical records are maintained electronically); or, if not, in a readable hard copy form or such other form and format as agreed to by the facility and the individual, and within a reasonable time frame.",
+   "type": "permission",
+   "party": "patient",
+   "category": "technical",
+   "deadline": "within a reasonable time frame",
+   "amount": null
+  },
+  {
+   "quote": "The hospital must not frustrate the legitimate efforts of individuals to gain access to their own medical records",
+   "type": "prohibition",
+   "party": "hospital",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "must actively seek to meet these requests as quickly as its record keeping system permits.",
+   "type": "obligation",
+   "party": "hospital",
+   "category": "technical",
+   "deadline": "as quickly as its record keeping system permits",
+   "amount": null
+  },
+  {
+   "quote": "All patients have the right to be free from physical or mental abuse, and corporal punishment.",
+   "type": "permission",
+   "party": "patients",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "All patients have the right to be free from restraint or seclusion, of any form, imposed as a means of coercion, discipline, convenience, or retaliation by staff.",
+   "type": "permission",
+   "party": "patients",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Restraint or seclusion may only be imposed to ensure the immediate physical safety of the patient, a staff member, or others",
+   "type": "permission",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "'may only' restricts use"
+  },
+  {
+   "quote": "must be discontinued at the earliest possible time.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": "at the earliest possible time",
+   "amount": null
+  },
+  {
+   "quote": "Seclusion may only be used for the management of violent or self-destructive behavior.",
+   "type": "permission",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "'may only' restricts use; rule inside the definitions paragraph"
+  },
+  {
+   "quote": "Restraint or seclusion may only be used when less restrictive interventions have been determined to be ineffective to protect the patient a staff member or others from harm.",
+   "type": "permission",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The type or technique of restraint or seclusion used must be the least restrictive intervention that will be effective to protect the patient, a staff member, or others from harm.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "In accordance with a written modification to the patient's plan of care; and",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Implemented in accordance with safe and appropriate restraint and seclusion techniques as determined by hospital policy in accordance with State law.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The use of restraint or seclusion must be in accordance with the order of a physician or other licensed practitioner who is responsible for the care of the patient and authorized to order restraint or seclusion by hospital policy in accordance with State law.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Orders for the use of restraint or seclusion must never be written as a standing order or on an as needed basis (PRN).",
+   "type": "prohibition",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The attending physician must be consulted as soon as possible if the attending physician did not order the restraint or seclusion.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": "as soon as possible",
+   "amount": null
+  },
+  {
+   "quote": "Each order for restraint or seclusion used for the management of violent or self-destructive behavior that jeopardizes the immediate physical safety of the patient, a staff member, or others may only be renewed in accordance with the following limits for up to a total of 24 hours:",
+   "type": "permission",
+   "party": null,
+   "category": "schedule",
+   "deadline": "24 hours",
+   "amount": null,
+   "note": "list items (A)-(C) are alternative age-based limits of this one rule (Clarification v2.1)"
+  },
+  {
+   "quote": "After 24 hours, before writing a new order for the use of restraint or seclusion for the management of violent or self-destructive behavior, a physician or other licensed practitioner who is responsible for the care of the patient and authorized to order restraint or seclusion by hospital policy in accordance with State law must see and assess the patient.",
+   "type": "obligation",
+   "party": "physician or other licensed practitioner",
+   "category": "technical",
+   "deadline": "After 24 hours",
+   "amount": null
+  },
+  {
+   "quote": "Each order for restraint used to ensure the physical safety of the non-violent or non-self-destructive patient may be renewed as authorized by hospital policy.",
+   "type": "permission",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Restraint or seclusion must be discontinued at the earliest possible time, regardless of the length of time identified in the order.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": "at the earliest possible time",
+   "amount": null
+  },
+  {
+   "quote": "The condition of the patient who is restrained or secluded must be monitored by a physician, other licensed practitioner, or trained staff that have completed the training criteria specified in paragraph (f) of this section at an interval determined by hospital policy.",
+   "type": "obligation",
+   "party": "physician, other licensed practitioner, or trained staff",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Physician and other licensed practitioner training requirements must be specified in hospital policy.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "At a minimum, physicians and other licensed practitioners authorized to order restraint or seclusion by hospital policy in accordance with State law must have a working knowledge of hospital policy regarding the use of restraint or seclusion.",
+   "type": "obligation",
+   "party": "physicians and other licensed practitioners",
+   "category": "eligibility",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "When restraint or seclusion is used for the management of violent or self-destructive behavior that jeopardizes the immediate physical safety of the patient, a staff member, or others, the patient must be seen face-to-face within 1 hour after the initiation of the intervention",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": "within 1 hour after the initiation of the intervention",
+   "amount": null,
+   "note": "(i) lists alternative evaluators of this one rule"
+  },
+  {
+   "quote": "The patient's immediate situation;",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The patient's reaction to the intervention;",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The patient's medical and behavioral condition; and",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The need to continue or terminate the restraint or seclusion.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "States are free to have requirements by statute or regulation that are more restrictive than those contained in paragraph (e)(12)(i) of this section.",
+   "type": "permission",
+   "party": "States",
+   "category": "other",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "If the face-to-face evaluation specified in paragraph (e)(12) of this section is conducted by a trained registered nurse, the trained registered nurse must consult the attending physician or other licensed practitioner who is responsible for the care of the patient as soon as possible after the completion of the 1-hour face-to-face evaluation.",
+   "type": "obligation",
+   "party": "trained registered nurse",
+   "category": "technical",
+   "deadline": "as soon as possible after the completion of the 1-hour face-to-face evaluation",
+   "amount": null
+  },
+  {
+   "quote": "All requirements specified under this paragraph are applicable to the simultaneous use of restraint and seclusion.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Simultaneous restraint and seclusion use is only permitted if the patient is continually monitored",
+   "type": "permission",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "(i)/(ii) are alternative monitoring methods of this one rule"
+  },
+  {
+   "quote": "This monitoring must be in close proximity to the patient.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The 1-hour face-to-face medical and behavioral evaluation if restraint or seclusion is used to manage violent or self-destructive behavior;",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "A description of the patient's behavior and the intervention used;",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Alternatives or other less restrictive interventions attempted (as applicable);",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The patient's condition or symptom(s) that warranted the use of the restraint or seclusion; and",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The patient's response to the intervention(s) used, including the rationale for continued use of the intervention.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The patient has the right to safe implementation of restraint or seclusion by trained staff.",
+   "type": "permission",
+   "party": "patient",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Before performing any of the actions specified in this paragraph;",
+   "type": "obligation",
+   "party": "Staff",
+   "category": "schedule",
+   "deadline": "Before performing any of the actions specified in this paragraph",
+   "amount": null
+  },
+  {
+   "quote": "As part of orientation; and",
+   "type": "obligation",
+   "party": "Staff",
+   "category": "schedule",
+   "deadline": "As part of orientation",
+   "amount": null
+  },
+  {
+   "quote": "Subsequently on a periodic basis consistent with hospital policy.",
+   "type": "obligation",
+   "party": "Staff",
+   "category": "schedule",
+   "deadline": "on a periodic basis consistent with hospital policy",
+   "amount": null
+  },
+  {
+   "quote": "The hospital must require appropriate staff to have education, training, and demonstrated knowledge based on the specific needs of the patient population in at least the following:",
+   "type": "obligation",
+   "party": "hospital",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "page ends before the list items, so the lead-in is the only item"
+  }
+ ],
+ "traps": [
+  {
+   "type": "heading",
+   "quote": "§ 482.13 Condition of participation: Patient's rights.",
+   "note": "section title"
+  },
+  {
+   "type": "heading",
+   "quote": "Standard: Notice of rights.",
+   "note": "paragraph heading"
+  },
+  {
+   "type": "heading",
+   "quote": "Standard: Exercise of rights.",
+   "note": "paragraph heading"
+  },
+  {
+   "type": "heading",
+   "quote": "Standard: Privacy and safety.",
+   "note": "paragraph heading"
+  },
+  {
+   "type": "heading",
+   "quote": "Standard: Confidentiality of patient records.",
+   "note": "paragraph heading"
+  },
+  {
+   "type": "heading",
+   "quote": "(e) Standard: Restraint or seclusion.",
+   "note": "paragraph heading"
+  },
+  {
+   "type": "heading",
+   "quote": "Standard: Restraint or seclusion: Staff training requirements.",
+   "note": "paragraph heading"
+  },
+  {
+   "type": "heading",
+   "quote": "(1) Definitions.",
+   "note": "paragraph heading"
+  },
+  {
+   "type": "heading",
+   "quote": "Training intervals.",
+   "note": "paragraph heading"
+  },
+  {
+   "type": "heading",
+   "quote": "Training content.",
+   "note": "paragraph heading"
+  },
+  {
+   "type": "definition",
+   "quote": "A restraint is—",
+   "note": "introduces the definition of restraint"
+  },
+  {
+   "type": "definition",
+   "quote": "A restraint does not include devices, such as orthopedically prescribed devices, surgical dressings or bandages, protective helmets, or other methods that involve the physical holding of a patient for the purpose of conducting routine physical examinations or tests, or to protect the patient from falling out of bed, or to permit the patient to participate in activities without the risk of physical harm (this does not include a physical escort).",
+   "note": "exclusion from the definition"
+  },
+  {
+   "type": "definition",
+   "quote": "Seclusion is the involuntary confinement of a patient alone in a room or area from which the patient is physically prevented from leaving.",
+   "note": "definition of seclusion"
+  }
+ ]
+}

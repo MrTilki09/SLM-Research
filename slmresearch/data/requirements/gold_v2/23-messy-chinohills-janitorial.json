@@ -1,0 +1,1428 @@
+{
+ "page": "23-messy-chinohills-janitorial.txt",
+ "split": "next",
+ "doc_type": "tender",
+ "requirements": [
+  {
+   "quote": "PROPOSALS MUST BE RECEIVED BY\n2:00 PM ON THURSDAY, MARCH 27, 2025",
+   "type": "obligation",
+   "party": null,
+   "category": "schedule",
+   "deadline": "2:00 PM ON THURSDAY, MARCH 27, 2025",
+   "amount": null
+  },
+  {
+   "quote": "Proposal Due Date: Thursday, March 27, 2025 Time: 2:00 P.M.",
+   "type": "obligation",
+   "party": null,
+   "category": "schedule",
+   "deadline": "Thursday, March 27, 2025 Time: 2:00 P.M.",
+   "amount": null,
+   "note": "title-block due date (v2 rule 5)"
+  },
+  {
+   "quote": "Proposals must be submitted to:\n\nCity Clerk’s Office",
+   "type": "obligation",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Proposals must be for the entire scope of services outlined in this RFP.",
+   "type": "obligation",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Incomplete proposals\nwill not be considered.",
+   "type": "prohibition",
+   "party": null,
+   "category": "penalties",
+   "deadline": null,
+   "amount": null,
+   "note": "binding rejection rule, read like 'late bids will not be opened' (v2 rule 7)"
+  },
+  {
+   "quote": "The proposer must submit a package clearly marked on the outside as\n“Proposal for Janitorial Services” to the City Clerk’s Office.",
+   "type": "obligation",
+   "party": "proposer",
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Five (5) bound copies and one (1) electronic copy (flash drive is preferred method, emails\nnot accepted) of the proposal;",
+   "type": "obligation",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": "Five (5) bound copies and one (1) electronic copy"
+  },
+  {
+   "quote": "One (1) original and four (4) copies of the cost proposal in a separate sealed envelope\nclearly marked “Sealed Cost Proposal”; and",
+   "type": "obligation",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": "One (1) original and four (4) copies"
+  },
+  {
+   "quote": "A signed W-9.",
+   "type": "obligation",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Proposals must be received by the City Clerk’s Office no later than 2:00 p.m. Thursday, March\n27, 2025.",
+   "type": "obligation",
+   "party": null,
+   "category": "schedule",
+   "deadline": "no later than 2:00 p.m. Thursday, March 27, 2025",
+   "amount": null
+  },
+  {
+   "quote": "Submissions received after this deadline will be rejected.",
+   "type": "obligation",
+   "party": null,
+   "category": "penalties",
+   "deadline": null,
+   "amount": null,
+   "note": "binding rule, not a mere consequence"
+  },
+  {
+   "quote": "Submissions by facsimile or\nelectronic mail will not be accepted.",
+   "type": "prohibition",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The proposal must clearly demonstrate how your organization would best satisfy the\nrequirements of the City.",
+   "type": "obligation",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The City is not liable for any costs incurred by the Proposer before entering into a formal contract.",
+   "type": "obligation",
+   "party": "City",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null,
+   "note": "disclaimer (v2 rule 2)"
+  },
+  {
+   "quote": "Costs for developing the proposal or any other such expenses incurred by the Proposer in\nresponding to the RFP, are entirely the responsibility of the Proposer",
+   "type": "obligation",
+   "party": "Proposer",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "shall not be reimbursed\nin any manner by the City.",
+   "type": "prohibition",
+   "party": "City",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "No reimbursable cost may be incurred in anticipation of award.",
+   "type": "prohibition",
+   "party": null,
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Materials submitted by respondents are subject to public inspection under the California Public\nRecords Act (Government Code Sec. 6250 et seq.), unless exempt.",
+   "type": "obligation",
+   "party": null,
+   "category": "commercial",
+   "deadline": null,
+   "amount": null,
+   "note": "binding rule without modal"
+  },
+  {
+   "quote": "The City may modify, clarify or interpret the RFP by issuing an Addendum.",
+   "type": "permission",
+   "party": "City",
+   "category": "other",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "All addenda shall become a part\nof the RFP document",
+   "type": "obligation",
+   "party": null,
+   "category": "other",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "requiring acknowledgment by the proposer.",
+   "type": "obligation",
+   "party": "proposer",
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Please direct any questions or concerns to Michelle Smith at msmith@chinohills.org by 5:00 p.m.\non Wednesday, March 19, 2025.",
+   "type": "obligation",
+   "party": null,
+   "category": "schedule",
+   "deadline": "5:00 p.m. on Wednesday, March 19, 2025",
+   "amount": null,
+   "note": "questions deadline; contact inside the sentence"
+  },
+  {
+   "quote": "Only questions with “Janitorial Services” in the subject line\nwill be accepted.",
+   "type": "obligation",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The City may use some or all of the following criteria and\ncorresponding percentages in its evaluation and comparison of proposals submitted.",
+   "type": "permission",
+   "party": "City",
+   "category": "other",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The City reserves the right to modify\nthe evaluation criteria and points as deemed appropriate prior to the commencement of\nevaluation.",
+   "type": "permission",
+   "party": "City",
+   "category": "other",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The City reserves the right to reject any or all proposals",
+   "type": "permission",
+   "party": "City",
+   "category": "other",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "to request additional information\nconcerning any proposal for purposes of clarification",
+   "type": "permission",
+   "party": "City",
+   "category": "other",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "to accept or negotiate any\nmodification to any proposal following the deadline for receipt of all proposals",
+   "type": "permission",
+   "party": "City",
+   "category": "other",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "to\nwaive any irregularities if such would serve the best interests of the City as determined by\nthe City.",
+   "type": "permission",
+   "party": "City",
+   "category": "other",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The City may cancel this solicitation at any time.",
+   "type": "permission",
+   "party": "City",
+   "category": "other",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "All proposals shall comply with\ncurrent-federal, state, and other laws relative thereto.",
+   "type": "obligation",
+   "party": null,
+   "category": "other",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Submission of a proposal indicates acceptance by the consultant of the conditions\ncontained in this Request for Proposal and attached agreement unless clearly and\nspecifically noted in the proposal submitted and confirmed in the agreement between the\nCity and the consultant selected.",
+   "type": "obligation",
+   "party": "consultant",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null,
+   "note": "fixes a legal effect (v2 rule 3)"
+  },
+  {
+   "quote": "the City reserves the right to modify this schedule as needed to\naccommodate the completion of this RFP process.",
+   "type": "permission",
+   "party": "City",
+   "category": "schedule",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Questions from Consultants Due March 19, 2025",
+   "type": "obligation",
+   "party": "Consultants",
+   "category": "schedule",
+   "deadline": "March 19, 2025",
+   "amount": null,
+   "note": "schedule-table line that sets when a party must act (v2 rule 5)"
+  },
+  {
+   "quote": "Proposals Due March 27, 2025",
+   "type": "obligation",
+   "party": null,
+   "category": "schedule",
+   "deadline": "March 27, 2025",
+   "amount": null,
+   "note": "schedule-table line that sets when a party must act (v2 rule 5)"
+  },
+  {
+   "quote": "The Contractor’s\nproposal must address how they will deliver the indicated services.",
+   "type": "obligation",
+   "party": "Contractor",
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Project tasks shall include,\nbut are not necessarily limited to, those items noted below.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "If the contractor believes that\nadditional tasks are warranted, they must be clearly identified in the contractor’s proposal as an\n“Add Alternate.”",
+   "type": "obligation",
+   "party": "contractor",
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The Contractor shall report any vandalism, graffiti, etc. to City facilities by calling (909)\n364-2800 and leaving a message detailing the extent of the problem.",
+   "type": "obligation",
+   "party": "Contractor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "In the event of an\nurgent problem after normal business hours which requires immediate attention, such as\na broken water line in a restroom, the Contractor shall report these items by calling (909)\n364-2845 and leaving a message detailing the extent of the problem.",
+   "type": "obligation",
+   "party": "Contractor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Said specified time frames shall be reasonable, as determined by\nthe City, in order to correct the specified deficiencies.",
+   "type": "obligation",
+   "party": null,
+   "category": "schedule",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Should the Contractor fail to correct\ndeficiencies within the specified time frames, the City may contract the work or may\nperform the work utilizing City employees and/or contract labor.",
+   "type": "permission",
+   "party": "City",
+   "category": "penalties",
+   "deadline": null,
+   "amount": null,
+   "note": "two alternative remedies of one right; kept as one item"
+  },
+  {
+   "quote": "The City will deduct from\nthe Contractor’s monthly payment any cost that the City incurs correcting a deficiency of\nthe Contractor.",
+   "type": "obligation",
+   "party": "City",
+   "category": "penalties",
+   "deadline": null,
+   "amount": null,
+   "note": "'will' here sets a binding contract remedy against the Contractor, not issuer procedure"
+  },
+  {
+   "quote": "If it becomes necessary for the City to provide personnel to assist or complete a task that\nwas not completed by the Contractor, or not completed in an acceptable manner, the\nContractor will be charged the blended hourly rate as established by the City, plus the\ncost of materials, supplies and equipment.",
+   "type": "obligation",
+   "party": "Contractor",
+   "category": "penalties",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Except as otherwise provided herein, if the City determines that there are deficiencies in\nthe performance of the contract and the City agrees that it is impractical to fix the extent\nof actual damages resulting from the deficiency, $500.00 of liquidated damages will be\ndeducted from the Contractor’s monthly payment.",
+   "type": "obligation",
+   "party": null,
+   "category": "penalties",
+   "deadline": null,
+   "amount": "$500.00"
+  },
+  {
+   "quote": "In the event of a failure to correct a deficiency or for any other breach of this contract by\nthe Contractor, this contract may be terminated by the City upon thirty (30) calendar days\nwritten notice by the City at its sole discretion.",
+   "type": "permission",
+   "party": "City",
+   "category": "penalties",
+   "deadline": "thirty (30) calendar days",
+   "amount": null
+  },
+  {
+   "quote": "In the event of such termination, the\nContractor shall only be paid for services rendered and expenses necessarily incurred\nprior to the effective date of termination.",
+   "type": "obligation",
+   "party": "Contractor",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The City may, at its discretion, direct the Contractor to perform additional work when the\nneed for such work arises out of extraordinary incidents such as vandalism, acts of God,\nand third party negligence.",
+   "type": "permission",
+   "party": "City",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Any other additional work shall be done only after a written\nestimate has been submitted by the Contractor and has been approved by the City.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Notwithstanding the above authorization, when a condition exists wherein there is\nimminent danger of injury to the public or damage to the property, the City may verbally\nauthorize the work to be performed upon receiving a verbal estimate from the Contractor.",
+   "type": "permission",
+   "party": "City",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "However, within twenty-four (24) hours after receiving a verbal authorization, the\nContractor shall submit a written estimate to the City for approval.",
+   "type": "obligation",
+   "party": "Contractor",
+   "category": "schedule",
+   "deadline": "within twenty-four (24) hours",
+   "amount": null
+  },
+  {
+   "quote": "Contractor shall\nprovide hourly labor rates in their proposal for the various services.",
+   "type": "obligation",
+   "party": "Contractor",
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "All damages that, in the City’s opinion, are due to the Contractor’s operation shall be\nrepaired at the Contractor’s expense.",
+   "type": "obligation",
+   "party": "Contractor",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "All such repairs or replacements shall be completed\nwithin the time limits as designated by the City.",
+   "type": "obligation",
+   "party": null,
+   "category": "schedule",
+   "deadline": null,
+   "amount": null,
+   "note": "deadline null: time limits set elsewhere by the City"
+  },
+  {
+   "quote": "Proposers shall consider any operational impacts of this\nservice when preparing their proposal.",
+   "type": "obligation",
+   "party": "Proposers",
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The Contractor shall maintain an office at a fixed location",
+   "type": "obligation",
+   "party": "Contractor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "shall maintain a telephone\nthere.",
+   "type": "obligation",
+   "party": "Contractor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "At all times, the Contractor shall have a responsible person(s) employed by the\nContractor available to take the necessary action regarding all inquiries and complaints\nthat may be received from the City.",
+   "type": "obligation",
+   "party": "Contractor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "This person(s) shall be reachable twenty-four (24)\nhours per day, 365 days per year.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "An answering service shall be considered an\nacceptable substitute to full time coverage, provided the Contractor can respond to the\ninquiry or complaint within 30 minutes of receipt.",
+   "type": "permission",
+   "party": "Contractor",
+   "category": "technical",
+   "deadline": "within 30 minutes of receipt",
+   "amount": null,
+   "note": "gives the Contractor an allowed alternative"
+  },
+  {
+   "quote": "The Contractor shall also provide a call\nlist of mobile phone numbers for responsible employees that can respond to urgent\nrequests.",
+   "type": "obligation",
+   "party": "Contractor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Contractor shall clearly identify the line(s) dedicated to after-hours\ncommunication.",
+   "type": "obligation",
+   "party": "Contractor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Whenever immediate action is required to prevent impending injury, death or property\ndamage to the maintained facilities therein, the City may after a reasonable attempt to\nnotify the Contractor, cause such action to be taken by the City or the City’s work force.",
+   "type": "permission",
+   "party": "City",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "To the extent the Contractor is responsible for such action under the terms of this contract,\nthe City shall charge the cost thereof as determined by the City against the Contractor,",
+   "type": "obligation",
+   "party": "City",
+   "category": "penalties",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "or may deduct such cost from any amount due to the Contractor from the City.",
+   "type": "permission",
+   "party": "City",
+   "category": "penalties",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The Contractor shall maintain a written log of all complaints, the date and time thereof,\nthe action taken, or the reason action was not taken.",
+   "type": "obligation",
+   "party": "Contractor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The log of complaints shall be open\nto the inspection of the City at all reasonable times.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The City requires that Contractor\nprovide an on-site response to follow up on complaints to ensure that a full resolution has\nbeen made.",
+   "type": "obligation",
+   "party": "Contractor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "This shall be verified by the contractor in writing the same day the visit was\nmade.",
+   "type": "obligation",
+   "party": "contractor",
+   "category": "schedule",
+   "deadline": "the same day the visit was made",
+   "amount": null
+  },
+  {
+   "quote": "All complaints shall be abated as soon as possible after notification, but in all cases within\ntwenty-four (24) hours to the satisfaction of the City.",
+   "type": "obligation",
+   "party": null,
+   "category": "schedule",
+   "deadline": "within twenty-four (24) hours",
+   "amount": null
+  },
+  {
+   "quote": "If any complaint is not abated within\ntwenty-four (24) hours, the City shall be notified immediately of the reason for not abating\nthe complaint",
+   "type": "obligation",
+   "party": null,
+   "category": "schedule",
+   "deadline": "immediately",
+   "amount": null
+  },
+  {
+   "quote": "followed by a written report to the City within two (2) working days.",
+   "type": "obligation",
+   "party": null,
+   "category": "schedule",
+   "deadline": "within two (2) working days",
+   "amount": null
+  },
+  {
+   "quote": "If the\n\ncomplaints are not abated within the time specified or to the satisfaction of the City, the\nCity may correct the specific complaint",
+   "type": "permission",
+   "party": "City",
+   "category": "penalties",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "the total cost incurred by the City shall be\ndeducted from the payments owing to the Contractor from the City.",
+   "type": "obligation",
+   "party": null,
+   "category": "penalties",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The Contractor agrees to perform all work outlined in this Scope of Work in such a manner\nas to meet all accepted standards for safe practices during maintenance operations",
+   "type": "obligation",
+   "party": "Contractor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "to safely maintain and operate all equipment, machines, materials, and chemicals\nconsequential or related to the work;",
+   "type": "obligation",
+   "party": "Contractor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "is solely responsible for complying at all times\nwith all local, County, State Federal or other legal requirements including OSHA Safety\nOrders, so as to protect all persons, including the Contractor’s employees, agents of the\nCity, vendors, members of the public, and others from foreseeable injury to themselves\nor damage to their property.",
+   "type": "obligation",
+   "party": "Contractor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "It shall be the Contractor’s responsibility to inspect and identify any practices and\nconditions that render any portion of the maintained facilities unsafe.",
+   "type": "obligation",
+   "party": "Contractor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The City shall be\nnotified immediately of any unsafe condition that requires correction.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": "immediately",
+   "amount": null
+  },
+  {
+   "quote": "The Contractor shall\ncooperate fully with the City in the investigation of any accidental injury or death occurring\non the premises.",
+   "type": "obligation",
+   "party": "Contractor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The Contractor shall clearly post signs in all entry areas prior to any potentially hazardous\nsituations.",
+   "type": "obligation",
+   "party": "Contractor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Hours of general janitorial service shall be between 6:00 PM and 6:00 AM on those days\nmaintenance is to be provided pursuant to the work schedule approved in advance by the\nCity.",
+   "type": "obligation",
+   "party": null,
+   "category": "schedule",
+   "deadline": "between 6:00 PM and 6:00 AM",
+   "amount": null
+  },
+  {
+   "quote": "The Library shall not be cleaned prior to their closing hours, generally 8:00 PM.",
+   "type": "prohibition",
+   "party": null,
+   "category": "schedule",
+   "deadline": "prior to their closing hours, generally 8:00 PM",
+   "amount": null
+  },
+  {
+   "quote": "The City Hall lobby and Council Chambers shall not be cleaned until after all scheduled\npublic meetings have taken place.",
+   "type": "prohibition",
+   "party": null,
+   "category": "schedule",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The police building shall be cleaned between 7:00 PM and 6:00 AM.",
+   "type": "obligation",
+   "party": null,
+   "category": "schedule",
+   "deadline": "between 7:00 PM and 6:00 AM",
+   "amount": null
+  },
+  {
+   "quote": "In\ngeneral, the Community Center and McCoy Equestrian Center shall be cleaned between\n12:00 AM and 7:00 AM.",
+   "type": "obligation",
+   "party": null,
+   "category": "schedule",
+   "deadline": "between 12:00 AM and 7:00 AM",
+   "amount": null
+  },
+  {
+   "quote": "The Contractor may adjust the cleaning schedule of recreation\nfacilities provided that it does not interfere with City-scheduled events.",
+   "type": "permission",
+   "party": "Contractor",
+   "category": "schedule",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The Contractor shall lock/relock all park restrooms after service.",
+   "type": "obligation",
+   "party": "Contractor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Park restrooms may not\nbe serviced before dusk.",
+   "type": "prohibition",
+   "party": null,
+   "category": "schedule",
+   "deadline": "before dusk",
+   "amount": null
+  },
+  {
+   "quote": "As a general guide, park service shall not occur before the\nfollowing times: (April through October, 8:00 PM) (November through March, 6:00 PM).",
+   "type": "prohibition",
+   "party": null,
+   "category": "schedule",
+   "deadline": "(April through October, 8:00 PM) (November through March, 6:00 PM)",
+   "amount": null
+  },
+  {
+   "quote": "The City may adjust this schedule as deemed necessary by the City.",
+   "type": "permission",
+   "party": "City",
+   "category": "schedule",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The Contractor shall\n\nprovide adequate staffing to accommodate any requests by the City to alter service times.",
+   "type": "obligation",
+   "party": "Contractor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The City desires add-alternate pricing for the Contractor to close all park restrooms\nwithin a 2 hour window after dusk.",
+   "type": "obligation",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null,
+   "note": "'desires' is soft, but a bid manager would list the add-alternate price as a submission item (v2 rule 10)"
+  },
+  {
+   "quote": "Servicing of park restrooms is still permitted\nuntil 6:00 AM.",
+   "type": "permission",
+   "party": null,
+   "category": "schedule",
+   "deadline": "until 6:00 AM",
+   "amount": null
+  },
+  {
+   "quote": "In addition, the Contractor shall provide a staffing level and personnel that they deem\nadequate for the closing of park restrooms.",
+   "type": "obligation",
+   "party": "Contractor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Employees shall be prepared to work in dimlylit, publicly accessible environments.",
+   "type": "obligation",
+   "party": "Employees",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "In the event that the Contractor’s staff feel that they\nare in an unsafe situation, the condition shall be immediately reported to the Chino Hills\nPolice Department.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": "immediately",
+   "amount": null
+  },
+  {
+   "quote": "Once the situation is mitigated, the contractor shall complete their\nservice.",
+   "type": "obligation",
+   "party": "contractor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The City expects the Contractor to have an internal protocols in place for\nservicing around potential service disruptions.",
+   "type": "obligation",
+   "party": "Contractor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "'expects' read as 'is expected to' (v2 rule 8)"
+  },
+  {
+   "quote": "The Contractor shall provide sufficient personnel to perform all work in accordance with\nthe specification set forth herein.",
+   "type": "obligation",
+   "party": "Contractor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "At no time will the Contractor allow this crew to be\ndiminished in size so as to not effectively complete the assigned tasks.",
+   "type": "prohibition",
+   "party": "Contractor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "All of the\nContractor’s custodial personnel shall be supervised by a qualified, English-speaking\nforeman.",
+   "type": "obligation",
+   "party": null,
+   "category": "eligibility",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The Contractor shall provide the names and quantity of assigned staff to the\nCity for continuous verification that adequate staffing levels are maintained.",
+   "type": "obligation",
+   "party": "Contractor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The Contractor shall provide a background check of all personnel utilized for the fulfillment\nof the contract specifications, at the Contractor’s expense.",
+   "type": "obligation",
+   "party": "Contractor",
+   "category": "eligibility",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The background check shall\nbe approved by the City before staff are allowed to service City facilities.",
+   "type": "obligation",
+   "party": null,
+   "category": "eligibility",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The Contractor shall provide staff to perform weekly quality control inspections.",
+   "type": "obligation",
+   "party": "Contractor",
+   "category": "technical",
+   "deadline": "weekly",
+   "amount": null
+  },
+  {
+   "quote": "The\nquality control staff member(s) shall have the ability to respond to telephone and email\ninquiries/complaints.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The City may require the assigned quality control staff to directly\nrespond to inquiries/complaints to ensure adequate follow up and customer service is\nachieved.",
+   "type": "permission",
+   "party": "City",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Confirmation of staff correspondence and corrective measures shall be\nprovided to the City’s Facilities Supervisor, or designee.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "If any person employed by the Contractor or any subcontractor shall fail or refuse to carry\nout the directions of the Facilities Supervisor, or designee; or is in the opinion of the\nFacilities Supervisor incompetent, intemperate or disorderly, used threatening or abusive\nlanguage to any person representing the City or facility patrons; or is otherwise\nunsatisfactory, they shall be discharged from the project immediately",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": "immediately",
+   "amount": null
+  },
+  {
+   "quote": "shall not again\nbe employed on the work except with the written consent of the Facilities Supervisor.",
+   "type": "prohibition",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The\nContractor shall transfer or discharge any such person within a reasonable time following\nnotice from the Facilities Supervisor",
+   "type": "obligation",
+   "party": "Contractor",
+   "category": "technical",
+   "deadline": "within a reasonable time following notice from the Facilities Supervisor",
+   "amount": null
+  },
+  {
+   "quote": "such person shall not be employed at any other\narea maintained by the Contractor for the City except with the written consent of the\nFacilities Supervisor.",
+   "type": "prohibition",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The Contractor shall provide and require employees to wear uniform work shirts, which\nclearly identify the Contractor’s personnel and indicate the name of the Contractor.",
+   "type": "obligation",
+   "party": "Contractor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The\nidentification system shall be furnished at the Contractor’s expense",
+   "type": "obligation",
+   "party": "Contractor",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "must include\nappropriate attire and name badges, as specified by the City.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The Contractor shall require\neach of their employees to wear safe working attire.",
+   "type": "obligation",
+   "party": "Contractor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "This shall include proper non-slip\n\nwork shoes and other clothing and gear required by Federal and State Safety\nRegulations.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The Contractor shall not post signs or advertising within the maintained facilities.",
+   "type": "prohibition",
+   "party": "Contractor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The Contractor shall respect the peace and quiet of the areas within which the services\nare being performed.",
+   "type": "obligation",
+   "party": "Contractor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The Contractor shall perform services with the least possible\nobstruction and inconvenience to the public so as to not interfere with the use of the\nfacilities.",
+   "type": "obligation",
+   "party": "Contractor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Equipment owned by the Contractor shall be clearly\nidentified and safely stored.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "however, the City shall\nnot be responsible for any damaged, lost or stolen items that are the property of the\nContractor.",
+   "type": "obligation",
+   "party": "City",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null,
+   "note": "disclaimer (v2 rule 2)"
+  },
+  {
+   "quote": "The Contractor shall use these areas at their own risk.",
+   "type": "obligation",
+   "party": "Contractor",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null,
+   "note": "risk allocation (v2 rule 2)"
+  },
+  {
+   "quote": "Empty and clean all trash cans and other waste receptacles, replacing\nliners as required.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Clean the interior of trash cans that had leaking liners.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Dust mop all hard surface flooring.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Spot mop all hard surfaces with spillage or other stains.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Dust and clean all level surfaces of desks, tabletops, conference tables,\ncountertops, chairs, file cabinets, window sills, shelving, and other office\nfurniture.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Paperwork and personal items on desks shall not be disturbed.",
+   "type": "prohibition",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Vacuum all interior carpeting and entry mats, spot cleaning as required.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Clean the interior and exterior glass to all interior and exterior doors.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Clean glass for the lobby staircase and any display cases.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Clean and polish sinks, drinking fountains and countertops in all break\nrooms and kitchens.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Clean the exterior of all appliances and the interior of microwaves in the\nbreak rooms and kitchens.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Restock all liquid and paper products, wherever dispensers are present.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Thoroughly clean all surfaces of urinals, toilets, sinks, shower stalls, etc.\nclearing clogs as needed.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Spot wash all bathrooms walls, with extra focus on walls adjacent to\nurinals, toilets, sinks, and hand dryers.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Wet mop all bathroom floors with an approved disinfectant solution.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "All reflective surfaces and fixtures shall be cleaned and polished with an\nappropriate solution to remove smudges and prevent mineral buildup.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Clean all mirrors and polish bright metals.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Sanitize, with an approved anti-bacterial solution, all gym equipment\nsurfaces that are in body-contact with users.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Sanitize, with an approved anti-bacterial solution, all door handles and exit\nhardware.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Clean all stainless steel surfaces with an appropriate cleaner.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Clean hand marks on elevator cab walls, control panels.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Broom, vacuum\nor damp-mop the elevator cab floors.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Sanitize all control buttons.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Remove all boxes and empty cleaning supplies from the respective\njanitorial and storage rooms.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Remove heavy/bulk trash items from the designated receptacles in work\nrooms.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Remove all trash from the respective facilities and deposit in designated\ndumpsters.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Contractor shall not stage trash on carpeted areas of\nbuildings.",
+   "type": "prohibition",
+   "party": "Contractor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Turn off all lights to offices and areas with manual switches after servicing.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The Contractor shall perform any task not specifically mentioned that\nis reasonably consistent with the purposes and intent of this Scope\nof Work.",
+   "type": "obligation",
+   "party": "Contractor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "appears twice (daily and weekly lists); listed twice"
+  },
+  {
+   "quote": "If the City’s Facilities Supervisor, or designee, reasonably\ndetermines that a significant aspect of a required service was not\nadequately performed, the Contractor will be required to return to the\naffected facility within one (1) hour of notification to complete the\nservice, or correct the deficiency.",
+   "type": "obligation",
+   "party": "Contractor",
+   "category": "schedule",
+   "deadline": "within one (1) hour of notification",
+   "amount": null
+  },
+  {
+   "quote": "Dust all surfaces of desks, chairs, benches, filing cabinets, picture frames,\nclocks, and other office furniture, spot washing cloth surfaces as needed.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Dust partition ledges, window ledges, and interior mullions and moldings\nup to 12 feet in height from the adjacent floor surfaces.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Spot wash all walls and woodwork to remove scuff marks and stains.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Remove spot carpet stains with an extraction system.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Remove cobwebs from all surfaces up to 30 feet in height from the\nadjacent floor surfaces.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Wipe down electric switch plate covers.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Replace urinal pads (Fridays).",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": "Fridays",
+   "amount": null
+  },
+  {
+   "quote": "Detail clean all millwork, audience seating, dais, countertops,\nworkstations, and carpet in the Council Chambers (Mondays).",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": "Mondays",
+   "amount": null
+  }
+ ],
+ "traps": [
+  {
+   "type": "background",
+   "quote": "The package must contain the\nfollowing:",
+   "note": "list lead-in; the bullet items carry the requirements (v2 rule 1)"
+  },
+  {
+   "type": "background",
+   "quote": "The successful vendor will be awarded a contract for a five-year\nperiod.",
+   "note": "describes the outcome of the process"
+  },
+  {
+   "type": "background",
+   "quote": "Addendums to the\nRFP will be published and distributed through the City’s website.",
+   "note": "issuer procedure ('will' in a tender)"
+  },
+  {
+   "type": "background",
+   "quote": "Answers to submitted questions will be posted on the City’s website.",
+   "note": "issuer procedure"
+  },
+  {
+   "type": "background",
+   "quote": "Proposals will be evaluated on the basis of the response to all provisions of this RFP.",
+   "note": "issuer evaluation procedure"
+  },
+  {
+   "type": "background",
+   "quote": "pricing alone will not constitute the\nentire selection criteria.",
+   "note": "describes evaluation, not a duty"
+  },
+  {
+   "type": "background",
+   "quote": "The criteria below are not necessarily an all-inclusive list.",
+   "note": "describes the criteria table"
+  },
+  {
+   "type": "background",
+   "quote": "The order in which they appear\nis not intended to indicate their relative importance.",
+   "note": "describes the criteria table"
+  },
+  {
+   "type": "background",
+   "quote": "While the City will attempt\nto apply the necessary resources to maintain this schedule, the following dates are merely\nprojections",
+   "note": "issuer's intention about the schedule"
+  },
+  {
+   "type": "background",
+   "quote": "The sections below provide the framework for the scope of services required.",
+   "note": "introduces the scope"
+  },
+  {
+   "type": "hedge",
+   "quote": "Any additional information that the vendor wishes to include will be helpful in\nmaking our decision.",
+   "note": "invitation, not a duty"
+  },
+  {
+   "type": "background",
+   "quote": "The identified facilities requiring custodial services consist mostly of general office space,",
+   "note": "description of facilities"
+  },
+  {
+   "type": "background",
+   "quote": "The City will answer pertinent questions about City\nfacilities and provide an addendum to the RFP (if necessary).",
+   "note": "issuer procedure ('will' in a tender)"
+  },
+  {
+   "type": "background",
+   "quote": "If the City determines that there are deficiencies in the performance of this contract, the\nCity will provide a written notice to the Contractor to correct the deficiencies within the\nspecified time frames.",
+   "note": "issuer's own procedure ('will' in a tender, v3); the contractor's duty to correct is implied, not stated"
+  },
+  {
+   "type": "definition",
+   "quote": "This action shall not be construed as a penalty but as an adjustment of\npayment to the Contractor for the purpose of recovering the costs incurred by the City\ndue to the failure of the Contractor to comply with the provision of this contract.",
+   "note": "characterises the deduction; no one must act"
+  },
+  {
+   "type": "background",
+   "quote": "The City will provide a contingency reserve for additional services.",
+   "note": "issuer procedure ('will' in a tender)"
+  },
+  {
+   "type": "background",
+   "quote": "In general, certain aspects of routine service may\nbe able to be intermittently deferred to prevent task redundancy.",
+   "note": "'may' as possibility"
+  },
+  {
+   "type": "background",
+   "quote": "may need to be cleaned after 11:00 PM on any night they are utilized.",
+   "note": "'may' as possibility"
+  },
+  {
+   "type": "background",
+   "quote": "The City will make\nreasonable efforts to provide a reservation schedule to the Contractor in advance.",
+   "note": "issuer procedure ('will' in a tender)"
+  },
+  {
+   "type": "background",
+   "quote": "The City will provide small janitorial closets at most facilities for the Contractor to store\nminor equipment and supplies.",
+   "note": "issuer procedure ('will' in a tender)"
+  },
+  {
+   "type": "background",
+   "quote": "Please note that not all sites have trash dumpsters available\nand may need to be transported to sites that have them.",
+   "note": "informational note; 'may' as possibility"
+  }
+ ]
+}

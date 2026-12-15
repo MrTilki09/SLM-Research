@@ -1,0 +1,506 @@
+{
+ "page": "25-tender-mdh-telehealth.txt",
+ "split": "check",
+ "doc_type": "tender",
+ "requirements": [
+  {
+   "quote": "Responses must be received not later than 12:00 PM Central Time, September 14, 2026",
+   "type": "obligation",
+   "party": null,
+   "category": "schedule",
+   "deadline": "12:00 PM Central Time, September 14, 2026",
+   "amount": null
+  },
+  {
+   "quote": "Late responses will not be considered",
+   "type": "prohibition",
+   "party": null,
+   "category": "penalties",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "It does not obligate the State of Minnesota to award a contract or complete the proposed program",
+   "type": "permission",
+   "party": "State of Minnesota",
+   "category": "other",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "the State reserves the right to cancel this solicitation if it is considered in its best interest",
+   "type": "permission",
+   "party": "State",
+   "category": "other",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "This Solicitation requires proposals to be submitted through the SWIFT Supplier Portal.",
+   "type": "obligation",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "If you have not done so already, please make sure to log into the SWIFT Supplier Portal as soon as possible to get this authentication set up early so there are no issues when submitting a response to an RFP.",
+   "type": "obligation",
+   "party": "you",
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Read the solicitation documents and ask questions, if any",
+   "type": "obligation",
+   "party": null,
+   "category": "other",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Write your response",
+   "type": "obligation",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Submit your response",
+   "type": "obligation",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "A response must be submitted along with any required additional documents.",
+   "type": "obligation",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Incomplete responses that materially deviate from the required format and content may be rejected.",
+   "type": "permission",
+   "party": null,
+   "category": "penalties",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Other personnel are not authorized to answer questions regarding this Solicitation.",
+   "type": "prohibition",
+   "party": "Other personnel",
+   "category": "other",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Prepare a written response",
+   "type": "obligation",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "supply all requested content",
+   "type": "obligation",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "DO NOT INCLUDE Non-Public/Trade Secret data",
+   "type": "prohibition",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Review, sign, and include the Responder Declarations with your response.",
+   "type": "obligation",
+   "party": null,
+   "category": "eligibility",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "All responses to this solicitation (termed an “Event” within SWIFT) must be submitted through SWIFT using the Supplier portal (https://mn.gov/supplier).",
+   "type": "obligation",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Fax, e-mail, and printed responses will not be accepted or considered.",
+   "type": "prohibition",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "All costs incurred in responding to this solicitation will be borne by the responder.",
+   "type": "obligation",
+   "party": "responder",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Late responses will not be considered.",
+   "type": "prohibition",
+   "party": null,
+   "category": "penalties",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Responses received after End Date above will not be considered, even if errors or delays were caused by issues outside of responders’ control.",
+   "type": "prohibition",
+   "party": null,
+   "category": "penalties",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "By submitting a response, your company is making a binding legal offer for the period of time set forth below in Section 6, Conditions of Offer.",
+   "type": "obligation",
+   "party": "your company",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The selected vendor will be responsible for conducting the needs assessment",
+   "type": "obligation",
+   "party": "selected vendor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "developing RTSC design options",
+   "type": "obligation",
+   "party": "selected vendor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "producing all deliverables described in this solicitation",
+   "type": "obligation",
+   "party": "selected vendor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The vendor will provide MDH with a comprehensive project work plan and timeline that includes a detailed schedule of all tasks.",
+   "type": "obligation",
+   "party": "vendor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Participate in regular, virtual meetings with MDH, including a kick-off call within 5 days of contract execution and monthly project check-ins throughout the contract period.",
+   "type": "obligation",
+   "party": "vendor",
+   "category": "technical",
+   "deadline": "within 5 days of contract execution",
+   "amount": null
+  },
+  {
+   "quote": "Submit written progress reports that will also serve as agendas for each check-in meeting.",
+   "type": "obligation",
+   "party": "vendor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Provide ample time for MDH to provide input during the project period and review and provide feedback on the work plan, proposed methodology, and all draft content and deliverables.",
+   "type": "obligation",
+   "party": "vendor",
+   "category": "schedule",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "This includes at least 14 calendar days to review and provide feedback on the interim needs assessment",
+   "type": "obligation",
+   "party": "vendor",
+   "category": "schedule",
+   "deadline": "at least 14 calendar days",
+   "amount": null
+  },
+  {
+   "quote": "14 calendar days to review and provide feedback on the final report",
+   "type": "obligation",
+   "party": "vendor",
+   "category": "schedule",
+   "deadline": "14 calendar days",
+   "amount": null
+  },
+  {
+   "quote": "The vendor will deliver an interim needs assessment at the six-month mark.",
+   "type": "obligation",
+   "party": "vendor",
+   "category": "technical",
+   "deadline": "at the six-month mark",
+   "amount": null
+  },
+  {
+   "quote": "Methods will be identified by the vendor and approved by MDH in advance during a project management meeting.",
+   "type": "obligation",
+   "party": "vendor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Identification of gaps in care that could be filled by the RTSC or coordinated by the RTSC",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Standardized equipment needed for rural providers to connect with one another",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Priority specialty service lines appropriate for telehealth delivery",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Challenges faced by rural healthcare providers in ensuring continuity of care",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Structural and regulatory barriers involved in providing services by telehealth, including but not limited to credentialing, regulatory environment, reimbursement, staffing needs, policies and procedures, organizational structure, and workflows",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Identification of sustainable collaboration models between rural providers and specialty services, including support for complex care locally when a patient cannot be moved",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "At or before 12 months, the vendor will submit a written final report to MDH before final deliverables are approved for payment.",
+   "type": "obligation",
+   "party": "vendor",
+   "category": "technical",
+   "deadline": "At or before 12 months",
+   "amount": null
+  },
+  {
+   "quote": "Methods will be identified by the vendor and approved by MDH at a project management meeting.",
+   "type": "obligation",
+   "party": "vendor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Finalized needs assessment: this includes content from the interim needs assessment with edits and additional content as directed by MDH",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Proposal for a RTSC or alternative model of service delivery that could meet the identified needs.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The vendor will prepare and submit to MDH a PowerPoint presentation that summarizes findings and recommendations.",
+   "type": "obligation",
+   "party": "vendor",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  }
+ ],
+ "traps": [
+  {
+   "type": "reference",
+   "quote": "See Session Laws, 2025 Regular Session, Chapter 39, Article 2, Sec. 45.",
+   "note": "only points to a statute"
+  },
+  {
+   "type": "background",
+   "quote": "The contents are those of the author(s) and do not necessarily represent the official views of, nor an endorsement, by CMS/HHS, or the U.S. Government.",
+   "note": "funding acknowledgement, no duty on any party"
+  },
+  {
+   "type": "background",
+   "quote": "Please note the security changes below that may impact responders from submitting a timely response.",
+   "note": "notice of possible impact, 'may' is possibility"
+  },
+  {
+   "type": "definition",
+   "quote": "MFA is an authentication method that requires bidders and suppliers provide two verification factors to log into the SWIFT Supplier Portal.",
+   "note": "describes what MFA is"
+  },
+  {
+   "type": "reference",
+   "quote": "For information about these changes, please refer to the SWIFT Supplier Portal Multi-Factor Authentication FAQ document.",
+   "note": "only points to an FAQ"
+  },
+  {
+   "type": "hedge",
+   "quote": "You are strongly encouraged to set your MFA during business hours of 8:00 A.M. to 4:00 P.M., Central Time, Monday through Friday.",
+   "note": "encouraged = recommendation"
+  },
+  {
+   "type": "background",
+   "quote": "You may experience delay setting your MFA after hours.",
+   "note": "'may' is possibility"
+  },
+  {
+   "type": "heading",
+   "quote": "Exhibit B: Insurance Requirements",
+   "note": "table of contents entry"
+  },
+  {
+   "type": "heading",
+   "quote": "Exhibit E: Federal Award Compliance Requirements",
+   "note": "table of contents entry"
+  },
+  {
+   "type": "heading",
+   "quote": "STEP 1 – READ THE SOLICITATION DOCUMENT & ASK QUESTIONS, IF ANY",
+   "note": "section heading in imperative form"
+  },
+  {
+   "type": "heading",
+   "quote": "STEP 2 – WRITE YOUR RESPONSE",
+   "note": "section heading in imperative form"
+  },
+  {
+   "type": "heading",
+   "quote": "STEP 3 –SUBMIT YOUR RESPONSE",
+   "note": "section heading in imperative form"
+  },
+  {
+   "type": "hedge",
+   "quote": "Questions should be emailed to the contact by September 2, 2026",
+   "note": "'should'; a bid manager may still track the date"
+  },
+  {
+   "type": "hedge",
+   "quote": "Responses should address the requested information and documents detailed in Section 4.",
+   "note": "'should' = recommendation"
+  },
+  {
+   "type": "background",
+   "quote": "The federal program will grant up to $50 billion to states over five budget periods.",
+   "note": "describes the federal program"
+  },
+  {
+   "type": "background",
+   "quote": "The needs assessment will identify gaps in services for rural providers in connecting with peers and patients via telehealth.",
+   "note": "describes the project"
+  },
+  {
+   "type": "background",
+   "quote": "The subsequent design proposal will outline options for a Minnesota-based RTSC or alternative models that meet the identified needs.",
+   "note": "describes the project"
+  },
+  {
+   "type": "example",
+   "quote": "Focus areas for the RTSC could include:",
+   "note": "possible focus areas, illustrative"
+  },
+  {
+   "type": "example",
+   "quote": "Address fragmentation and gaps in services to rural healthcare facilities, emergency medical services, and communities",
+   "note": "illustrative focus area in imperative form, not a vendor duty"
+  },
+  {
+   "type": "example",
+   "quote": "Facilitate connections to specialty services so patients can receive care close to home",
+   "note": "illustrative focus area in imperative form, not a vendor duty"
+  },
+  {
+   "type": "background",
+   "quote": "This request for proposal will serve the State of Minnesota in exploring the feasibility, structure, and potential development of a telehealth services center.",
+   "note": "purpose"
+  },
+  {
+   "type": "background",
+   "quote": "The recipient of this RFP will use funds to design a work plan, conduct project management, develop an interim needs assessment, produce a final report, and summarize findings and recommendations in a PowerPoint slide deck.",
+   "note": "overview of the deliverables that are stated as requirements below"
+  },
+  {
+   "type": "hedge",
+   "quote": "The vendor should plan for an additional 14 calendar days to complete their edits in response to MDH feedback and return the deliverable by the deadline.",
+   "note": "'should'"
+  },
+  {
+   "type": "hedge",
+   "quote": "This section should include the following components:",
+   "note": "'should' lead-in; its components are recommendations"
+  },
+  {
+   "type": "hedge",
+   "quote": "The final report should be written in plain language.",
+   "note": "'should'"
+  },
+  {
+   "type": "hedge",
+   "quote": "The report should follow the RHTP style guide that will be provided by MDH and be in an accessible format per the State of Minnesota Standards",
+   "note": "'should'"
+  },
+  {
+   "type": "heading",
+   "quote": "Desired Vendor Qualifications.",
+   "note": "heading of a desired (not required) list"
+  },
+  {
+   "type": "hedge",
+   "quote": "Located in Minnesota or have demonstrated familiarity with Minnesota’s health care telehealth landscape",
+   "note": "desired qualification, not mandatory"
+  },
+  {
+   "type": "hedge",
+   "quote": "Organizations with sufficiently developed capacity and infrastructure to achieve the deliverables",
+   "note": "desired qualification, not mandatory"
+  }
+ ]
+}

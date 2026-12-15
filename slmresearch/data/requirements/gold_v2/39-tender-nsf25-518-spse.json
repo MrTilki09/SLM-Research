@@ -1,0 +1,415 @@
+{
+ "page": "39-tender-nsf25-518-spse.txt",
+ "split": "pool2",
+ "doc_type": "tender",
+ "requirements": [
+  {
+   "quote": "Proposals may only be submitted by the following:",
+   "type": "permission",
+   "party": null,
+   "category": "eligibility",
+   "deadline": null,
+   "amount": null,
+   "note": "'may only' = permission (v4); the list of organisation types are alternatives of one rule, so the lead-in is the item (v2 rule 1 exception)"
+  },
+  {
+   "quote": "If the proposal includes funding to be provided to an international branch campus of a US institution of higher education (including through use of sub-awards and consultant arrangements), the proposer must explain the benefit(s) to the project of performance at the international branch campus",
+   "type": "obligation",
+   "party": "proposer",
+   "category": "eligibility",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "justify why the project activities cannot be performed at the US campus.",
+   "type": "obligation",
+   "party": "proposer",
+   "category": "eligibility",
+   "deadline": null,
+   "amount": null,
+   "note": "separate duty with its own verb (v3)"
+  },
+  {
+   "quote": "There are no restrictions or limits.",
+   "type": "permission",
+   "party": null,
+   "category": "eligibility",
+   "deadline": null,
+   "amount": null,
+   "note": "no-limit statement = no-duty permission (v2 rule 4); the sentence appears three times (PI, per organisation, per PI) but the same quote may be listed only once (v5)"
+  },
+  {
+   "quote": "Proposals that have been declined are not eligible for resubmission for one year from the original date of submission",
+   "type": "prohibition",
+   "party": null,
+   "category": "eligibility",
+   "deadline": "for one year from the original date of submission",
+   "amount": null
+  },
+  {
+   "quote": "must be substantially revised to be considered.",
+   "type": "obligation",
+   "party": null,
+   "category": "eligibility",
+   "deadline": null,
+   "amount": null,
+   "note": "separate modal clause"
+  },
+  {
+   "quote": "Exceptions to this policy require prior approval by an EAR Program Officer.",
+   "type": "obligation",
+   "party": null,
+   "category": "eligibility",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Proposers may opt to submit proposals in response to this Program Solicitation via Research.gov or Grants.gov.",
+   "type": "permission",
+   "party": "Proposers",
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "All collaborative proposals submitted as separate submissions from multiple organizations must be submitted via Research.gov.",
+   "type": "obligation",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "PIs are required to articulate their plans to ensure mutually beneficial intellectual and educational collaborations with all individuals and organizations involved in the proposed project.",
+   "type": "obligation",
+   "party": "PIs",
+   "category": "eligibility",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "For the purposes of this solicitation letters of collaboration can be up to one page in length",
+   "type": "permission",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": "one page",
+   "note": "'can' sets an allowed length"
+  },
+  {
+   "quote": "can contain information on capabilities of laboratories, samples to be exchanged, or other details critical to the evaluation of the proposal.",
+   "type": "permission",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null,
+   "note": "second 'can' clause (v3 one item per right)"
+  },
+  {
+   "quote": "PIs are required to include a mentoring plan for any undergraduate students involved in the proposed project.",
+   "type": "obligation",
+   "party": "PIs",
+   "category": "eligibility",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "If the proposed project includes field work (i.e., research, education, or outreach activities in a natural environment outside of a classroom, laboratory, library, museum, office, or workplace), PIs are required to include information on the protocols that will be undertaken to ensure the physical and psychological safety of all participants.",
+   "type": "obligation",
+   "party": "PIs",
+   "category": "eligibility",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "If formal approvals (e.g., licenses, permits, authorizations, or agreements) are necessary to undertake the proposed activities, PIs are required to describe in the Project Description how those requirements will be addressed",
+   "type": "obligation",
+   "party": "PIs",
+   "category": "eligibility",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "to document any approvals in the Special Information and Supplementary Documents, as appropriate.",
+   "type": "obligation",
+   "party": "PIs",
+   "category": "eligibility",
+   "deadline": null,
+   "amount": null,
+   "note": "second duty with its own verb (v3)"
+  },
+  {
+   "quote": "Principal investigators (PIs) are required to adhere to the EAR Division Data Sharing Policy available on the NSF website.",
+   "type": "obligation",
+   "party": "Principal investigators (PIs)",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "PIs are required to discuss RAPID proposal budget requests with a Program Director before submission.",
+   "type": "obligation",
+   "party": "PIs",
+   "category": "submission",
+   "deadline": "before submission",
+   "amount": null
+  },
+  {
+   "quote": "RAPID proposals submitted to EAR programs must include a plan for providing data and samples to the community in an efficient manner and as close to the time of collection as is practicable.",
+   "type": "obligation",
+   "party": null,
+   "category": "eligibility",
+   "deadline": "as close to the time of collection as is practicable",
+   "amount": null
+  },
+  {
+   "quote": "Inclusion of voluntary committed cost sharing is prohibited.",
+   "type": "prohibition",
+   "party": null,
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Equipment needs that can be demonstrably linked to the conduct of a specific research project being proposed to EAR may be included within the budget of the related research proposal.",
+   "type": "permission",
+   "party": null,
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Full Proposal Deadline(s) (due by 5 p.m. submitting organization’s local time): Proposals Accepted Anytime",
+   "type": "obligation",
+   "party": null,
+   "category": "schedule",
+   "deadline": "due by 5 p.m. submitting organization’s local time",
+   "amount": null,
+   "note": "date line that sets when proposals are due (v2 rule 5); the two lines read as one due-date statement"
+  },
+  {
+   "quote": "Before using Grants.gov for the first time, each organization must register to create an institutional profile.",
+   "type": "obligation",
+   "party": "each organization",
+   "category": "submission",
+   "deadline": "Before using Grants.gov for the first time",
+   "amount": null
+  },
+  {
+   "quote": "Once all documents have been completed, the Authorized Organizational Representative (AOR) must submit the application to Grants.gov",
+   "type": "obligation",
+   "party": "Authorized Organizational Representative (AOR)",
+   "category": "submission",
+   "deadline": "Once all documents have been completed",
+   "amount": null
+  },
+  {
+   "quote": "verify the desired funding opportunity and agency to which the application is submitted.",
+   "type": "obligation",
+   "party": "Authorized Organizational Representative (AOR)",
+   "category": "submission",
+   "deadline": null,
+   "amount": null,
+   "note": "second duty with its own verb and object (v3)"
+  },
+  {
+   "quote": "The AOR must then sign and submit the application to Grants.gov.",
+   "type": "obligation",
+   "party": "AOR",
+   "category": "submission",
+   "deadline": "then",
+   "amount": null,
+   "note": "'sign and submit' share one object: one act, one item"
+  },
+  {
+   "quote": "Grants.gov proposals must pass all NSF pre-check and post-check validations in order to be accepted by Research.gov at NSF.",
+   "type": "obligation",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Once a proposal passes pre-checks but fails any post-check, an applicant can only correct and submit the in-progress proposal in Research.gov.",
+   "type": "permission",
+   "party": "applicant",
+   "category": "submission",
+   "deadline": "Once a proposal passes pre-checks but fails any post-check",
+   "amount": null,
+   "note": "'can only' read like 'may only' = limited permission (v4)"
+  },
+  {
+   "quote": "Proposers that submitted via Research.gov may use Research.gov to verify the status of their submission to NSF.",
+   "type": "permission",
+   "party": "Proposers",
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "For proposers that submitted via Grants.gov, until an application has been received and validated by NSF, the Authorized Organizational Representative may check the status of an application on Grants.gov.",
+   "type": "permission",
+   "party": "Authorized Organizational Representative",
+   "category": "submission",
+   "deadline": "until an application has been received and validated by NSF",
+   "amount": null
+  }
+ ],
+ "traps": [
+  {
+   "type": "heading",
+   "quote": "Who May Submit Proposals:",
+   "note": "heading with 'May' (v2 rule 9)"
+  },
+  {
+   "type": "heading",
+   "quote": "Who May Serve as PI:",
+   "note": "heading with 'May' (v2 rule 9)"
+  },
+  {
+   "type": "reference",
+   "quote": "Proposals must conform to the EAR Policy on Resubmission of Declined Proposals:",
+   "note": "lead-in that only points to the policy text that follows; the following sentences carry the requirements (v2 rule 1)"
+  },
+  {
+   "type": "background",
+   "quote": "In accordance with the NSF PAPPG, a proposal that has not been substantially revised will be returned without review.",
+   "note": "consequence (v2 rule 7)"
+  },
+  {
+   "type": "hedge",
+   "quote": "Proposals submitted in response to this program solicitation should be prepared and submitted in accordance with the general guidelines contained in the NSF Proposal and Award Policies and Procedures Guide (PAPPG).",
+   "note": "'should' (v4)"
+  },
+  {
+   "type": "background",
+   "quote": "Paper copies of the PAPPG may be obtained from the NSF Publications Clearinghouse",
+   "note": "'may' = availability, not a right"
+  },
+  {
+   "type": "background",
+   "quote": "The Prepare New Proposal setup will prompt you for the program solicitation number.",
+   "note": "'will' describes the system's process"
+  },
+  {
+   "type": "hedge",
+   "quote": "Proposals submitted in response to this program solicitation via Grants.gov should be prepared and submitted in accordance with the NSF Grants.gov Application Guide: A Guide for the Preparation and Submission of NSF Applications via Grants.gov.",
+   "note": "'should' (v4)"
+  },
+  {
+   "type": "background",
+   "quote": "To obtain copies of the Application Guide and Application Forms Package, click on the Apply tab on the Grants.gov site, then click on the Apply Step 1: Download a Grant Application Package and Application Instructions link and enter the funding opportunity number, (the program solicitation number without the NSF prefix) and press the Download Package button.",
+   "note": "imperatives that only explain how to get copies, not a duty"
+  },
+  {
+   "type": "background",
+   "quote": "Paper copies of the Grants.gov Application Guide also may be obtained from the NSF Publications Clearinghouse",
+   "note": "'may' = availability"
+  },
+  {
+   "type": "reference",
+   "quote": "See PAPPG Chapter II.D.2 for guidance on the required sections of a full research proposal submitted to NSF.",
+   "note": "points elsewhere"
+  },
+  {
+   "type": "background",
+   "quote": "Please note that the proposal preparation instructions provided in this program solicitation may deviate from the PAPPG instructions.",
+   "note": "'may' as possibility"
+  },
+  {
+   "type": "hedge",
+   "quote": "The nature of the collaboration should be addressed in the Project Description or in a one-page letter of collaboration uploaded to Special Information & Supplementary Documents.",
+   "note": "'should' (v4)"
+  },
+  {
+   "type": "hedge",
+   "quote": "The undergraduate student mentoring plan should be addressed in a one-page document uploaded to Special Information & Supplementary Documents.",
+   "note": "'should' (v4)"
+  },
+  {
+   "type": "hedge",
+   "quote": "Field safety protocols should address potential hazards and risks of the field areas in the proposed work, e.g., dangerous, remote, or unpredictable conditions; societal discrimination; U.S. State Department Travel Advisories; and participants who may not have experience working under conditions that can be, at times, uncomfortable, unfamiliar, or threatening.",
+   "note": "'should' content list (v4)"
+  },
+  {
+   "type": "hedge",
+   "quote": "Field protocols should incorporate leading practices.",
+   "note": "'should' (v4)"
+  },
+  {
+   "type": "hedge",
+   "quote": "The field safety protocol should be uploaded as a 1-page document in the Special Information & Supplementary Documents section.",
+   "note": "'should' (v4)"
+  },
+  {
+   "type": "hedge",
+   "quote": "The scale of the protocol can and should scale with the scope of the proposed activities.",
+   "note": "'can and should' (v4)"
+  },
+  {
+   "type": "example",
+   "quote": "Such information may include authorizations from international, federal, state or local authorities, or permissions that are legally required to collect, destroy (as applicable), import, and export samples, instrumentation, and data.",
+   "note": "illustrative list with 'may' and 'required'"
+  },
+  {
+   "type": "background",
+   "quote": "Failure to obtain the appropriate permits and approvals for all aspects of the research effort may jeopardize not only the proposed research, but also the well-being of the personnel.",
+   "note": "consequence (v2 rule 7)"
+  },
+  {
+   "type": "background",
+   "quote": "Generally, RAPID proposals submitted to EAR programs support costs associated with collection of perishable data that requires a rapid response and do not support PI salary, student tuition, or student salaries beyond the period of urgent data collection.",
+   "note": "describes what RAPID awards 'generally' fund; not a binding rule"
+  },
+  {
+   "type": "hedge",
+   "quote": "In general, equipment requests on proposals submitted to EAR research programs should not exceed a total of $50,000.",
+   "note": "'should not' (v4)"
+  },
+  {
+   "type": "hedge",
+   "quote": "Investigators planning on submitting an EAR research proposal with a significant equipment budget are encouraged to discuss these plans with the relevant research program officer prior to submission.",
+   "note": "'encouraged'"
+  },
+  {
+   "type": "reference",
+   "quote": "To prepare and submit a proposal via Research.gov, see detailed technical instructions available at:",
+   "note": "points elsewhere"
+  },
+  {
+   "type": "hedge",
+   "quote": "Specific questions related to this program solicitation should be referred to the NSF program staff contact(s) listed in Section VIII of this funding opportunity.",
+   "note": "'should' (v4)"
+  },
+  {
+   "type": "background",
+   "quote": "Once registered, the applicant's organization can then apply for any federal grant on the Grants.gov website.",
+   "note": "describes what Grants.gov registration allows in general"
+  },
+  {
+   "type": "hedge",
+   "quote": "Specific questions related to this program solicitation should be referred to the NSF program staff contact(s) listed in Section VIII of this solicitation.",
+   "note": "'should' (v4)"
+  },
+  {
+   "type": "background",
+   "quote": "The completed application will be transferred to Research.gov for further processing.",
+   "note": "'will' describes the issuer's process (v3)"
+  },
+  {
+   "type": "hedge",
+   "quote": "When submitting via Grants.gov, NSF strongly recommends applicants initiate proposal submission at least five business days in advance of a deadline to allow adequate time to address NSF compliance errors and resubmissions by 5:00 p.m. submitting organization's local time on the deadline.",
+   "note": "'strongly recommends'"
+  },
+  {
+   "type": "background",
+   "quote": "Please note that some errors cannot be corrected in Grants.gov.",
+   "note": "fact about the system"
+  },
+  {
+   "type": "hedge",
+   "quote": "After proposers have received an e-mail notification from NSF, Research.gov should be used to check the status of an application.",
+   "note": "'should' (v4)"
+  }
+ ]
+}

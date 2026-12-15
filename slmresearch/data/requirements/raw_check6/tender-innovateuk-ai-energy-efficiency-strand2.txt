@@ -1,0 +1,155 @@
+Innovate UK competition: Increasing Energy Efficiency of AI Systems Strand 2 (Innovation Funding Service) - excerpt: Eligibility
+
+Who can apply
+
+Text update 24 November 2026: we have updated the eligibility criteria for a lead organisation and the number of applications.
+
+Your project
+
+Your project must:
+
+- have a total eligible grant funding request between £1 million and £3 million for strand 2
+- last between 24 and 33 months
+- start by 1 June 2027
+- end by 28 February 2030
+
+This competition will be open to start ups, spin outs, universities and UK registered micro, small or medium sized enterprise (SME). A clear plan must be provided by research organisations (RO) and research and technology organisations (RTO) applying for this competition on how they will commercialise or spin out products.
+
+Any organisation receiving funding must carry out its project work in the UK, intend to exploit the results in the UK, and spend most of the funding within the UK.
+
+Applications will be ineligible if the project is already receiving funding from another UKRI AI funding call.
+
+Innovate UK will carry out a separate assessment to identify any overlap with projects funded through Frontier AI or other UKRI AI funding calls.
+
+Projects must always start on the first of the month, even if this is a non-working day. You must not start your project until your Grant Offer Letter has been approved by Innovate UK. Any delays within Project Setup may mean we need to delay your project start date.
+
+You must only include eligible project costs in your application. See our overview of eligible project costs.
+
+Lead organisation
+
+To work alone your organisation must be a UK registered:
+
+- micro, small or medium sized enterprise (SME)
+- academic that must demonstrate a clear route to commercialisation
+
+To lead a collaborative project your organisation must be an SME, an academic or a research and technology organisation (RTO).
+
+If the lead organisation is an RTO it must collaborate with two businesses (one SME, and one business of any size).
+
+Academic institutions can lead and work alone. Academics must demonstrate a credible plan to commercialise project outputs through the creation of a spin out company.
+
+More information on the different types of organisation can be found in our Funding rules.
+
+Project team
+
+To collaborate with the lead, your organisation must be one of the following UK registered:
+
+- business of any size
+- academic institution
+- charity
+- not for profit
+- public sector organisation
+- research and technology organisation (RTO)
+
+Each partner organisation must be invited into the Innovation Funding Service (IFS) by the lead to collaborate on a project. Once partners have accepted the invitation, they will be asked to login or to create an account in IFS. They are responsible for entering their own project costs and completing their Project Impact questions in the application.
+
+To be an eligible collaboration the lead and at least one other organisation must:
+
+- request funding when entering their costs into the application
+- explain why you're collaborating and how the collaboration will work
+
+No single organisation can claim more than 70% of the total project costs.
+
+Non-funded partners
+
+Your project can include organisations who do not claim any funding for their work on the project. Their costs will be covered from their own resources. These can include UK, EU and other non-UK organisations. Non-UK partners are permitted to carry out project work from within their home countries and exploit the results outside the UK.
+
+Where non-funded partners have been invited to the application on IFS, their costs will count towards the total eligible project costs.
+
+Subcontractors
+
+Subcontractors are allowed in this competition.
+
+Subcontractors can be from anywhere in the UK only and you must select them through your usual procurement process.
+
+You cannot use subcontractors from overseas.
+
+All subcontractor costs must be justified and appropriate to the total project costs. Subcontracting costs are limited to 30% of total project costs.
+
+Number of applications
+
+An SME, academic or RTO can only lead on one application. Any further applications by the same organisation as lead will be made ineligible.
+
+An SME, academic or RTO that is leading an application can be included as a collaborator in two further applications and if not leading, can collaborate in any number of applications.
+
+A business, academic institution, RTO, charity, not for profit or public sector organisation, or business can collaborate in any number of applications.
+
+You can apply to both strands of the AI Hardware competition. Each application must be for a different project. The same project cannot receive funding through more than one strand.
+
+Sanctions
+
+This competition will not fund you, or provide any financial benefit to any individual or entities directly or indirectly involved with you, which would expose Innovate UK or any direct or indirect beneficiary of funding from Innovate UK to UK Sanctions. For example, through any procurement, commercial, business development or supply chain activity with any entity as lead, partner or subcontractor related to these countries, administrations and terrorist groups.
+
+Use of animals in research and innovation
+
+Innovate UK expects and supports the provision and safeguarding of welfare standards for animals used in research and innovation, according to best practice and up to date guidance.
+
+Applicants must ensure that all of the proposed work within projects, both in the UK and internationally, will comply with the UKRI guidance on the use of animals in research and innovation.
+
+Any projects selected for funding which involve animals will be asked to provide additional information on welfare and ethical considerations, as well as compliance with any relevant legislation as part of the project start-up process. This information will be reviewed before an award is made.
+
+Previous applications
+
+You can use a previously submitted application to apply for this competition.
+
+If you have previously submitted an application that reached our assessment stage, you can re-apply once more with the same proposal.
+
+If there are minor differences to the proposal, but it is judged by us to be 'not materially different', the same rule applies.
+
+We will not award you funding if you have:
+
+- failed to exploit a previously funded project
+- an overdue independent accountant's report
+- failed to comply with award terms and conditions
+
+Innovate UK may withhold a grant payment at any time if you have any outstanding sums due to us in relation to other projects.
+
+Subsidy control (and State aid where applicable)
+
+This competition provides funding to enterprises using the Research, Development and Innovation Streamlined Subsidy Scheme.
+
+This is in line with the Subsidy Control Act 2022. Further information about the Subsidy requirements can be found within the Subsidy Control Act 2022.
+
+Innovate UK is unable to award organisations that are considered to be in financial difficulty. We will conduct financial viability and eligibility tests to confirm this is not the case following the application stage.
+
+EU State aid rules now only apply in limited circumstances. See the Windsor Framework to check if these rules apply to your organisation.
+
+In the 'Project details' section of your application you will be asked questions to indicate if State Aid or Subsidy applies to your organisation.
+
+If you are unsure about your obligations under the Subsidy Control Act 2022 or the State aid rules, you should take independent legal advice. We are unable to advise on individual eligibility or legal obligations.
+
+You must not do anything which could cause a breach of Subsidy Control legislation applicable in the United Kingdom.
+
+Funding
+
+Up to £32 million has been allocated to fund innovation projects in this competition.
+
+This is subject to us receiving a sufficient number of high quality applications. Funding will be in the form of a grant.
+
+We reserve the right to adjust funding allocations for any of our competitions under exceptional circumstances, for example, in response to changes in policy, portfolio funding considerations, or broader government funding decisions.
+
+Under the Research, Development and Innovation Streamlined Route rules, no more than £3 million can be awarded in the form of a grant to any one enterprise in any one competition.
+
+If your organisation's work on the project is commercial or economic, your funding request must not exceed the limits below. These limits apply even if your organisation normally acts non-economically but for the purpose of this project will be undertaking commercial or economic activity.
+
+For industrial research you can get funding for your eligible project costs of:
+
+Category 2: Industrial research projects
+
+- up to 70% if you are a micro or small organisation
+- up to 60% if you are a medium sized organisation
+- up to 50% if you are a large organisation
+
+Note that for projects that exceed 12 months in duration, we may apply an interview stage as part of the assessment.
+
+Innovate UK may revoke our decision to provide funding without notice if government commitment for this initiative is withdrawn.
