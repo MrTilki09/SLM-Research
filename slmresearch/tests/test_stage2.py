@@ -405,16 +405,20 @@ def section(block, name):
     return block.split(f"## {name}\n")[1].split("\n## ")[0].split("\n<!--")[0]
 
 
-APPOSITIVE_PINS = {"produced": 71, "found": 60, "trapped": 4, "useful": 60, "calls": 83, "grounded": 71}
+# 71/60/4/60/83/71 until "to" joined the opener words (2026-12-15): "To start a backup, run pellam run with the
+# name of a profile." (06) is now one clause instead of two
+APPOSITIVE_PINS = {"produced": 70, "found": 60, "trapped": 4, "useful": 60, "calls": 82, "grounded": 70}
 
 
 def test_pinned_numbers_unchanged(tmp_path):
     cfg = load_config(project(tmp_path))
     pick = lambda r: {k: r["overall"]["total"][k] for k in ("produced", "found", "trapped", "useful", "calls", "grounded")}
-    # round-3 splitter (no appositive rule): the original pins, so nothing else moved
+    # round-3 splitter (no appositive rule). Was 74/58/4/58/88/74 until the comma-series rule (2026-12-15):
+    # "two boats, the Alder and the Hollis" (04) and "three feeder streams, the Lowe and the Pennick" (05)
+    # now stay one clause each instead of three, so 3 fewer clauses and one more key fact matched
     c0 = cfg.model_copy(update={"clause_appositives": False})
     r = evaluate.run_eval(load_job(c0, "label_clauses"), Rule(), c0, RunLog(tmp_path / "runs", "x0"), 1, "", "new-1to1")
-    assert pick(r) == {"produced": 74, "found": 58, "trapped": 4, "useful": 58, "calls": 88, "grounded": 74}
+    assert pick(r) == {"produced": 71, "found": 59, "trapped": 4, "useful": 59, "calls": 83, "grounded": 71}
     # with the appositive rule (default since the work round): 5 fewer clauses, all on held-out pages 04/05
     r = evaluate.run_eval(load_job(cfg, "label_clauses"), Rule(), cfg, RunLog(tmp_path / "runs", "x"), 1, "", "new-1to1")
     assert pick(r) == APPOSITIVE_PINS

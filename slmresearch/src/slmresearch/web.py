@@ -221,8 +221,10 @@ class App:
         import time
         from .runner import run_documents
         mode = body.get("mode") or "facts"
+        if mode == "ask":
+            return self.chat_ask(body)
         if mode not in CHAT_MODES:
-            raise ValueError(f"mode must be one of {', '.join(CHAT_MODES)}")
+            raise ValueError(f"mode must be one of {', '.join(CHAT_MODES)}, ask")
         kind, target = chat_input_kind(body.get("input"))
         if not self.lock.acquire(blocking=False):
             raise RuntimeError("another message, eval or document run is still running")
@@ -263,6 +265,36 @@ class App:
                 self.lock.release()
         threading.Thread(target=work, daemon=True).start()
         return {"job": job, "kind": kind, "mode": mode}
+
+    def chat_ask(self, body):
+        """{input: a question, previous: the last question asked (optional)} -> {job, kind, mode}.
+        Answers from the vault's facts (ask.answer); reads the vault, writes only runs/ask/<time>.json."""
+        import time
+        from .ask import answer
+        question = " ".join(str(body.get("input") or "").split())
+        if not question:
+            raise ValueError("type a question")
+        previous = " ".join(str(body.get("previous") or "").split()) or None
+        if not self.lock.acquire(blocking=False):
+            raise RuntimeError("another message, eval or document run is still running")
+        job = f"chat-{len(self.chat_jobs) + 1}"
+        state = {"state": "running", "kind": "question", "mode": "ask", "done": 0, "total": 0, "lines": [],
+                 "t0": time.time(), "seconds": 0, "error": None, "result": None}
+        self.chat_jobs[job] = state
+        config = self.config()
+
+        def work():
+            try:
+                state["result"] = answer(self.stage2.vault, config, question, self.client, previous,
+                                         log_dir=config.runs / "ask")
+                state["state"] = "done"
+            except Exception as e:   # LM Studio down, model not loaded, ...: a red reply, not a crash
+                state.update(state="error", error=str(e) if isinstance(e, RuntimeError) else f"{type(e).__name__}: {e}")
+            finally:
+                state["seconds"] = round(time.time() - state["t0"], 1)
+                self.lock.release()
+        threading.Thread(target=work, daemon=True).start()
+        return {"job": job, "kind": "question", "mode": "ask"}
 
     # ----- Connect vault: link every fact to the facts that mean the same / add detail / disagree -----
 

@@ -207,6 +207,7 @@ def in_list(sentence, cut):
 
 SERIES_MAX_WORDS = 3
 LIST_COMMA = re.compile(r"(?<!\d),|,(?!\d)")
+NEW_SUBJECT = re.compile(r"\s+(?:he|she|it|they|we|i|you|there)\b", re.IGNORECASE)
 
 
 def series_cuts(sentence):
@@ -217,11 +218,17 @@ def series_cuts(sentence):
     (at most SERIES_MAX_WORDS words between two commas) ending in ", and" / ", or"; without the
     last comma ("A, B and C") the item before "and" must be short too (at most 2 words when it is
     the only item, so "In 1827, the mill closed and workers left" is still cut). A verb series
-    ("improves sleep, sharpens focus, and reduces stress") also stays one clause."""
+    ("improves sleep, sharpens focus, and reduces stress") also stays one clause.
+    Not a series: an opener at the sentence start ("In 1827, Brown purchased Netherbyres, and he built a
+    pier": "In 1827" is not an item; see is_intro), or a part after and/or that starts with its own subject
+    pronoun (", and he built a pier": a new clause)."""
     commas = [m.start() for m in LIST_COMMA.finditer(sentence)]
     drop = set()
     i = 0
     while i < len(commas):
+        if i == 0 and is_intro(sentence[:commas[0]].split()):    # "In 1827, ..." is an opener, not an item
+            i += 1
+            continue
         j = i
         while j + 1 < len(commas):
             item = sentence[commas[j] + 1:commas[j + 1]]
@@ -236,6 +243,8 @@ def series_cuts(sentence):
         if plain and re.search(r"\b(?:and|or)\b", plain.group("item"), re.IGNORECASE):
             plain = None
         found = oxford if (oxford and j > i) else plain
+        if found and NEW_SUBJECT.match(rest[found.end("conj"):]):    # ", and he built a pier": a new clause
+            found = None
         if found:
             drop |= {c + 1 for c in commas[i:j + 1]} | {commas[j] + 1 + found.start("conj")}
         else:

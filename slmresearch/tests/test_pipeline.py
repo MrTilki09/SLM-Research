@@ -610,8 +610,10 @@ def test_clauses_keep_all_text_of_long_pieces():
 def test_clause_comma_between_digits_only():
     texts = [c["text"] for c in chunker.split_clauses("It holds 60,000 tonnes, enough for a year.")]
     assert texts == ["It holds 60,000 tonnes", "enough for a year."]
+    texts = [c["text"] for c in chunker.split_clauses("Built in 1902, it held 60,000 tonnes.")]
+    assert texts == ["Built in 1902", "it held 60,000 tonnes."]       # comma then space: a cut
     texts = [c["text"] for c in chunker.split_clauses("Built in 1902, 1903 and 1905 were busy years.")]
-    assert texts[0] == "Built in 1902"                               # comma then space: a cut
+    assert len(texts) == 1                                             # a list of years: one clause (series_cuts)
 
 
 def test_clauses_command_lists_missing_folder(tmp_path, capsys):

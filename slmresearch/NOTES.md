@@ -2497,3 +2497,46 @@ drop keyword blocks; show quotes without citation brackets on the page.
   test.txt 1321/1323/1327/1331) and 307 fact notes; no read had a unique fact. Vault now 1,174 fact notes, 13
   sources, check ok, 0 broken links. `manifest.json` in the archive lists every from/to path (undo = move back,
   then Connect). `source_key` no longer merges chat pastes: every paste is `pasted.txt`, so its stamp is kept.
+
+## Ask mode (2026-12-16; user request "give the chat an option to talk to the user too. use the knowledge in that vault.")
+
+- Chat page: a third mode button, Ask. The message is a question; the reply is a short answer with numbered
+  citations, the facts it used (with their source and a note button), the other facts the model was given, and any
+  sentences the check removed. Ask only reads the vault; each question is logged to `runs/ask/<time>.json`.
+  API: `POST /api/chat/send {input, mode: "ask", previous}`; status as for the other modes.
+- Method (`src/slmresearch/ask.py`, job `answer_question`), the usual pattern:
+  1. Facts (code): every live fact note once - a whole clause, a fragment's checked claim, or (fragment without a
+     claim) its full sentence; rejected notes, page furniture and repeated texts skipped (943 facts today).
+  2. Search (code + embeddings): nomic with its retrieval prefixes ("search_query: " / "search_document: ") ranked
+     by cosine, and BM25 over word stems; merged by reciprocal rank fusion (sum of 1/(60+rank)); top 8 go to the
+     model. Embeddings fail -> keywords only (shown). A follow-up with a pronoun / "there" / leading "and", or with
+     one content word, is searched together with the previous question.
+  3. Answer (model): 1-4 short sentences using only the numbered facts, each listing the facts it uses
+     (schema: the fact numbers are an enum of the given numbers), or answerable=false. Each fact is shown with its
+     document ("(from: Samuel Brown (Royal Navy officer)) It opened ...").
+  4. Check (code): every number of a sentence in its cited facts; no added meaning words (not, may, said, about,
+     only, all ...); at most one new word in six (word forms count as known; words from the question do not, so
+     "Is the gym deadly?" cannot put "deadly" in an answer). Failing sentences are removed and listed. If all fail,
+     one retry with the reasons.
+- Tried on the way: (a) facts without their document: "When did the Marrow Lake Research Station open?" got "The
+  Marrow Lake Research Station opened on 26 July 1820" from "It opened on 26 July 1820" (Union Chain Bridge page);
+  the check removed it, the retry repeated it. Showing each fact's document plus a prompt rule ("It/He/They is about
+  something in its own document") fixed it. (b) a follow-up rule "2 content words or fewer" joined "What does
+  creatine do for strength?" to an earlier bridge question; now only pronouns / leading "and" / 1 word.
+  (c) two Embedder objects re-read the 228 MB embedding cache per question (~5 s); now one per process: ~7 s per
+  answer (mostly generation), under 1 s when LM Studio has the prompt cached.
+- Spot checks (live, 943 facts): station opening year, 2023 pike count, weather mast, who repairs the docks, Union
+  Chain Bridge opening and builder, creatine and strength, creatine stored in muscle, Samuel Brown and the "what else
+  did he build?" follow-up all answered from the right facts; "Is going to the gym deadly for college students?" and
+  "What is the capital of France?" -> no fact answers this. Not measured on a question set yet.
+- Tests: tests/test_ask.py (13). Full suite: 301 passed, 3 failed - all three from the 2026-12-15 list/series
+  splitter change (test_clause_comma_between_digits_only, test_intro_phrase_stays_with_its_clause,
+  test_pinned_numbers_unchanged), not from Ask.
+- Splitter fix (same day, user: "Fix the splitter"): the 2026-12-15 comma-series rule treated a sentence opener as
+  a list item ("In 1827, Brown purchased Netherbyres, and he built a pier." became one clause). `series_cuts` now
+  skips an opener at the sentence start (is_intro) and a part after and/or that starts with its own subject
+  pronoun (he, she, it, they, we, I, you, there). Pins updated for the intended changes only: no-appositive pins
+  74/58/4/58/88/74 -> 71/59/4/59/83/71 ("two boats, the Alder and the Hollis" on 04, "three feeder streams, the
+  Lowe and the Pennick" on 05: one clause each instead of three); default pins 71/60/4/60/83/71 -> 70/60/4/60/82/70
+  ("To start a backup, run pellam run ..." on 06, from "to" joining the opener words). The digits test now uses
+  "Built in 1902, it held 60,000 tonnes." (a year list stays whole). Full suite: 304 passed.

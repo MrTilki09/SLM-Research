@@ -142,6 +142,14 @@
   .pair .mid { font-size: 11.5px; color: var(--muted); margin: 3px 0; display: flex; gap: 6px; align-items: center; }
   .cx details summary { font-size: 14px; }
   .cx .err { background: var(--badbg); color: var(--bad); border-radius: 10px; padding: 8px 12px; font-size: 14px; }
+  /* ----- Ask mode: an answer with numbered citations ----- */
+  .answer { font-size: 15.5px; line-height: 1.65; margin: 2px 0 10px; }
+  .answer sup a { color: var(--accent); text-decoration: none; font-size: 11.5px; padding: 0 1px; }
+  .answer.none { color: var(--muted); }
+  .fact.cited { border-color: var(--accent); }
+  .fact .src { font-size: 12px; color: var(--muted); margin-top: 3px; }
+  .fact .ftext { margin: 1px 0; }
+  .removed li { color: var(--muted); }
 </style>
 </head>
 <body>
@@ -162,6 +170,7 @@
         <div class="seg" role="group" aria-label="Mode">
           <button type="button" data-mode="facts" aria-pressed="true">Facts</button>
           <button type="button" data-mode="requirements" aria-pressed="false">Requirements</button>
+          <button type="button" data-mode="ask" aria-pressed="false" title="Ask a question; the answer uses only facts already in the vault">Ask</button>
         </div>
         <label>Max facts to show <input type="number" id="maxfacts" value="20" min="1" max="1000"></label>
         <span id="kind" class="muted"></span>
@@ -169,7 +178,7 @@
         <button class="primary" id="send">Send</button>
       </div>
     </div>
-    <div class="hint muted">Enter sends · Shift+Enter new line · each message is a normal run: it writes runs/ and the vault.</div>
+    <div class="hint muted">Enter sends · Shift+Enter new line · Facts and Requirements messages are normal runs (they write runs/ and the vault); Ask only reads the vault.</div>
   </div>
 </div>
 
@@ -227,7 +236,8 @@ function renderAll() {
   if (!msgs.length) {
     list.innerHTML = `<div class="empty"><h2>Test the extractor</h2>
       <div class="muted">Paste a paragraph, a web link or a local file path. Facts mode keeps checkable statements;
-      Requirements mode builds a compliance list (obligations, prohibitions, permissions).</div>
+      Requirements mode builds a compliance list (obligations, prohibitions, permissions).
+      Ask mode answers a question using only the facts already in the vault, and shows which facts it used.</div>
       <div class="examples">
         <button data-ex="The Varn Bridge opened in 1911 and carries about 4,000 cars a day. Most locals say it is the prettiest bridge in the county. The council may repaint it next year.">Try a paragraph</button>
         <button data-ex="https://www.gov.uk/government/publications/supplier-code-of-conduct">Try a GOV.UK link</button>
@@ -241,7 +251,7 @@ function renderAll() {
 }
 
 function userHtml(m) {
-  const tag = `${KIND_NAME[m.kind] || "message"} · ${m.mode === "requirements" ? "Requirements" : "Facts"}`;
+  const tag = m.mode === "ask" ? "question · Ask" : `${KIND_NAME[m.kind] || "message"} · ${m.mode === "requirements" ? "Requirements" : "Facts"}`;
   const long = m.input.length > 600;
   return `<div class="row me"><div class="bubble"><span class="tag">${esc(tag)}</span><div class="${long ? "clip" : ""}">${esc(m.input)}</div></div></div>`;
 }
@@ -249,7 +259,7 @@ function userHtml(m) {
 function botHtml(m, i) {
   if (m.state === "running") {
     const pct = m.total ? Math.round(100 * m.done / m.total) : 0;
-    const what = m.total ? `Labelling ${m.mode === "requirements" ? "units" : "clauses"}: ${fmt(m.done)} / ${fmt(m.total)}`
+    const what = m.mode === "ask" ? "Searching the vault and writing an answer" : m.total ? `Labelling ${m.mode === "requirements" ? "units" : "clauses"}: ${fmt(m.done)} / ${fmt(m.total)}`
                          : (m.kind === "link" ? "Fetching the link and reading it" : "Reading and splitting the text");
     return `<div class="row bot"><div class="bubble"><div class="work"><span class="dots"><span></span><span></span><span></span></span>
       <span>${esc(what)} · ${Math.round(m.seconds || 0)} s</span></div><div class="bar"><i style="width:${pct}%"></i></div></div></div>`;
@@ -263,6 +273,7 @@ function botHtml(m, i) {
 }
 
 function resultHtml(m, i) {
+  if (m.mode === "ask") return answerHtml(m, i);
   const r = m.result, d = r.doc || {}, req = m.mode === "requirements";
   const name = m.kind === "text" ? "Pasted text" : (d.title || (d.file || "").split(/[\\/]/).pop());
   const dropped = Object.entries(d.dropped_by_label || {}).map(([k, v]) => `${k.replace(/_/g, " ")} ${v}`).join(", ");
@@ -293,6 +304,36 @@ function resultHtml(m, i) {
   html += `<div class="tools"><button data-text="${i}">${m.showText ? "Hide text" : "Show text"}</button></div>`;
   if (m.showText) html += textHtml(r);
   html += `<div class="foot muted">Run folder: ${esc(r.run_folder || "")} · vault: ${esc(r.vault || "")} · ${Math.round(m.seconds || 0)} s in all</div>`;
+  return html;
+}
+
+function answerHtml(m, i) {
+  const r = m.result, facts = r.facts || [], cited = facts.filter(f => f.cited).length;
+  const stats = [`${fmt(r.facts_in_vault)} facts in the vault`, `${facts.length} closest given to the model`,
+                 `${cited} used`, `${Math.round(m.seconds || r.seconds || 0)} s`].map(s => `<span class="stat">${s}</span>`);
+  if (r.first_try) stats.push(`<span class="stat">answered on the second try</span>`);
+  if (r.note) stats.push(`<span class="stat bad">${esc(r.note)}</span>`);
+  let html = `<div class="stats">${stats.join("")}</div>`;
+  if (r.searched_with) html += `<div class="section">Follow-up: searched together with your previous question.</div>`;
+  if (r.answerable && r.sentences.length) {
+    html += `<div class="answer">${r.sentences.map(s => esc(s.text) + `<sup>${s.facts.map(n =>
+      `<a href="#ask-${i}-${n}" title="${esc((facts.find(f => f.n === n) || {}).text || "")}">[${n}]</a>`).join("")}</sup>`).join(" ")}</div>`;
+  } else {
+    html += `<div class="answer none">${r.facts_in_vault ? "The vault has no fact that answers this." : "The vault has no facts yet: add some in Facts mode first."}</div>`;
+  }
+  if (r.error) html += `<div class="section">Model answer not usable: ${esc(r.error)}</div>`;
+  if (r.removed && r.removed.length)
+    html += `<details class="removed"><summary>${r.removed.length} sentence${r.removed.length > 1 ? "s" : ""} removed by the check</summary>
+      <ul>${r.removed.map(v => `<li>${esc(v.text)} <span class="chip">[${(v.facts || []).join(", ")}]</span> ${esc(v.why)}</li>`).join("")}</ul></details>`;
+  const order = facts.map((f, j) => [f, j]).sort((a, b) => (b[0].cited - a[0].cited) || (a[0].n - b[0].n));
+  const factBox = ([f, j]) => `<div class="fact${f.cited ? " cited" : ""}" id="ask-${i}-${f.n}"><div class="meta"><span class="num">[${f.n}]</span>
+      ${f.cited ? `<span class="chip label">used</span>` : ""}<span class="chip" title="which search found it">${esc(f.by)}</span>
+      <span class="spacer"></span><button class="link" data-note="${i}:${j}">note</button></div>
+      <div class="ftext">${esc(f.text)}</div><div class="src">${esc(f.source || "")}</div><div data-notebox="${i}:${j}"></div></div>`;
+  const used = order.filter(([f]) => f.cited), rest = order.filter(([f]) => !f.cited);
+  if (used.length) html += `<div class="facts">${used.map(factBox).join("")}</div>`;
+  if (rest.length) html += `<details ${used.length ? "" : "open"}><summary>${used.length ? "Other facts the model was given" : "Closest facts in the vault"} (${rest.length})</summary>
+      <div class="facts" style="margin-top:8px">${rest.map(factBox).join("")}</div></details>`;
   return html;
 }
 
@@ -350,11 +391,13 @@ function scrollDown() { window.scrollTo({top: document.body.scrollHeight}); }
 async function send() {
   const input = $("input").value.trim();
   if (!input || busy) return;
-  const m = {input, mode, kind: guessKind(input), state: "running", done: 0, total: 0, seconds: 0};
+  const m = {input, mode, kind: mode === "ask" ? "question" : guessKind(input), state: "running", done: 0, total: 0, seconds: 0};
+  const lastAsk = [...msgs].reverse().find(x => x.mode === "ask" && x.state === "done");
+  const previous = mode === "ask" && lastAsk ? lastAsk.input : null;
   msgs.push(m); $("input").value = ""; onInput(); setBusy(true); save(); renderAll(); scrollDown();
   try {
     const r = await fetch("/api/chat/send", {method: "POST", headers: {"Content-Type": "application/json"},
-                                             body: JSON.stringify({input, mode})});
+                                             body: JSON.stringify({input, mode, previous})});
     const d = await r.json();
     if (!r.ok) throw new Error(d.error || r.statusText);
     m.job = d.job; m.kind = d.kind; save();
@@ -373,6 +416,7 @@ async function poll(m) {
     Object.assign(m, {done: s.done, total: s.total, seconds: s.seconds});
     if (s.state === "running") { const i = msgs.indexOf(m); const last = document.querySelectorAll(".row.bot")[i];
       if (last) last.outerHTML = botHtml(m, i); continue; }
+    if (m.mode === "ask" && s.result) (s.result.facts || []).forEach(f => f.note = f.title);
     Object.assign(m, {state: s.state, error: s.error, result: s.result, show: maxFacts()});
     return;
   }
@@ -380,7 +424,7 @@ async function poll(m) {
 function setBusy(b) { busy = b; $("send").disabled = b; }
 function onInput() {
   const t = $("input"); t.style.height = "auto"; t.style.height = Math.min(220, t.scrollHeight) + "px";
-  const k = guessKind(t.value); $("kind").textContent = k ? "detected: " + KIND_NAME[k] : "";
+  const k = guessKind(t.value); $("kind").textContent = mode === "ask" ? (t.value.trim() ? "question for the vault" : "") : k ? "detected: " + KIND_NAME[k] : "";
 }
 
 $("input").addEventListener("input", onInput);
@@ -388,6 +432,9 @@ $("input").addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftK
 $("send").onclick = send;
 document.querySelectorAll(".seg button").forEach(b => b.onclick = () => {
   mode = b.dataset.mode; document.querySelectorAll(".seg button").forEach(x => x.setAttribute("aria-pressed", String(x === b)));
+  $("input").placeholder = mode === "ask" ? "Ask a question about what is in the vault (e.g. When did the bridge open?)"
+                                          : "Paste text, a link (https://…) or a file path (C:\\…\\file.pdf)";
+  onInput();
 });
 $("maxfacts").addEventListener("change", () => { msgs.forEach(m => { if (m.result) m.show = maxFacts(); }); save(); renderAll(); });
 $("clear").onclick = () => { if (busy) return; if (!msgs.length || confirm("Clear the conversation on this page? (runs/ and the vault keep everything.)")) { msgs = []; save(); renderAll(); } };
