@@ -124,7 +124,12 @@ def pdf_to_text(path):
 
 BACK_MATTER = {"references", "bibliography", "works cited", "sources", "citations", "notes",
                "notes and references", "references and notes", "further reading", "external links",
-               "see also", "footnotes"}
+               "see also", "footnotes",
+               # a page's own change log ("Updates to this page" on publication pages): dates and
+               # "Updated page wording" lines about the page, not statements of its subject
+               "updates to this page", "page history", "change history", "revision history",
+               "version history", "document history"}
+REPEAT_MIN_WORDS = 8    # a paragraph this long seen again on the same page is repeated furniture
 BRACKET_ONLY = re.compile(r"^\[[^\]\n]{1,20}\]$")           # "[edit]", "[1]"
 TABLE_SEP = re.compile(r"^\|?\s*:?-{2,}:?\s*(\|\s*:?-{2,}:?\s*)*\|?$")
 SECTION_NO = re.compile(r"^(\d+(\.\d+)*\.?|[IVX]+\.)\s+")
@@ -141,7 +146,7 @@ def table_row(line):
     return cells[0] if len(cells) == 1 else f"{cells[0]}: {'; '.join(cells[1:])}"
 
 
-def strip_furniture(text, back_matter_from=0.3):
+def strip_furniture(text, back_matter_from=0.3, drop_repeated_blocks=False):
     """Page furniture that is never a stated fact, by general rules (no site names):
     - a line that is only a short bracketed marker ("[edit]") is removed;
     - inline citation markers ([12], [a], [citation needed]) are removed, so the full stop
@@ -149,7 +154,13 @@ def strip_furniture(text, back_matter_from=0.3):
     - markdown table separator lines are removed, table rows become "label: value";
     - a heading line naming back matter (References, Bibliography, See also, External links, ...;
       optionally numbered, optional trailing colon) that starts after `back_matter_from` of the
-      text cuts the text there (the rest is citations, links and appendices)."""
+      text cuts the text there (the rest is citations, links and appendices);
+    - with `drop_repeated_blocks` (web pages only): a block of two or more consecutive paragraphs
+      that already appeared together on the page is removed, e.g. the "Request an accessible
+      format" box a publication page prints once per attachment. One repeated paragraph on its
+      own is kept: contracts and regulations legitimately repeat a clause."""
+    if drop_repeated_blocks:
+        text = remove_repeated_blocks(text)
     out, pos, total = [], 0, max(1, len(text))
     for line in text.split("\n"):
         here = pos / total
@@ -166,6 +177,41 @@ def strip_furniture(text, back_matter_from=0.3):
             line = table_row(s)
         out.append(line)
     return "\n".join(out)
+
+
+def remove_repeated_blocks(text):
+    """Drops every later copy of a run of >= 2 consecutive paragraphs (blank lines ignored) that
+    appeared earlier as the same run, when at least one of them has REPEAT_MIN_WORDS words.
+    List items never count, so repeated short list lines (dates, "Yes") stay."""
+    lines = text.split("\n")
+    norm = lambda s: " ".join(s.split()).lower()
+    paras = [i for i, l in enumerate(lines) if l.strip()]
+    keys = [norm(lines[i]) for i in paras]
+    listy = [bool(re.match(r"\s*([-•●▪*]|\d+[.)])\s", lines[i])) for i in paras]
+    first = {}
+    repeat = []
+    for k in keys:
+        repeat.append(k in first)
+        first.setdefault(k, True)
+    drop = set()
+    j = 0
+    while j < len(paras):
+        if not repeat[j] or listy[j]:
+            j += 1
+            continue
+        end = j
+        while end + 1 < len(paras) and repeat[end + 1] and not listy[end + 1]:
+            end += 1
+        run = range(j, end + 1)
+        # a block = different paragraphs that also stood together earlier (the same pair of
+        # neighbours before this run), not one paragraph printed several times in a row
+        pairs_before = {(keys[i], keys[i + 1]) for i in range(j - 1)}
+        block = len({keys[r] for r in run}) >= 2 and any(
+            (keys[r], keys[r + 1]) in pairs_before for r in range(j, end))
+        if block and any(len(keys[r].split()) >= REPEAT_MIN_WORDS for r in run):
+            drop.update(paras[r] for r in run)
+        j = end + 1
+    return "\n".join(l for i, l in enumerate(lines) if i not in drop)
 
 
 def tidy(text):
@@ -192,5 +238,5 @@ def clean_page(path, extractor="main"):
         if suffix in HTML_SUFFIXES:
             title, raw = html_to_text(raw, extractor)
     if extractor != "basic":
-        raw = strip_furniture(raw)
+        raw = strip_furniture(raw, drop_repeated_blocks=suffix in HTML_SUFFIXES)
     return {"source": path.name, "title": title or path.name, "text": tidy(raw)}

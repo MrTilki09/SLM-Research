@@ -16,6 +16,9 @@ The project's usual pattern: code finds candidates, the model makes one small, c
 4. Check (code, jobs/answer_question/checks.py): every sentence must follow from the facts it cites
    (numbers, meaning-changing words, at most one new word in six). Failing sentences are removed and shown.
    When every sentence fails, the model is asked once more with the reasons (first try kept in the log).
+5. No direct answer (related_answer): one more call has the model name the question's subject and restate
+   1-3 given facts about it (jobs/answer_question/related.md); same checks, plus the subject must be a word of
+   the question and every cited fact must contain it. Shown as "partial": labelled as not a direct answer.
 Nothing is written to the vault; each question is logged to runs/ask/<time>.json.
 """
 import datetime as dt
@@ -38,10 +41,16 @@ STOP = {"the", "a", "an", "is", "are", "was", "were", "be", "been", "do", "does"
         "at", "by", "for", "with", "and", "or", "it", "its", "this", "that", "these", "those", "what", "when",
         "where", "who", "whom", "which", "why", "how", "many", "much", "there", "they", "their", "has", "have",
         "had", "can", "could", "about", "tell", "me", "from", "as", "i", "you", "your", "my", "we", "our",
-        "any", "some", "more", "most", "than", "then", "so", "if", "not", "no", "he", "she", "his", "her"}
+        "any", "some", "more", "most", "than", "then", "so", "if", "not", "no", "he", "she", "his", "her",
+        # the question's frame, not its subject: "explain to me why I should travel there" matched every fact
+        # with "should" or "explained" in it
+        "should", "would", "will", "shall", "explain", "describe", "please", "give", "know", "need", "want",
+        "us", "am", "really"}
 FOLLOW_UP = re.compile(r"^\s*(?:and|but|also|what about|how about)\b|\b(?:it|its|they|them|their|he|she|his|her|this|that|these|those|there)\b",
                        re.I)
 TOKEN = re.compile(r"[a-z0-9]+")
+PREFIX_MIN = 5          # a query word this long also matches longer words starting with it (BM25.scores)
+PREFIX_WEIGHT = 0.5
 _EMBEDDERS = {}      # (host, root, prefix) -> Embedder: its disk cache is large, so it is read once per process
 
 
@@ -100,14 +109,30 @@ class BM25:
         self.idf = {t: math.log(1 + (n - c + 0.5) / (c + 0.5)) for t, c in df.items()}
 
     def scores(self, query):
+        """BM25 over the query's stems. A query word of PREFIX_MIN or more letters also matches, at
+        PREFIX_WEIGHT, a longer word that starts with it: "afyon" finds "Afyonkarahisar" (a place name
+        built on another word), "bridge" finds "Bridgewater"."""
         q = set(terms(query))
+        n = len(self.docs)
+        longer = {t: {v for v in self.idf if v != t and v.startswith(t)}
+                  for t in q if len(t) >= PREFIX_MIN and not t[:1].isdigit()}
+        longer = {t: vs for t, vs in longer.items() if vs}
+        prefix_idf = {}
+        for t, vs in longer.items():
+            df = sum(1 for x in self.docs if not vs.isdisjoint(x))
+            prefix_idf[t] = math.log(1 + (n - df + 0.5) / (df + 0.5))
         out = []
         for d in self.docs:
             s = 0.0
+            norm_len = self.k1 * (1 - self.b + self.b * len(d) / self.avg)
             for t in q:
                 f = d.count(t)
                 if f:
-                    s += self.idf[t] * f * (self.k1 + 1) / (f + self.k1 * (1 - self.b + self.b * len(d) / self.avg))
+                    s += self.idf[t] * f * (self.k1 + 1) / (f + norm_len)
+                elif t in longer:
+                    f = sum(1 for v in d if v in longer[t])
+                    if f:
+                        s += PREFIX_WEIGHT * prefix_idf[t] * f * (self.k1 + 1) / (f + norm_len)
             out.append(s)
         return out
 
@@ -158,11 +183,74 @@ def source_label(source):
     return name or "unknown"
 
 
+# "what is afyon?", "who was Brown?", "about Afyon", "Afyon?": the question names its own subject, so it is a
+# new topic even with a single search word ("how tall?" and "what year?" do not name one)
+NAMES_SUBJECT = re.compile(r"^\s*(?:(?:what|who)\s+(?:is|are|was|were)\s+|(?:what|who)['’]s\s+|(?:tell\s+me\s+)?about\s+)?"
+                           r"(?:the\s+|a\s+|an\s+)?[\w'’-]+\s*\??\s*$", re.I)
+
+
 def search_text(question, previous=None):
-    """A short or pronoun follow-up is searched together with the previous question."""
-    if previous and (FOLLOW_UP.search(question) or len(terms(question)) <= 1):
+    """A short or pronoun follow-up ("and how busy is it?", "when?", "how tall?") is searched together with
+    the previous question. A question that names its own subject ("what is afyon?") is not, even with only
+    one search word."""
+    if not previous:
+        return question
+    n = len(terms(question))
+    if FOLLOW_UP.search(question) or n == 0 or (n == 1 and not NAMES_SUBJECT.match(question)):
         return f"{previous} {question}"
     return question
+
+
+def same_word(a, b):
+    """Two search words name the same thing: equal, or one starts the other ("afyon" / "afyonkarahisar")
+    when the shorter has PREFIX_MIN letters or more."""
+    short, long_ = sorted((a, b), key=len)
+    return a == b or (len(short) >= PREFIX_MIN and long_.startswith(short))
+
+
+def mentions(text, subject):
+    """True when `text` contains a search word of `subject`."""
+    words = terms(text)
+    return any(same_word(s, w) for s in terms(subject) for w in words)
+
+
+def related_answer(job, client, settings, block, numbers, question, query, texts):
+    """Best effort when no fact answers the question. The model must name the question's subject and write
+    1-3 sentences from the given facts about it (prompt jobs/answer_question/related.md): a small model told
+    it may give no answer nearly always gives none. Code then keeps a sentence only when it passes the usual
+    checks (check_answer), the subject is a word of the question (`query`, which holds the previous question
+    for a follow-up), and every fact the sentence cites contains the subject. So "What is the capital of
+    France?" is not answered from facts about Ottoman capitals. -> {raw, subject, sentences, removed, error}."""
+    prompt = (job.folder / "related.md").read_text(encoding="utf-8")
+    prompt = prompt.replace("{facts}", block).replace("{question}", question)
+    item = {"type": "object", "additionalProperties": False, "required": ["text", "facts"],
+            "properties": {"text": {"type": "string"},
+                           "facts": {"type": "array", "minItems": 1, "maxItems": 4,
+                                     "items": {"type": "integer", "enum": numbers}}}}
+    schema = {"type": "object", "additionalProperties": False, "required": ["subject", "sentences"],
+              "properties": {"subject": {"type": "string"},
+                             "sentences": {"type": "array", "minItems": 1, "maxItems": 3, "items": item}}}
+    raw = client.chat(settings["model"], prompt, schema, settings["temperature"])
+    out = {"raw": raw, "subject": "", "sentences": [], "removed": [], "error": None}
+    try:
+        data = json.loads(raw)
+        subject, sentences = str(data["subject"]).strip(), data["sentences"]
+    except (json.JSONDecodeError, TypeError, KeyError) as e:
+        out["error"] = f"not usable: {type(e).__name__}"
+        return out
+    out["subject"] = subject
+    got = job.checks.check_answer(json.dumps({"answerable": True, "sentences": sentences}), texts)
+    out.update(removed=got["removed"], error=got["error"])
+    for sent in got["sentences"]:
+        off = [n for n in sent["facts"] if not mentions(texts[n], subject)]
+        if not terms(subject) or not mentions(query, subject):
+            out["removed"].append({**sent, "why": f'subject "{subject}" is not named in the question'})
+        elif off:
+            out["removed"].append({**sent, "why": f'cites a fact that does not name "{subject}": '
+                                   + ", ".join(map(str, off))})
+        else:
+            out["sentences"].append(sent)
+    return out
 
 
 def answer(vault, config, question, client=None, previous=None, top_k=8, log_dir=None, embed=None):
@@ -199,6 +287,11 @@ def answer(vault, config, question, client=None, previous=None, top_k=8, log_dir
             out["first_try"] = {"raw": raw, "removed": got["removed"]}
             raw, got = raw2, got2
         out.update(raw=raw, **{k: got[k] for k in ("answerable", "sentences", "removed", "error")})
+        if not out["sentences"]:        # no direct answer: say what the facts about the subject DO say
+            out["related"] = related_answer(job, client, s, block, list(numbered), question, query, texts)
+            if out["related"]["sentences"]:
+                out["sentences"] = out["related"]["sentences"]
+                out["partial"] = True
     cited = {n for s in out["sentences"] for n in s["facts"]}
     for f in out["facts"]:
         f["cited"] = f["n"] in cited

@@ -145,6 +145,24 @@ def test_follow_ups_are_searched_with_the_previous_question():
     assert ask.search_text("and how busy is it?", None) == "and how busy is it?"
 
 
+def test_a_one_word_question_that_names_its_subject_is_a_new_topic():
+    prev = "what is The Islamic world separated from the Arab world."
+    for q in ["what is afyon?", "What's Afyon", "Afyon?", "tell me about afyon", "who was Brown?"]:
+        assert ask.search_text(q, prev) == q
+    for q in ["how tall?", "when?", "what year?", "how many floors?", "what is it?"]:
+        assert ask.search_text(q, prev) == f"{prev} {q}"     # no subject of its own: still a follow-up
+
+
+def test_word_search_matches_a_longer_name_that_starts_with_the_word():
+    docs = ["The word afyon means opium in Turkish here.",
+            "Afyonkarahisar is linked to all the major towns in Turkey.",
+            "The Islamic world was left permanently divided.",
+            "The bridge carries about 4,000 cars a day."]
+    s = ask.BM25(docs).scores("afyon")
+    assert s[0] > s[1] > 0 and s[2] == 0 and s[3] == 0      # exact word first, the longer name next
+    assert ask.BM25(docs).scores("bri")[3] == 0               # short words do not prefix-match
+
+
 def test_source_label_drops_the_time_but_not_for_pastes():
     assert ask.source_label("Samuel Brown (Royal Navy officer) 2026-10-21 1510") == "Samuel Brown (Royal Navy officer)"
     assert ask.source_label("pasted.txt 2026-12-16 1404") == "pasted text 2026-12-16 1404"
@@ -174,6 +192,44 @@ def test_answer_retries_once_when_every_sentence_fails(tmp_path):
     r = ask.answer(v, cfg, "When did the Varn Bridge open?", model, top_k=4, embed=EMBED)
     assert len(model.prompts) == 2 and "Your last answer was rejected" in model.prompts[1]
     assert r["answerable"] and r["first_try"]["removed"]
+
+
+def test_no_direct_answer_falls_back_to_what_the_facts_say(tmp_path):
+    cfg = project(tmp_path)
+    v = vault_with(tmp_path, cfg)
+    none = {"answerable": False, "sentences": []}
+    order = [f["text"] for f in ask.search(ask.load_facts(v), "Why should I visit the Varn Bridge?", cfg, 4, EMBED)[0]]
+    n_bridge, n_library = order.index(BRIDGE) + 1, order.index(LIBRARY) + 1
+    related = {"subject": "Varn Bridge", "sentences": [
+        {"text": BRIDGE, "facts": [n_bridge]}, {"text": LIBRARY, "facts": [n_library]}]}
+    model = Scripted(none, related)
+    r = ask.answer(v, cfg, "Why should I visit the Varn Bridge?", model, top_k=4, embed=EMBED)
+    assert len(model.prompts) == 2 and "No fact below answers the question directly" in model.prompts[1]
+    assert model.schemas[1]["properties"]["sentences"]["minItems"] == 1      # the model must try
+    assert not r["answerable"] and r["partial"]
+    assert [s["text"] for s in r["sentences"]] == [BRIDGE]
+    assert any('does not name "Varn Bridge"' in x["why"] for x in r["related"]["removed"])  # the library fact
+
+
+def test_no_direct_and_no_related_answer_says_so(tmp_path):
+    cfg = project(tmp_path)
+    v = vault_with(tmp_path, cfg)
+    # the model must write something; the facts do not name Peru and the "subject" is not in the question
+    for related in ({"subject": "Peru", "sentences": [{"text": LIBRARY, "facts": [1, 2, 3, 4]}]},
+                    {"subject": "library", "sentences": [{"text": LIBRARY, "facts": [1, 2, 3, 4]}]}):
+        model = Scripted({"answerable": False, "sentences": []}, related)
+        r = ask.answer(v, cfg, "What is the capital of Peru?", model, top_k=4, embed=EMBED)
+        assert not r["answerable"] and not r.get("partial") and r["sentences"] == []
+        assert r["related"]["removed"]
+
+
+def test_subject_matches_a_longer_name():
+    assert ask.mentions("Afyonkarahisar is linked to all the major towns in Turkey.", "Afyon")
+    assert not ask.mentions("Süleyman established a capital at Edirne.", "France")
+
+
+def test_question_frame_words_are_not_search_words():
+    assert ask.terms("explain to me why I should travel there") == ["travel"]
 
 
 def test_answer_says_so_when_the_vault_is_empty(tmp_path):

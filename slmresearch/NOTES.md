@@ -2540,3 +2540,80 @@ drop keyword blocks; show quotes without citation brackets on the page.
   Lowe and the Pennick" on 05: one clause each instead of three); default pins 71/60/4/60/83/71 -> 70/60/4/60/82/70
   ("To start a backup, run pellam run ..." on 06, from "to" joining the opener words). The digits test now uses
   "Built in 1902, it held 60,000 tonnes." (a year list stays whole). Full suite: 304 passed.
+
+## Web pages: page change log and repeated boxes (2026-12-18; user request "we need to change a few things on the webstite link side. after giving it https://www.gov.uk/government/publications/supplier-code-of-conduct it returned these things too")
+
+- Seen: the GOV.UK publication page gave 21 kept facts; 10 were the page's own change log ("Updates to this page":
+  "- 20 June 2023", "- Updated attachment", ...) and 2 were the same "If you use assistive technology ... please
+  email" box, printed once per attachment.
+- `cleaner.BACK_MATTER` + "updates to this page", "page history", "change history", "revision history",
+  "version history", "document history" (same 30% rule as References).
+- `cleaner.remove_repeated_blocks` (web pages only, `strip_furniture(drop_repeated_blocks=True)` from `clean_page`
+  for .html/.htm): a later copy of two or more consecutive, different paragraphs that also stood together earlier
+  is removed when one of them has >= 8 words. A first try that removed any repeated paragraph of >= 8 words also
+  hit .txt requirement pages (02, 15, 19, 23, 32, 37, 38, 40, 44, 45: repeated clauses such as "(ii) Constructed
+  to contain ..." and "must have a free ProContract account"), so it was narrowed: one repeated paragraph alone is
+  kept, list items never count, and .txt / PDF input is untouched.
+- Cleaned text compared before/after on 67 pages (data/pages, data/requirements/pages, data/fetched): 3 change -
+  the two saved copies of this GOV.UK page and requirements page 03 (its closing REVISION HISTORY table is cut).
+  No facts test page changes. Requirements F1 on the pool not re-run (page 03 is the only scored page touched).
+- Not fixed here (clause splitter, not the web reader): "These codes outline the standards | and behaviours
+  expected from suppliers | and grant recipients" - "and" between two nouns with no comma still cuts.
+- Tests: test_cleaner_drops_page_change_log_and_repeated_boxes. Full suite: 305 passed.
+
+## Splitter: "and" between two nouns (2026-12-18; user request "Fix the splitter", after the GOV.UK page split "the standards | and behaviours expected from suppliers | and grant recipients")
+
+- `chunker.noun_join`: a bare "and" (no comma or ";" before it) is not a cut when it joins two nouns. No
+  part-of-speech tagger in the project, so code reads the word on each side: the word before is a word (not a
+  number), not an auxiliary, not -ed / -ing; the word after is not an auxiliary, pronoun, determiner, quantifier
+  ("all", "each", ...), "not"/"also"/"then"..., not -ed / -ing; a word after ending in -s stays only when the word
+  before ends in -s too ("standards and behaviours"; "opened in May and employs 85 staff" is still cut).
+  Switch: `chunker.NOUN_JOIN` (False = old cuts); `split_clauses(noun_joins=...)`.
+- Facts only: `requirement_units` passes noun_joins=False. Applied there it changed units on 25 of the
+  requirements pages (e.g. "Bids and any other required documents shall be submitted" kept whole), and the
+  requirements keep rule needs a cross-validated F1 run first. Not run.
+- Clauses compared before/after (no model): facts test pages 01-06 - no change (the two cuts there,
+  "installed in 1958 and rebuilt" and "is made of stainless steel and is rated IP67", are still cut on
+  purpose); GOV.UK page 17 -> 12 clauses ("These codes outline the standards and behaviours expected from
+  suppliers and grant recipients" is one clause); requirements units unchanged on all pages.
+- Known misses (word rules, no tagger): a noun ending in -ed/-ing ("the building and the yard" after a
+  determiner is still cut, since "the" starts a new phrase); a verb that does not end in -s/-ed/-ing after
+  "and" ("they left and go home") would be kept joined. Not seen on the pages above.
+- Tests: test_and_between_two_nouns_is_not_a_cut. Full suite: 306 passed. Pins unchanged.
+
+## Ask: one-word questions and name prefixes (2026-12-18; user request "Fix it", after "what is afyon?" answered from one fact)
+
+- Seen (runs/ask/2026-12-18T16-33-06-761205.json): "what is afyon?" has one search word, so it was treated as a
+  follow-up and searched as "what is The Islamic world separated from the Arab world. what is afyon?"; 7 of the
+  8 facts given to the model were about the Islamic world. The vault's other Afyon facts say "Afyonkarahisar",
+  which the word search did not match to "afyon".
+- `ask.search_text`: a one-word question is still a follow-up ("how tall?", "what year?", "how many floors?"),
+  unless it names its own subject (`NAMES_SUBJECT`: "what/who is/are/was/were X", "what's X", "about X", "X?").
+  Pronoun and "and/what about" follow-ups and zero-word questions ("when?") are unchanged.
+- `ask.BM25.scores`: a query word of >= 5 letters (`PREFIX_MIN`) also matches longer words starting with it, at
+  half weight (`PREFIX_WEIGHT`), with its own document frequency. Exact matches still rank first.
+- Checked on the vault (search only, no model): "what is afyon?" after the same previous question now gives the
+  model 4 Afyon facts (the opium-name fact and 3 Afyonkarahisar facts) in places 1-4, found by meaning + words.
+  Not measured on a question set.
+- Tests: tests/test_ask.py +2. Full suite: 308 passed.
+
+## Ask: best-effort answer when no fact answers directly (2026-12-18; user request "it doesnt write anything. at least try...")
+
+- Seen: "explain to me why i should traver there?" (after "what is afyon?") -> "The vault has no fact that
+  answers this." The word search matched "should" and "explained" in creatine and tender facts (4 of 8 given).
+- `ask.STOP` + question-frame words (should, would, will, shall, explain, describe, please, give, know, need,
+  want, us, am, really). With that alone the same question is answered directly from the two Afyonkarahisar
+  transport facts.
+- `ask.related_answer` (prompt jobs/answer_question/related.md): when the direct answer has no sentence, one
+  more call. The model must name the question's subject and write 1-3 sentences from the given facts about it
+  (schema minItems 1). A first version that let the model give no sentences answered nothing on every test
+  question, even with only on-topic facts given, so the model is made to try and code decides:
+  usual check_answer, the subject must be a word of the question (or previous question for a follow-up), and
+  every cited fact must contain the subject (`mentions`, `same_word`: equal or prefix of >= 5 letters).
+  Result `partial: true`; Chat shows "No fact answers this directly. Here is what the vault does say about it:"
+  with a bar on the left.
+- Real model, vault: "is afyon a nice place to live?" -> partial, subject Afyonkarahisar (fortress and Ulu Cami;
+  railway junction); "How long is the Union Chain Bridge?" -> partial (spans the Tweed; built by Brown, 1820);
+  "What is the capital of France?" -> nothing (its sentence "The facts do not provide information..." fails the
+  check); "is creatine safe for children?" -> direct. Not measured on a question set.
+- Tests: tests/test_ask.py +4. Full suite: 312 passed.

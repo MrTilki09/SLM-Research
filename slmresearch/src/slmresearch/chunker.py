@@ -205,6 +205,44 @@ def in_list(sentence, cut):
     return bool(LIST_OPENER.search(stretch))
 
 
+# a word right after "and" that starts a verb phrase or a new clause, so the "and" joins clauses
+CLAUSE_STARTERS = AUXILIARIES | DETERMINERS | {
+    "not", "never", "also", "then", "so", "thus", "still", "later", "now", "often", "only", "even",
+    "he", "she", "it", "they", "we", "i", "you", "there", "who", "which", "that", "to",
+    "all", "each", "any", "every", "no", "some", "both", "either", "neither"}
+
+
+def noun_join(sentence, cut):
+    """True when the cut is before a bare "and" (no comma or ";" just before it) that joins two nouns,
+    as in "the standards and behaviours expected from suppliers and grant recipients": the "and"
+    stays inside the clause. Code has no part-of-speech tagger, so it reads the word on each side:
+    - the word before "and" is a word (not a number), not an auxiliary, and does not end in -ed / -ing
+      ("installed in 1958 and rebuilt", "the mill closed and workers left" are still cut);
+    - the word after "and" does not start a verb phrase or new clause (an auxiliary, a pronoun, a
+      determiner, "not", ...: "is made of steel and is rated IP67", "and he built a pier") and does
+      not end in -ed / -ing ("released in 2021 and replaced the Tessa-3");
+    - a word after "and" ending in -s (a verb such as "employs", or a plural) only stays when the word
+      before ends in -s too (two plurals: "standards and behaviours"); "opened in May and employs 85
+      staff" is still cut."""
+    if not re.match(r"and\b", sentence[cut:], re.IGNORECASE):
+        return False
+    before = sentence[:cut].rstrip()
+    if not before or before[-1] in ",;:":
+        return False
+    left = before.split()[-1].lower().strip("\"'’()")
+    right_m = re.match(r"and\s+([A-Za-z][A-Za-z'’-]*)", sentence[cut:], re.IGNORECASE)
+    if not right_m or not left.isalpha():
+        return False
+    right = right_m.group(1).lower()
+    verbish = lambda w: w in AUXILIARIES or w.endswith("ed") or w.endswith("ing")
+    if verbish(left) or verbish(right) or right in CLAUSE_STARTERS:
+        return False
+    if right.endswith("s") and not right.endswith("ss") and not left.endswith("s"):
+        return False
+    return True
+
+
+NOUN_JOIN = True        # False restores the cut before every bare "and"
 SERIES_MAX_WORDS = 3
 LIST_COMMA = re.compile(r"(?<!\d),|,(?!\d)")
 NEW_SUBJECT = re.compile(r"\s+(?:he|she|it|they|we|i|you|there)\b", re.IGNORECASE)
@@ -254,7 +292,7 @@ def series_cuts(sentence):
     return drop
 
 
-def split_clauses(text, appositives=True, intros=False):
+def split_clauses(text, appositives=True, intros=False, noun_joins=True):
     """[{"start", "end", "text", "sentence", "sentence_id", "sentence_start", "sentence_end"}].
     Each sentence (split_sentences) is cut at "," and ";" (not inside numbers like 1,840) and
     just before the words and / but / which / who / though / while / because / after / before.
@@ -273,7 +311,9 @@ def split_clauses(text, appositives=True, intros=False):
         cuts = {m.end() if m.group() in ",;" else m.start() for m in CLAUSE_CUT.finditer(sentence)}
         for d in DATE_COMMA.finditer(sentence):
             cuts = {c for c in cuts if not (d.start() < c < d.end())}
-        cuts = {c for c in cuts if not in_list(sentence, c)} - series_cuts(sentence)
+        cuts = {c for c in cuts if not in_list(sentence, c)
+                and not (NOUN_JOIN and noun_joins and noun_join(sentence, c))}
+        cuts -= series_cuts(sentence)
         if appositives:
             for a, b in appositive_spans(sentence):
                 cuts = {c for c in cuts if not (a < c <= b)}   # keep the cut after the closing comma
@@ -343,7 +383,9 @@ def requirement_units(text, appositives=True, intros=True):
       cue stays attached to the clause before it (or the one after, at the start);
     - every other sentence is one unit."""
     units = []
-    clauses = split_clauses(text, appositives, intros)
+    # requirement units keep the old bare-"and" cuts: the noun-join rule (2026-12-18) was made for facts and
+    # has not been scored on the requirements pool
+    clauses = split_clauses(text, appositives, intros, noun_joins=False)
     by_sentence = {}
     for c in clauses:
         by_sentence.setdefault(c["sentence_id"], []).append(c)

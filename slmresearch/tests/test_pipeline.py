@@ -62,6 +62,32 @@ def test_cleaner_furniture_rules():
     assert early.startswith("See also")                       # a heading in the first 30% does not cut
 
 
+def test_cleaner_drops_page_change_log_and_repeated_boxes(tmp_path):
+    box = ("<p>This file may not be suitable for users of assistive technology.</p>"
+           "<p>Request an accessible format</p>"
+           "<p>If you use assistive technology and need another format, please email the team.</p>")
+    html = ("<html><head><title>Codes</title></head><body><main><h1>Codes of conduct</h1>"
+            "<p>These codes outline the standards expected from suppliers.</p>" + box + box +
+            "<p>The code was first published by the department in 2018 for all suppliers.</p>"
+            "<h2>Updates to this page</h2><ul><li>20 June 2023</li><li>Updated attachment.</li>"
+            "<li>29 November 2018</li><li>Updated page wording.</li></ul></main></body></html>")
+    p = tmp_path / "page.html"
+    p.write_text(html, encoding="utf-8")
+    text = cleaner.clean_page(p)["text"]
+    assert "Updates to this page" not in text and "20 June 2023" not in text and "Updated page wording" not in text
+    assert text.count("If you use assistive technology") == 1     # the second copy of the box is gone
+    assert "first published by the department in 2018" in text
+    # one paragraph repeated on its own (a clause a regulation states twice) stays, even on web pages
+    rule = "Suppliers must follow the code when they work with the government."
+    again = cleaner.strip_furniture(f"{rule}\n\nOther text in between here.\n\n{rule}\n\n{rule}",
+                                    drop_repeated_blocks=True)
+    assert again.count(rule) == 3
+    # plain text and PDFs keep repeated blocks: contracts and regulations repeat clauses on purpose
+    two = "First clause of the agreement applies to both parties here.\n\nSecond clause applies too.\n\n"
+    assert cleaner.strip_furniture(two * 2).count("First clause") == 2
+    assert cleaner.strip_furniture(two * 2, drop_repeated_blocks=True).count("First clause") == 1
+
+
 def test_gold_pages_unchanged_by_cleaner():
     for p in sorted(CONFIG.pages.glob("*.txt")):
         assert cleaner.clean_page(p)["text"] == cleaner.clean_page(p, "basic")["text"], p.name
@@ -596,6 +622,28 @@ def test_clause_rules():
     assert "after a fire in 1974" in texts and "and closed before 2001." in texts   # no cut before a number
     assert "rebuilt" not in texts                                    # 1-word piece dropped
     assert all(len(t.split()) >= 2 for t in texts)
+
+
+def test_and_between_two_nouns_is_not_a_cut():
+    split = lambda t: [c["text"] for c in chunker.split_clauses(t)]
+    assert split("These codes outline the standards and behaviours expected from suppliers and grant "
+                 "recipients, and reiterate the approach.") == [
+        "These codes outline the standards and behaviours expected from suppliers and grant recipients",
+        "and reiterate the approach."]
+    # still cut: a verb or a new clause after "and", a number or a verb before it
+    assert split("The sensor is made of stainless steel and is rated IP67.") == [
+        "The sensor is made of stainless steel", "and is rated IP67."]
+    assert split("It was released in September 2021 and replaced the Tessa-3.") == [
+        "It was released in September 2021", "and replaced the Tessa-3."]
+    assert split("Mr. Okoye said it opened in May and employs 85 staff.") == [
+        "Mr. Okoye said it opened in May", "and employs 85 staff."]
+    assert split("The mill closed and workers left the town.") == ["The mill closed", "and workers left the town."]
+    assert split("Fees cover their purpose and all services must be paid.") == [
+        "Fees cover their purpose", "and all services must be paid."]
+    # requirement units keep the old cuts (the rule is not scored on the requirements pool)
+    old = [c["text"] for c in chunker.split_clauses("Bids and proposals must be sealed.", noun_joins=False)]
+    assert old == ["and proposals must be sealed."]                    # "Bids" alone is a 1-word piece
+    assert split("Bids and proposals must be sealed.") == ["Bids and proposals must be sealed."]
 
 
 def test_clauses_keep_all_text_of_long_pieces():
