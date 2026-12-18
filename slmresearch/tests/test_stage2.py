@@ -311,7 +311,7 @@ def server(tmp_path):
 def test_stage2_routes(server):
     call, tmp_path = server
     status, page = call("GET", "/stage2")
-    assert status == 200 and b"<title>Stage 2 chat</title>" in page and b'class="slm-nav"' in page
+    assert status == 200 and b"<title>Method compare</title>" in page and b'class="slm-nav"' in page
     status, st = call("GET", "/api/stage2/state")
     assert st["default_method"] == "label_clauses" and st["models"] == ["fake-model"]
     status, r = call("POST", "/api/stage2/message", {"text": TEXT, "title": "Bridge", "method": "label_clauses",
