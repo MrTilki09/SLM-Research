@@ -2617,3 +2617,54 @@ drop keyword blocks; show quotes without citation brackets on the page.
   "What is the capital of France?" -> nothing (its sentence "The facts do not provide information..." fails the
   check); "is creatine safe for children?" -> direct. Not measured on a question set.
 - Tests: tests/test_ask.py +4. Full suite: 312 passed.
+
+## Experiment: GLM 4.7 Flash as the final step of Ask (2026-12-18; user request "Try GLM 4.7 Flash", then "i was talking about using the glm model as a final thinker to put together the facts")
+
+Nothing in the project changed; scratch scripts only. 8 questions (afyon x3 incl. the "traver there" follow-up,
+Union Chain Bridge x2, creatine x2, capital of France); the same 8 retrieved facts per question for every model.
+
+- Load: `lms load zai-org/glm-4.7-flash -c 16384 --parallel 1` with the 3B unloaded: 21 s; 9.3 GB on the GPU,
+  the rest in RAM, 0.6-0.8 GB RAM left free. Thinking off works with `reasoning_effort: "none"` (1.8 s vs 9.8 s
+  for a one-line answer).
+- GLM in the current Ask prompt and checks: answers like the 3B (near-copies of facts), 3-17 s per question
+  vs 1-8 s. Nothing gained: the copy check is the limit, not the model.
+- GLM as a "final thinker" (prompt: rephrase, combine and order the facts, skip off-topic ones, say what the
+  notes do not cover in a "gap" line; lighter check: every sentence cites a fact, no number, name or
+  negation/"all/only" word that is not in its cited facts; no new-word limit), thinking off, 2-12 s:
+  - combines facts: "Retired naval captain Samuel Brown built the Union Chain Bridge, which opened in 1820."
+    [1,2,3]; "what is afyon?" -> name origin + transport links + fortress and Ulu Cami in 3 sentences;
+  - says what is missing: "The notes do not say how long the Union Chain Bridge is." then what they do say;
+    "capital of France" -> only "The notes do not mention France or its capital.";
+  - slips seen: expanded "Cr and PCr" to "creatine and phosphocreatine" (outside knowledge, lower-case so the
+    name check missed it); "has neuroprotective benefits" -> "may have"; one gap line overreached (said the
+    notes do not mention fibromyalgia while citing a fact that does); wrote "[1,2,3]" into sentence text (the
+    check must strip citation markers before the number check).
+- Thinking on: the first question had not finished after 10 minutes (long thinking trace with the model half
+  in RAM); stopped. Not usable on this machine for chat.
+- Restored: GLM unloaded, qwen2.5-3b-instruct reloaded (-c 8192 --parallel 4).
+- Not built in. To use it: GLM and the 3B do not fit together comfortably (extraction needs the 3B), so the
+  final step would load GLM on demand (~20 s the first time) or run only when it is already loaded.
+
+## Ask final step: GLM 4.7 Flash puts the facts together (2026-12-18; user request "Build it in", after the experiment above)
+
+- Chat, Ask mode: checkbox "Final step: GLM 4.7 Flash" (remembered in the browser). Off = Ask as before.
+- On: search as before (embeddings + words, 8 facts); then job `compose_answer` (jobs/compose_answer: the tested
+  prompt, `model_settings` model zai-org/glm-4.7-flash, temperature 0, reasoning_effort none) writes 1-5
+  sentences citing their facts plus a "gap" line; the 3B answer passes are skipped. A follow-up shows the model
+  the previous question.
+- Checks (`check_compose`, looser than answer_question: rephrasing allowed): citation marks in the text removed
+  first; every sentence cites a given fact; no number, no not/no/never/all/only/..., no name (capitalised word
+  after the first) and no long term (12+ letters) that the facts or the question (incl. the previous one) do
+  not have; the gap line is dropped when it has a new number or names 2+ things a given fact covers. Replayed
+  on the experiment's answers: catches "phosphocreatine" and both overreaching gap lines; keeps the rest.
+- Models (`slmresearch/models.py`, via `lms`): GLM and the 3B do not fit together, so the final step unloads
+  the 3B and loads GLM (`lms load ... -c 16384 --parallel 1 --ttl 600`: unloads itself after 10 idle minutes).
+  Before any 3B run started from the page server (Chat Facts/Requirements/Ask without the step, Documents,
+  Connect vault, Eval lab), `App.default_model_ready` puts the 3B back (`-c 8192 --parallel 4`) if GLM is
+  loaded; otherwise it changes nothing. Method compare page and the CLI do not swap (LM Studio loads the 3B on
+  demand; GLM unloads itself after 10 minutes). With a fake client (tests) lms is never called.
+- If the final step fails (load error, LM Studio error) Ask answers with the 3B as before and says why.
+- Checked live: "what is afyon? why should i travel there?" with the step on -> 3B unloaded, GLM loaded (18 s),
+  3 sentences citing all 4 Afyon facts, 39 s in all; a later question with the step off swapped the 3B back
+  (8 s), 10.8 s in all. Direct models.use / restore round trip: 20 s in, 7 s back.
+- Tests: tests/test_compose.py (15). Full suite: 327 passed.

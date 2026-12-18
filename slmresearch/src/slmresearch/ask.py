@@ -30,7 +30,8 @@ from pathlib import Path
 
 import numpy as np
 
-from .jobs import LMStudioClient, load_job
+from .jobs import REASONING_EFFORT, LMStudioClient, load_job
+from .models import DEFAULT_LOAD
 from .reqclf import Embedder
 from .vaultgraph import LINK, read_note
 from .vaultmatch import claim_of, is_junk, norm
@@ -253,7 +254,32 @@ def related_answer(job, client, settings, block, numbers, question, query, texts
     return out
 
 
-def answer(vault, config, question, client=None, previous=None, top_k=8, log_dir=None, embed=None):
+def compose_answer(config, client, swap, question, query, numbered, block, texts):
+    """Ask's optional final step (jobs/compose_answer): a bigger model (GLM 4.7 Flash, thinking off) puts the
+    retrieved facts together into 1-5 sentences plus a "gap" line on what the notes do not say; code checks
+    every sentence (check_compose). swap(model, load_args) makes that model the loaded one (models.use), or
+    None to leave loading to the caller. -> the fields to merge into the answer."""
+    job = load_job(config, "compose_answer")
+    s = job.settings(config)
+    swapped = swap(s["model"], job.meta.get("load") or []) if swap else ""
+    if "reasoning_effort" in s:
+        REASONING_EFFORT[s["model"]] = s["reasoning_effort"]
+    schema = json.loads(json.dumps(job.schema))
+    schema["properties"]["sentences"]["items"]["properties"]["facts"]["items"]["enum"] = list(numbered)
+    ask_line = f"Question: {question}"
+    if query != question:     # a follow-up: the model sees what "there" / "it" refers to
+        ask_line = f"Previous question: {query[: -len(question)].strip()}\n" + ask_line
+    prompt = job.prompt.replace("{facts}", block).replace("Question: {question}", ask_line)
+    raw = client.chat(s["model"], prompt, schema, s["temperature"])
+    got = job.checks.check_compose(raw, texts, query)     # a follow-up's words include the previous question
+    return {"composed": True, "answer_model": s["model"], "swap": swapped, "raw": raw,
+            **{k: got[k] for k in ("answerable", "gap", "sentences", "removed", "error")}}
+
+
+def answer(vault, config, question, client=None, previous=None, top_k=8, log_dir=None, embed=None,
+           compose=False, swap=None):
+    """compose=True: the final step (compose_answer) writes the answer instead of answer_question; if it
+    fails (model cannot load, LM Studio error), the usual answer is given and the reason is in "note"."""
     question = " ".join(str(question or "").split())
     if not question:
         raise ValueError("type a question")
@@ -266,15 +292,27 @@ def answer(vault, config, question, client=None, previous=None, top_k=8, log_dir
            "raw": None, "seconds": 0}
     numbered = {n + 1: f for n, f in enumerate(top)}
     out["facts"] = [{"n": n, **f} for n, f in numbered.items()]
-    if top:
+    block = "\n".join(f"[{n}] (from: {source_label(f['source'])}) {f['text']}" for n, f in numbered.items())
+    texts = {n: f["text"] for n, f in numbered.items()}
+    client = client or LMStudioClient(config.host)
+    if top and compose:
+        try:
+            out.update(compose_answer(config, client, swap, question, query, numbered, block, texts))
+        except Exception as e:     # no memory, LM Studio error, ...: fall back to the usual answer
+            out["note"] = "; ".join(x for x in (out["note"], f"final step failed ({type(e).__name__}: {e}), "
+                                                f"answered by {config.model}") if x)
+            if swap:
+                try:
+                    out["swap"] = swap(config.model, list(DEFAULT_LOAD))
+                except Exception as e2:
+                    out["note"] += f"; could not reload {config.model}: {e2}"
+            compose = False
+    if top and not compose:
         job = load_job(config, "answer_question")
         s = job.settings(config)
         schema = json.loads(json.dumps(job.schema))
         schema["properties"]["sentences"]["items"]["properties"]["facts"]["items"]["enum"] = list(numbered)
-        block = "\n".join(f"[{n}] (from: {source_label(f['source'])}) {f['text']}" for n, f in numbered.items())
         prompt = job.prompt.replace("{facts}", block).replace("{question}", question)
-        client = client or LMStudioClient(config.host)
-        texts = {n: f["text"] for n, f in numbered.items()}
         raw = client.chat(s["model"], prompt, schema, s["temperature"])
         got = job.checks.check_answer(raw, texts)
         if got["removed"] and not got["sentences"]:     # every sentence failed: one more try, told why
@@ -300,6 +338,7 @@ def answer(vault, config, question, client=None, previous=None, top_k=8, log_dir
         folder = Path(log_dir)
         folder.mkdir(parents=True, exist_ok=True)
         (folder / f"{dt.datetime.now():%Y-%m-%dT%H-%M-%S-%f}.json").write_text(
-            json.dumps({**out, "previous": previous, "model": config.model}, ensure_ascii=False, indent=1),
+            json.dumps({**out, "previous": previous, "model": out.get("answer_model") or config.model},
+                       ensure_ascii=False, indent=1),
             encoding="utf-8")
     return out

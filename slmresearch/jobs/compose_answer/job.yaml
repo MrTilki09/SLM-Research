@@ -1,0 +1,13 @@
+name: compose_answer
+description: Ask's optional final step. Code finds the vault facts closest to a question (as in answer_question); a bigger model (GLM 4.7 Flash, thinking off) puts them together into 1-5 sentences, each citing its facts, plus a "gap" line on what the notes do not say. Code checks every sentence (no number, name, negation or new technical term that its facts do not have) and the gap line. Loaded on demand; it does not fit next to the 3B, so the 3B is unloaded while it runs.
+inputs: [question, facts]
+unit: questions
+prompt: prompt.md
+schema: schema.json
+checks: checks.py
+model_settings:
+  model: zai-org/glm-4.7-flash
+  temperature: 0
+  reasoning_effort: none      # thinking on: one answer took over 10 minutes with the model half in RAM
+# how slmresearch.models loads it (lms load ...): 16k context, one request at a time, unloaded after 10 idle minutes
+load: ["-c", "16384", "--parallel", "1", "--ttl", "600"]

@@ -170,6 +170,9 @@ class App:
 
         def work():
             try:
+                swapped = self.default_model_ready()
+                if swapped:
+                    state["lines"].append(swapped)
                 r = run_documents(paths, self.config_path, body.get("method") or "label_clauses",
                                   body.get("claims"), self.client, vault=body.get("vault") or None,
                                   progress=state["lines"].append, classifier=body.get("classifier"))
@@ -247,6 +250,9 @@ class App:
 
         def work():
             try:
+                swapped = self.default_model_ready()
+                if swapped:
+                    state["lines"].append(swapped)
                 report = run_documents([str(target)], self.config_path, CHAT_MODES[mode], None, self.client,
                                        progress=state["lines"].append,
                                        unit_progress=lambda d, t: state.update(done=d, total=t),
@@ -266,15 +272,32 @@ class App:
         threading.Thread(target=work, daemon=True).start()
         return {"job": job, "kind": kind, "mode": mode}
 
+    def default_model_ready(self, config=None):
+        """Before a run on the default (3B) model: if Ask's final step left its big model loaded, swap back
+        (models.restore). Only with the real LM Studio (self.client is None); a failure is not fatal: LM Studio
+        may still load the 3B on demand. -> note or ""."""
+        if self.client is not None:
+            return ""
+        config = config or self.config()
+        try:
+            from .models import restore
+            return restore(config.model, load_job(config, "compose_answer").settings(config)["model"])
+        except Exception as e:
+            return f"could not check the loaded models ({type(e).__name__}: {e})"
+
     def chat_ask(self, body):
-        """{input: a question, previous: the last question asked (optional)} -> {job, kind, mode}.
-        Answers from the vault's facts (ask.answer); reads the vault, writes only runs/ask/<time>.json."""
+        """{input: a question, previous: the last question asked (optional), compose: bool} -> {job, kind, mode}.
+        Answers from the vault's facts (ask.answer); reads the vault, writes only runs/ask/<time>.json.
+        compose: the final step (GLM 4.7 Flash) writes the answer; it swaps the loaded model (models.use)."""
         import time
         from .ask import answer
+        from .models import use
         question = " ".join(str(body.get("input") or "").split())
         if not question:
             raise ValueError("type a question")
         previous = " ".join(str(body.get("previous") or "").split()) or None
+        compose = bool(body.get("compose"))
+        swap = use if self.client is None else None
         if not self.lock.acquire(blocking=False):
             raise RuntimeError("another message, eval or document run is still running")
         job = f"chat-{len(self.chat_jobs) + 1}"
@@ -285,8 +308,13 @@ class App:
 
         def work():
             try:
+                swapped = "" if compose else self.default_model_ready(config)
+                if compose:
+                    state["lines"].append("final step: loading GLM 4.7 Flash if needed (about 20 s the first time)")
                 state["result"] = answer(self.stage2.vault, config, question, self.client, previous,
-                                         log_dir=config.runs / "ask")
+                                         log_dir=config.runs / "ask", compose=compose, swap=swap)
+                if swapped:
+                    state["result"]["swap"] = swapped
                 state["state"] = "done"
             except Exception as e:   # LM Studio down, model not loaded, ...: a red reply, not a crash
                 state.update(state="error", error=str(e) if isinstance(e, RuntimeError) else f"{type(e).__name__}: {e}")
@@ -319,6 +347,7 @@ class App:
 
         def work():
             try:
+                self.default_model_ready(config)
                 state["result"] = connect(self.stage2.vault, config, self.client,
                                           progress=lambda d, t, stage: state.update(done=d, total=t, stage=stage),
                                           use_inferred=config.use_inferred_in_related, **opts)
@@ -435,6 +464,7 @@ class App:
         if not self.lock.acquire(blocking=False):
             raise RuntimeError("an eval is already running")
         try:
+            self.default_model_ready(config)
             client = self.client or LMStudioClient(config.host)
             report, settings, log = eval_and_report(job, client, config, runs,
                                                     body.get("question", ""), scorer)
