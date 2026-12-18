@@ -29,11 +29,11 @@ source_url: "https://www.gov.uk/government/publications/supplier-code-of-conduct
 
 <!-- auto:start -->
 ## Entities
-- _none_
+- [[Supplier Code of Conduct]]
 ## Possible entities (inferred)
 - _none_
 ## Same sentence
 - _none_
 ## Related
-- _none_
+- [[The Supplier Code of Conduct reiterates (codes-of-conduct-for-20261218-1621 11)]] - shares [[Supplier Code of Conduct]]
 <!-- auto:end -->

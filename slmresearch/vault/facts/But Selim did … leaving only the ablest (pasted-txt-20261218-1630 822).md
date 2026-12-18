@@ -1,0 +1,40 @@
+---
+title: "But Selim did … leaving only the ablest (pasted-txt-20261218-1630 822)"
+type: fact
+tags: [slm, fact]
+summary: "leaving only the ablest"
+status: unreviewed
+date: 2026-12-18
+sources:
+  - "[[Source - pasted.txt 2026-12-18 1630]]"
+method: label_clauses
+label: fact
+source: "[[Source - pasted.txt 2026-12-18 1630]]"
+created: "2026-12-18T16:30:32"
+order: 822
+sentence_no: 314
+entities: []
+inferred: []
+inferred_via: []
+fragment: true
+---
+
+# But Selim did … leaving only the ablest (pasted-txt-20261218-1630 822)
+
+> But Selim did not wish to be dependent on or controlled by those who had brought him to power, so he killed not only all of his brothers but also all seven of their sons and four of his own five sons, **leaving only the ablest**, Süleyman, as the sole heir to the throne.
+
+**Quote:** leaving only the ablest
+
+<!-- auto:start -->
+## Entities
+- _none_
+## Possible entities (inferred)
+- _none_
+## Same sentence
+- [[But Selim did … so he killed not only all (pasted-txt-20261218-1630 819)]]
+- [[But Selim did … but also all seven of their (pasted-txt-20261218-1630 820)]]
+- [[But Selim did … and four of his own five (pasted-txt-20261218-1630 821)]]
+- [[Süleyman was the sole heir to (pasted-txt-20261218-1630 823)]]
+## Related
+- _none_
+<!-- auto:end -->

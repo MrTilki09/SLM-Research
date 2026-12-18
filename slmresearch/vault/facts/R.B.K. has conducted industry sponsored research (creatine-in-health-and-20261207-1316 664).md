@@ -32,6 +32,7 @@ fragment: false
 ## Entities
 - [[R]]
 - [[B]]
+- [[K]]
 ## Possible entities (inferred)
 - _none_
 ## Same sentence
@@ -41,6 +42,7 @@ fragment: false
 - [[There is also evidence that creatine (creatine-in-health-and-20261207-1316 485)]] - shares [[B]]
 - [[J.R.S. has conducted industry-sponsored research on (creatine-in-health-and-20261207-1316 667)]] - shares [[R]]
 - [[Further, J.R.S. has … J.R.S. has also received financial support (creatine-in-health-and-20261207-1316 669)]] - shares [[R]]
+- [[Bayezid tried to use Hungarian internal (pasted-txt-20261218-1630 766)]] - shares [[K]]
 <!-- auto:end -->
 <!-- match:start -->
 ## Matches (by meaning)

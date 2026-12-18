@@ -32,11 +32,13 @@ source_url: "https://www.gov.uk/government/publications/supplier-code-of-conduct
 
 <!-- auto:start -->
 ## Entities
-- _none_
+- [[Added]]
+- [[Code of Conduct]]
+- [[Recipients of Government General Grants']]
 ## Possible entities (inferred)
 - _none_
 ## Same sentence
 - [[- Added 'Code … and updated page wording. (codes-of-conduct-for-20261215-1316 17)]]
 ## Related
-- _none_
+- [[- Added Code of Conduct for (codes-of-conduct-for-20261218-1621 20)]] - shares [[Added]], [[Code of Conduct]], [[Recipients of Government General Grants']]
 <!-- auto:end -->

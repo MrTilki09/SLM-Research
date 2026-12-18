@@ -40,6 +40,8 @@ fragment: false
 ## Related
 - [[Further, J.R.S. has … J.R.S. has also received financial support (creatine-in-health-and-20261207-1316 669)]] - shares [[J]], [[R]], [[S]]
 - [[R.B.K. has conducted industry sponsored research (creatine-in-health-and-20261207-1316 664)]] - shares [[R]]
+- [[Orhan's son Süleyman transformed Gallipoli starting (pasted-txt-20261218-1630 96)]] - shares [[S]]
+- [[With the additional … as well as Süleyman (pasted-txt-20261218-1630 215)]] - shares [[S]]
 <!-- auto:end -->
 <!-- match:start -->
 ## Matches (by meaning)

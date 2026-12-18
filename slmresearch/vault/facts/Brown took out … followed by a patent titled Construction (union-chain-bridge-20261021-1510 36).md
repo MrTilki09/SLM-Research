@@ -40,4 +40,5 @@ fragment: true
 - [[Brown took out … but this bridge was not built. 8 (union-chain-bridge-20261021-1510 39)]]
 ## Related
 - [[↑ Bridge is closed due to (union-chain-bridge-20261021-1510 100)]] - shares [[Bridge]]
+- [[Altığöz Bridge built by the Seljuqs. (pasted-txt-20261218-1632 11)]] - shares [[Bridge]]
 <!-- auto:end -->
