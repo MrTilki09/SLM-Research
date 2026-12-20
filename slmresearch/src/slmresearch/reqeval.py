@@ -175,6 +175,12 @@ RUNS = {
            "check": "check_requirement", "check_only": "weak",
            "what": "M3t + check only on kept units with no strong cue (only 'will' or none)"},
     "B0h": {"job": "label_requirements", "unit": "hybrid", "client": "regex", "what": "regex cues, hybrid units, no model"},
+    # thesis comparison: the whole document in one prompt to one model, no code splitting / rules / classifier
+    "S3": {"job": "extract_requirements", "unit": "document", "client": "model", "single": True,
+           "what": "single prompt, whole document, qwen2.5-3b-instruct"},
+    "S30": {"job": "extract_requirements", "unit": "document", "client": "model", "single": True,
+            "label_model": "zai-org/glm-4.7-flash", "reasoning": "none",
+            "what": "single prompt, whole document, GLM-4.7-Flash 30B (thinking off)"},
     "B1h": {"job": "label_requirements", "unit": "hybrid", "client": "obligation", "what": "every hybrid unit, no model"},
 }
 
@@ -1260,7 +1266,11 @@ def run_one(name, config, log, client=None, splits=DEV_ONLY, gold_dir="gold", wo
     for path, gold in gold_pages(cfg, splits, gold_dir):
         text = path.read_text(encoding="utf-8")
         # run=name tags every logged call, so a replay can pick this run's answers out of a shared calls.jsonl
-        r = process_text({"source": path.name, "title": path.stem, "text": text}, job, client, cfg, log, run=name)
+        if spec.get("single"):    # one call with the whole document; the model's quotes and types are the output
+            out = call_job(job, {"id": 1, "text": text}, "", client, cfg, log, path.name, run=name)
+            r = {"chunks": [], "calls": [out], "facts": [{**f, "chunk": 1} for f in out["facts"] or []]}
+        else:
+            r = process_text({"source": path.name, "title": path.stem, "text": text}, job, client, cfg, log, run=name)
         if spec.get("clf"):
             r["facts"] = clf_facts(r, clf_probs[path.name], spec["clf"]["mode"])
         check_calls = []

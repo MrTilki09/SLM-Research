@@ -1,0 +1,19 @@
+{
+  "type": "object",
+  "properties": {
+    "requirements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "quote": {"type": "string"},
+          "type": {"type": "string", "enum": ["obligation", "permission", "prohibition"]}
+        },
+        "required": ["quote", "type"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["requirements"],
+  "additionalProperties": false
+}

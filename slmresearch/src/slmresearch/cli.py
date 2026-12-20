@@ -20,6 +20,7 @@ def build_parser():
         sp.add_argument("--no-chunking", action="store_true", help="whole page in one call")
         sp.add_argument("--votes", type=int, help="calls per chunk (3 = keep facts 2 of 3 produced)")
         sp.add_argument("--model", help="override the model in config.yaml")
+        sp.add_argument("--reasoning", help="reasoning_effort sent with --model (e.g. none: thinking off)")
         sp.add_argument("--chunk-size", type=int, help="override chunk_size (words)")
         sp.add_argument("--chunk-overlap", type=int, help="override chunk_overlap (words)")
         sp.add_argument("--chunk-mode", choices=["words", "sentences"], help="override chunk_mode")
@@ -254,6 +255,9 @@ def main(argv=None, client=None):
             sys.exit("--baseline every-clause only works with: eval label_clauses")
         client = ConstantClient('{"label": "fact"}')
     client = client or LMStudioClient(config.host)
+    if getattr(args, "reasoning", None) and args.model:
+        from . import jobs as _jobs
+        _jobs.REASONING_EFFORT[args.model] = args.reasoning
 
     if args.command == "eval":
         job = load_job(config, args.job)

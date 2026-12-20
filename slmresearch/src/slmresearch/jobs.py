@@ -126,13 +126,15 @@ class LMStudioClient:
     def models(self):
         return [m["id"] for m in self._request("/models")["data"]]
 
-    def chat(self, model, prompt, schema, temperature):
+    def chat(self, model, prompt, schema, temperature, max_tokens=None):
         body = {"model": model, "temperature": temperature, "stream": False,
                 "messages": [{"role": "user", "content": prompt}],
                 "response_format": {"type": "json_schema",
                                     "json_schema": {"name": "output", "strict": True, "schema": schema}}}
         if model in REASONING_EFFORT:      # thinking models (qwen3.5): "none" turns thinking off
             body["reasoning_effort"] = REASONING_EFFORT[model]
+        if max_tokens:                     # a cap on the answer (single-prompt baselines can loop until the context ends)
+            body["max_tokens"] = max_tokens
         return self._request("/chat/completions", body)["choices"][0]["message"]["content"]
 
 
@@ -230,7 +232,8 @@ def call_job(job, chunk, question, client, config, log, page="", run=1, vote=1):
     retries_before = getattr(client, "retries", 0)
     call_failed = False
     try:
-        raw = client.chat(s["model"], prompt, job.schema, s["temperature"])
+        cap = {"max_tokens": s["max_tokens"]} if s.get("max_tokens") else {}
+        raw = client.chat(s["model"], prompt, job.schema, s["temperature"], **cap)
         facts, error = job.checks.check(raw, chunk["text"])
     except Exception as e:  # LM Studio down, model not loaded, ...
         raw, facts, error, call_failed = "", None, f"model call failed: {e}", True
