@@ -1,0 +1,849 @@
+{
+ "page": "38-roles-govuk-data-ownership.txt",
+ "split": "pool2",
+ "doc_type": "policy",
+ "requirements": [
+  {
+   "quote": "have an enterprise-level data ownership model and supporting guidance in place that recognises that:",
+   "type": "obligation",
+   "party": "Your organisation",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "list item under 'Your organisation must:'; its sub-items are only what the model must recognise (v2 rule 1 exception), so this is the one item"
+  },
+  {
+   "quote": "ensure that enterprise-level ownership policies include monitoring and reporting arrangements as part of their organisation’s broader risk management practices",
+   "type": "obligation",
+   "party": "Your organisation",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "the '(for example, ...)' part is an example trap"
+  },
+  {
+   "quote": "ensure data assets are included in their organisation’s asset registers and considered in their organisation’s asset and knowledge asset management strategies",
+   "type": "obligation",
+   "party": "Your organisation",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "one 'ensure' verb governs both parts: one item"
+  },
+  {
+   "quote": "consider where data assets may have value to wider government, society and the economy, and the protection and exploitation approaches required to realise it",
+   "type": "obligation",
+   "party": "Your organisation",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "imperative list item under 'must'; inner 'may' is possibility"
+  },
+  {
+   "quote": "have named owners for all data assets determined to be critical at an enterprise level",
+   "type": "obligation",
+   "party": "Your organisation",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "have a nominated accountable individual data owner for each data asset determined to be a critical data asset (as defined in published guidance)",
+   "type": "obligation",
+   "party": "Your organisation",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "ensure every critical data asset has accurate metadata",
+   "type": "obligation",
+   "party": "Your organisation",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "which must include the name and roles of responsible data owners and data steward(s)",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "separate modal clause in the same list item"
+  },
+  {
+   "quote": "include information about critical data assets (cross-government and enterprise-level) and any critical data elements they include within a central register or catalogue managed by the enterprise, linking the name of the owner with the asset",
+   "type": "obligation",
+   "party": "Your organisation",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "ensure that each critical data asset (cross-government and enterprise-level) has an owner who understands what they are accountable for",
+   "type": "obligation",
+   "party": "Your organisation",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "owners must ensure that stewards and process owners understand their responsibilities",
+   "type": "obligation",
+   "party": "owners",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "separate modal clause after the dash"
+  },
+  {
+   "quote": "ensure that where data is shared between public sector organisations and with other sectors it includes agreed roles, accountabilities and responsibilities in line with this model",
+   "type": "obligation",
+   "party": "Your organisation",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "ensure the interoperability (the ability to share and use between different computer systems and software) of all its data, with its critical data prioritised, through common standards and practical steps",
+   "type": "obligation",
+   "party": "Your organisation",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "'such as ...' tail only illustrates; left out of the shortest span"
+  },
+  {
+   "quote": "Accountable for the value, quality, life cycle and strategic use of a data asset",
+   "type": "obligation",
+   "party": "Data owner",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "Appendix A roles-table cell (v5); party from column header"
+  },
+  {
+   "quote": "Accountable for protecting, managing, and governing an information asset",
+   "type": "obligation",
+   "party": "IAO",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "Appendix A roles-table cell (v5); party from column header"
+  },
+  {
+   "quote": "Understand how data is used, who uses it, lineage and flow of data",
+   "type": "obligation",
+   "party": "Data owner",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "Appendix A roles-table cell (v5); party from column header"
+  },
+  {
+   "quote": "Maintain understanding of information asset: what is held, added, removed, how it moves, who accesses it and why",
+   "type": "obligation",
+   "party": "IAO",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "Appendix A roles-table cell (v5); party from column header"
+  },
+  {
+   "quote": "Promotes culture of data ownership, value realisation and cross-government sharing",
+   "type": "obligation",
+   "party": "Data owner",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "Appendix A roles-table cell (v5); party from column header"
+  },
+  {
+   "quote": "Fosters a culture of information protection, lawful processing, compliance",
+   "type": "obligation",
+   "party": "IAO",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "Appendix A roles-table cell (v5); party from column header"
+  },
+  {
+   "quote": "Approves strategic changes to data; influences governance practices",
+   "type": "obligation",
+   "party": "Data owner",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "Appendix A roles-table cell (v5); party from column header"
+  },
+  {
+   "quote": "Ensures information asset is governed according to security policy, risk frameworks, data protection legislation",
+   "type": "obligation",
+   "party": "IAO",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "Appendix A roles-table cell (v5); party from column header"
+  },
+  {
+   "quote": "Aligns data use with business strategy; influences strategic direction of data",
+   "type": "obligation",
+   "party": "Data owner",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "Appendix A roles-table cell (v5); party from column header"
+  },
+  {
+   "quote": "Ensures information asset supports business needs, ensures legal and security alignment",
+   "type": "obligation",
+   "party": "IAO",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "Appendix A roles-table cell (v5); party from column header"
+  },
+  {
+   "quote": "Defines ownership and sharing rules for merged or shared data sets; manages value realisation",
+   "type": "obligation",
+   "party": "Data owner",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "Appendix A roles-table cell (v5); party from column header"
+  },
+  {
+   "quote": "Approves shared use of information asset; ensures ongoing compliance with data-sharing policies",
+   "type": "obligation",
+   "party": "IAO",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "Appendix A roles-table cell (v5); party from column header"
+  },
+  {
+   "quote": "Accountable when data is received from third parties; becomes owner of the copy held",
+   "type": "obligation",
+   "party": "Data owner",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "Appendix A roles-table cell (v5); party from column header; row repeated word for word in the table, annotated once (v5)"
+  },
+  {
+   "quote": "Accountable for information asset when third-party data forms part of it; ensures appropriate controls are in place",
+   "type": "obligation",
+   "party": "IAO",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "Appendix A roles-table cell (v5); party from column header"
+  },
+  {
+   "quote": "Accountable for continuous improvement and iterative evolution of data as a product",
+   "type": "obligation",
+   "party": "Data owner",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "Appendix A roles-table cell (v5); party from column header"
+  },
+  {
+   "quote": "Approves conditions for data sharing; ensures licensing terms are respected",
+   "type": "obligation",
+   "party": "Data owner",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "Appendix A roles-table cell (v5); party from column header"
+  },
+  {
+   "quote": "Approves sharing of information asset data; ensures data sharing is lawful, proportionate, necessary",
+   "type": "obligation",
+   "party": "IAO",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "Appendix A roles-table cell (v5); party from column header"
+  },
+  {
+   "quote": "Ensures data is defined, FAIR (findable, accessible, interoperable, reusable), standardised",
+   "type": "obligation",
+   "party": "Data owner",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "Appendix A roles-table cell (v5); party from column header"
+  },
+  {
+   "quote": "Ensures information asset complies with policy and process standards",
+   "type": "obligation",
+   "party": "IAO",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "Appendix A roles-table cell (v5); party from column header"
+  },
+  {
+   "quote": "Leads alignment with enterprise data models, ensures authoritative sources",
+   "type": "obligation",
+   "party": "Data owner",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "Appendix A roles-table cell (v5); party from column header"
+  },
+  {
+   "quote": "Ensures data security (in transit, at rest, when shared); ensures security measures are implemented",
+   "type": "obligation",
+   "party": "Data owner",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "Appendix A roles-table cell (v5); party from column header"
+  },
+  {
+   "quote": "Maintains and monitors information asset security: access control, physical and logical protections, incident response",
+   "type": "obligation",
+   "party": "IAO",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "Appendix A roles-table cell (v5); party from column header"
+  },
+  {
+   "quote": "Defines centralised data definitions; provides guidance to stewards to manage definitions",
+   "type": "obligation",
+   "party": "Data owner",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "Appendix A roles-table cell (v5); party from column header"
+  },
+  {
+   "quote": "Accountable for quality of data across life cycle; monitoring and improving quality",
+   "type": "obligation",
+   "party": "Data owner",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "Appendix A roles-table cell (v5); party from column header"
+  },
+  {
+   "quote": "Embeds data governance awareness, promotes data culture",
+   "type": "obligation",
+   "party": "Data owner",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "Appendix A roles-table cell (v5); party from column header"
+  },
+  {
+   "quote": "Must complete IAO training; responsible for fostering culture of protection and compliance in business area",
+   "type": "obligation",
+   "party": "IAO",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "Appendix A roles-table cell (v5); party from column header"
+  },
+  {
+   "quote": "Provides strategic guidance to data stewards who manage day-to-day data activities",
+   "type": "obligation",
+   "party": "Data owner",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "Appendix A roles-table cell (v5); party from column header"
+  },
+  {
+   "quote": "Appoints information asset manager to manage day-to-day information asset management and monitoring (including training and culture)",
+   "type": "obligation",
+   "party": "IAO",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "Appendix A roles-table cell (v5); party from column header"
+  },
+  {
+   "quote": "Works with data custodians for technical implementation of governance",
+   "type": "obligation",
+   "party": "Data owner",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "Appendix A roles-table cell (v5); party from column header"
+  },
+  {
+   "quote": "Information asset manager works with information technology systems and information asset governance for technical controls on information asset systems",
+   "type": "obligation",
+   "party": "IAO",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "Appendix A roles-table cell (v5); party from column header (cell names the information asset manager, header is IAO)"
+  },
+  {
+   "quote": "Collaborates with SIRO, chief data officer, DPO for UK GDPR and strategic data governance",
+   "type": "obligation",
+   "party": "Data owner",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "Appendix A roles-table cell (v5); party from column header"
+  },
+  {
+   "quote": "Accountable to SIRO; works with DPO, chief data officer, information asset managers, information asset governance for compliance and reporting",
+   "type": "obligation",
+   "party": "IAO",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "Appendix A roles-table cell (v5); party from column header"
+  },
+  {
+   "quote": "Actively drives opportunities for data innovation, re-use, cross-sector value",
+   "type": "obligation",
+   "party": "Data owner",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "Appendix A roles-table cell (v5); party from column header"
+  },
+  {
+   "quote": "Accountable for ensuring the use of the data asset complies with licensing agreements",
+   "type": "obligation",
+   "party": "Data owner",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null,
+   "note": "Appendix A roles-table cell (v5); party from column header"
+  },
+  {
+   "quote": "Accountable for ensuring any data shared from information asset complies with legal or licensing terms",
+   "type": "obligation",
+   "party": "IAO",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null,
+   "note": "Appendix A roles-table cell (v5); party from column header"
+  },
+  {
+   "quote": "Works with stewards on incident prevention and response; ensures data breach processes exist",
+   "type": "obligation",
+   "party": "Data owner",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "Appendix A roles-table cell (v5); party from column header"
+  },
+  {
+   "quote": "Accountable for data incident investigation and reporting; ensures staff awareness of incident policies",
+   "type": "obligation",
+   "party": "IAO",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "Appendix A roles-table cell (v5); party from column header"
+  },
+  {
+   "quote": "Understands and manages data-related risks; ensures risk management is part of governance",
+   "type": "obligation",
+   "party": "Data owner",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "Appendix A roles-table cell (v5); party from column header"
+  },
+  {
+   "quote": "Undertakes risk impact assessments on information asset; manages and reports risks to SIRO, ensures mitigations are in place",
+   "type": "obligation",
+   "party": "IAO",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "Appendix A roles-table cell (v5); party from column header"
+  },
+  {
+   "quote": "Limits access to data (especially personal or sensitive data); monitors data access practices",
+   "type": "obligation",
+   "party": "Data owner",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "Appendix A roles-table cell (v5); party from column header"
+  },
+  {
+   "quote": "maintains log of information asset access; ensures authorised access only; monitors handling activities",
+   "type": "obligation",
+   "party": "IAO",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "Appendix A roles-table cell (v5); party from column header"
+  },
+  {
+   "quote": "Ensures appropriate retention schedule; complies with legal requirements on archival or disposal",
+   "type": "obligation",
+   "party": "Data owner",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "Appendix A roles-table cell (v5); party from column header"
+  },
+  {
+   "quote": "Sets information asset retention or review period; ensures disposal mechanisms are approved and lawful",
+   "type": "obligation",
+   "party": "IAO",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "Appendix A roles-table cell (v5); party from column header"
+  },
+  {
+   "quote": "Ensures monitoring and reporting of data management activities",
+   "type": "obligation",
+   "party": "Data owner",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "Appendix A roles-table cell (v5); party from column header"
+  },
+  {
+   "quote": "Ensures compliance monitoring is conducted on information asset; participates in regular assurance processes (information asset governance, SIRO)",
+   "type": "obligation",
+   "party": "IAO",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "Appendix A roles-table cell (v5); party from column header"
+  },
+  {
+   "quote": "Define data ownership model and data domains",
+   "type": "obligation",
+   "party": "Data owner",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "RACI row (v5); party = role(s) marked R or A"
+  },
+  {
+   "quote": "Define information asset structure and register",
+   "type": "obligation",
+   "party": "IAO",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "RACI row (v5); party = role(s) marked R or A"
+  },
+  {
+   "quote": "Understand data flow, lineage, usage",
+   "type": "obligation",
+   "party": "Data owner",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "RACI row (v5); party = role(s) marked R or A"
+  },
+  {
+   "quote": "Understand information asset flow, movement, and access",
+   "type": "obligation",
+   "party": "IAO",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "RACI row (v5); party = role(s) marked R or A"
+  },
+  {
+   "quote": "Ensure data compliance with the UK GDPR, the Data Protection Act 2018 and licensing",
+   "type": "obligation",
+   "party": "Data owner; IAO",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null,
+   "note": "RACI row (v5); party = role(s) marked R or A"
+  },
+  {
+   "quote": "Ensure information asset compliance with the UK GDPR, the Data protection Act 2018 and licensing",
+   "type": "obligation",
+   "party": "IAO",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null,
+   "note": "RACI row (v5); party = role(s) marked R or A"
+  },
+  {
+   "quote": "Approve strategic changes to data",
+   "type": "obligation",
+   "party": "Data owner",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "RACI row (v5); party = role(s) marked R or A"
+  },
+  {
+   "quote": "Approve information asset -related changes (systems, processes)",
+   "type": "obligation",
+   "party": "IAO",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "RACI row (v5); party = role(s) marked R or A"
+  },
+  {
+   "quote": "Define and maintain data definitions and standards",
+   "type": "obligation",
+   "party": "Data owner",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "RACI row (v5); party = role(s) marked R or A"
+  },
+  {
+   "quote": "Maintain information asset register",
+   "type": "obligation",
+   "party": "IAO",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "RACI row (v5); party = role(s) marked R or A"
+  },
+  {
+   "quote": "Implement data security measures (logical)",
+   "type": "obligation",
+   "party": "Data owner",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "RACI row (v5); party = role(s) marked R or A"
+  },
+  {
+   "quote": "Implement information asset security measures (physical and logical)",
+   "type": "obligation",
+   "party": "IAO",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "RACI row (v5); party = role(s) marked R or A"
+  },
+  {
+   "quote": "Approve data sharing agreements",
+   "type": "obligation",
+   "party": "Data owner",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null,
+   "note": "RACI row (v5); party = role(s) marked R or A"
+  },
+  {
+   "quote": "Approve information asset data sharing agreements",
+   "type": "obligation",
+   "party": "IAO",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null,
+   "note": "RACI row (v5); party = role(s) marked R or A"
+  },
+  {
+   "quote": "Data risk identification and mitigation",
+   "type": "obligation",
+   "party": "Data owner",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "RACI row (v5); party = role(s) marked R or A"
+  },
+  {
+   "quote": "Information asset risk identification and mitigation",
+   "type": "obligation",
+   "party": "IAO",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "RACI row (v5); party = role(s) marked R or A"
+  },
+  {
+   "quote": "Monitor and report data quality",
+   "type": "obligation",
+   "party": "Data owner",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "RACI row (v5); party = role(s) marked R or A"
+  },
+  {
+   "quote": "Monitor and report information asset compliance",
+   "type": "obligation",
+   "party": "IAO",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "RACI row (v5); party = role(s) marked R or A"
+  },
+  {
+   "quote": "Define and monitor data retention and disposal",
+   "type": "obligation",
+   "party": "Data owner",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "RACI row (v5); party = role(s) marked R or A"
+  },
+  {
+   "quote": "Define and monitor information asset retention and disposal",
+   "type": "obligation",
+   "party": "IAO",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "RACI row (v5); party = role(s) marked R or A"
+  },
+  {
+   "quote": "Lead data governance forums",
+   "type": "obligation",
+   "party": "Data owner",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "RACI row (v5); party = role(s) marked R or A"
+  },
+  {
+   "quote": "Participate in information asset governance forums",
+   "type": "obligation",
+   "party": "IAO",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "RACI row (v5); party = role(s) marked R or A"
+  },
+  {
+   "quote": "Drive value realisation from data",
+   "type": "obligation",
+   "party": "Data owner",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "RACI row (v5); party = role(s) marked R or A"
+  },
+  {
+   "quote": "Safeguard integrity of information asset",
+   "type": "obligation",
+   "party": "IAO",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "RACI row (v5); party = role(s) marked R or A"
+  },
+  {
+   "quote": "Respond to data incidents",
+   "type": "obligation",
+   "party": "Data owner; IAO",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "RACI row (v5); party = role(s) marked R or A"
+  },
+  {
+   "quote": "Respond to information asset -related incidents",
+   "type": "obligation",
+   "party": "IAO",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "RACI row (v5); party = role(s) marked R or A"
+  },
+  {
+   "quote": "Ensure training and awareness for data management",
+   "type": "obligation",
+   "party": "Data owner",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "RACI row (v5); party = role(s) marked R or A"
+  },
+  {
+   "quote": "Ensure training and awareness for information asset management",
+   "type": "obligation",
+   "party": "IAO",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "RACI row (v5); party = role(s) marked R or A"
+  },
+  {
+   "quote": "Engage with SIRO, chief data officer, DPO",
+   "type": "obligation",
+   "party": "Data owner; IAO",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "RACI row (v5); party = role(s) marked R or A"
+  },
+  {
+   "quote": "Promote a culture of data ownership",
+   "type": "obligation",
+   "party": "Data owner",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "RACI row (v5); party = role(s) marked R or A"
+  },
+  {
+   "quote": "Promote a culture of information protection",
+   "type": "obligation",
+   "party": "IAO",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "RACI row (v5); party = role(s) marked R or A"
+  }
+ ],
+ "traps": [
+  {
+   "type": "background",
+   "quote": "data ownership is the responsibility of the business and not the technology domain",
+   "note": "content the ownership model must recognise, not a separate duty (sub-item of a v2 rule 1 lead-in)"
+  },
+  {
+   "type": "background",
+   "quote": "the responsibilities of ownership are not exclusive to a single person and require close collaboration across organisational levels, including the delegation of responsibilities from the senior owners",
+   "note": "content the ownership model must recognise, not a separate duty"
+  },
+  {
+   "type": "example",
+   "quote": "(for example, identify and counter any internal or external potential vulnerabilities and threats, which may be incorporated into the broader information asset risk management processes)",
+   "note": "'for example' illustration with 'may'"
+  },
+  {
+   "type": "hedge",
+   "quote": "where common data is used across business processes, services, products and systems, organisations should consider establishing an enterprise data model with data ownership agreed at a conceptual data model layer",
+   "note": "'should consider' in the must-checklist (v4: should stays a hedge)"
+  },
+  {
+   "type": "background",
+   "quote": "Focus is on maintaining integrity and protection of information asset across its life cycle (does not treat information asset as a ‘product’)",
+   "note": "describes focus, like 'Typically focused on' (v5)"
+  },
+  {
+   "type": "background",
+   "quote": "Not typically responsible for driving enterprise data model alignment (information asset manager or technical roles may support)",
+   "note": "says the IAO is not responsible (v5)"
+  },
+  {
+   "type": "background",
+   "quote": "Not explicitly accountable for data definition",
+   "note": "not-responsible cell (v5)"
+  },
+  {
+   "type": "background",
+   "quote": "Not explicitly accountable for data quality",
+   "note": "not-responsible cell (v5)"
+  },
+  {
+   "type": "background",
+   "quote": "Typically focused on safeguarding, not exploitation of value",
+   "note": "not-responsible cell (v5)"
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+  "type": "object",
+  "properties": {
+    "label": {"type": "string",
+              "enum": ["obligation", "permission", "prohibition", "information", "opinion_or_hedge", "not_a_claim"]}
+  },
+  "required": ["label"],
+  "additionalProperties": false
+}

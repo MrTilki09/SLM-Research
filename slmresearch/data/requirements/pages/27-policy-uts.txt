@@ -1,0 +1,139 @@
+On this page: Purpose | Scope | Principles | Policy statements | Roles and responsibilities | Definitions | Policy information 1. Purpose 1.1 The Acceptable Use of Information Technology Resources Policy (the policy) outlines the responsibilities for the management and acceptable use of UTS information technology (IT) resources and information assets.
+
+1.2 This policy, along with the Information Security Policy, works to manage and protect UTS’s IT resources, information assets and information security infrastructure.
+
+1.3 These policies form part of the Information Security Policy Framework (ISP framework) (SharePoint).
+
+2. Scope 2.1 This policy applies to all:
+
+- staff, students, participants, affiliates and visitors as well as any other person (hereafter users) provided with access to UTS IT resources, connected systems, data and information assets, and
+
+- UTS IT resources and information assets (hereafter IT resources).
+
+2.2 The policies and practices of controlled entities must be equivalent to the standards and expectations outlined in this policy and the Information Security Policy. Controlled entities that use UTS IT resources must use this policy or develop their own policy that ensures the requirements of this policy are met.
+
+2.3 This policy applies in all cases where UTS IT resources are used (for example, the UTS Housing Service).
+
+3. Principles 3.1 IT resources are considered vital UTS assets, critical to the effectiveness and success of the university’s core business. UTS will apply appropriate security measures and protections to its IT resources in line with the Information Security Policyand the ISP framework (SharePoint).
+
+3.2 UTS requires users to act with integrity and respect at all times in line with the Code of Conduct, the Equity, Inclusion and Respect Policy and the Student Rights and Responsibilities Policy.
+
+3.3 This policy does not seek to put restrictions on the types of IT resources used at UTS but, rather, aims to ensure that the use of IT resources is legal, legitimate and consistent with the requirements of this and other UTS policies.
+
+4. Policy statements
+
+Acquisition, management and provision 4.1 The Information Technology Unit (ITU) under the Chief Information Officer (CIO) is responsible for the acquisition, management and oversight of IT and IT resources at UTS.
+
+4.2 Staff and students (and other users where appropriate) are provided with the following IT resources (which remain the property of UTS):
+
+- UTS email accounts (automatically issued on appointment or enrolment)
+
+- AI systems that have been appropriately risk assessed and approved (refer Artificial Intelligence Operations Policy)
+
+- access to collaborative technologies, shared mailboxes, specialised programs and software, and other resources, and
+
+- access to necessary and appropriate information (through storage systems, databases and other IT resources).
+
+4.3 Access to UTS IT resources is provided for the purposes of work, study and research and, where appropriate, incidental personal use, noting that:
+
+- provision, allocation and access will reflect the users’ level, work area and access requirements, and
+
+- IT resources may be unavailable from time to time for either planned or unforeseen circumstances.
+
+4.4 The use of UTS IT resources for personal use (incidental or otherwise) may result in UTS holding personal information about the user (and/or others) and other personal data which may then be:
+
+- accessed and used by UTS as part of its reporting and compliance activities (refer the Privacy Policy and the Records Management Policy), and
+
+- vulnerable in the event of a successful cyberattack against UTS.
+
+4.5 When acquiring, developing, operationalising and maintaining new and existing IT resources, security risks and all other risks must be identified, assessed and mitigated by ITU, to the extent possible, in line with the Information Security Policy, the Privacy Policy, the Records Management Policy, the Risk Management Policy and the Artificial Intelligence Operations Policy. No user may acquire or develop IT resources without ITU input and authorisation.
+
+4.6 In addition, IT procurements must be risk assessed, managed and approved in line with the Procurement Policy, the Supplier Management CIO Information Security Directive (available at ISP framework (SharePoint)) and the Delegations.
+
+4.7 ITU will provide training to implement this policy and the ISP framework and to ensure appropriate use of centrally managed IT resources. ITU may also support or provide input into the development of local-level guidance and business processes for specific applications as appropriate.
+
+User obligations 4.8 Users must:
+
+- follow the requirements of the Information Security Policy and the ISP framework (SharePoint) and other procedures, directives and guidelines approved by the CIO and published by ITU
+
+- undertake all mandatory training
+
+- access, share, disclose and manage information and data with security front of mind in line with the Information Security Policy, the Records Management Policy, the Data Governance Policy, the Privacy Policy and/or the Guidelines to counter foreign interference in the Australian university sector
+
+- notify their supervisor of any IT resources that will be taken overseas as part of university travel (refer the Staff Travel, Expenses and Credit Card Policy and the Student Travel and Expenses Policy)
+
+- behave in line with the university’s policies on Conduct, behaviour and integrity, including when participating in online lectures, classes, meetings and examinations, and
+
+- maintain professional and respectful communication (for example, when using email or other collaboration tools such as Microsoft Teams or Canvas) and behave in a manner conducive to a safe working and learning environment.
+
+4.9 Users must not:
+
+- intentionally steal or damage physical property or equipment
+
+- share, delete, destroy or otherwise manipulate or alter original UTS digital information and records, data or software without appropriate authorisation (refer Records Management Policy for data retention obligations)
+
+- violate licensing agreements or engage in any unauthorised use of software or hardware
+
+- facilitate or permit the use of UTS IT resources by unauthorised individuals
+
+- misuse, attempt to misuse or otherwise compromise the UTS network (approval for connection with non-UTS networks must be sought from the CIO in advance of any such connection occurring)
+
+- exploit any vulnerabilities in systems, use any technology designed to locate such vulnerabilities or circumvent security systems
+
+- attempt to create or install any form of malicious software that may affect computing or network equipment
+
+- change operating system configurations on UTS owned and managed devices without prior approval from the Chief Information Security Officer (CISO) (through an IT Service Desk request)
+
+- use any unsanctioned AI system, application or service that has been blocked or restricted following a risk assessment (refer Artificial Intelligence Operations Policy)
+
+- seek to gain unauthorised access or engage in hacking or take advantage of any vulnerability that leads to unauthorised access
+
+- create, possess or distribute illegal content (for example, child pornography) or engage in any illegal activities as defined in Australian legislation (for example, the Crimes Act 1900 (NSW) and the Crimes Act 1914 (Cth)) or pursuant to local laws
+
+- view, possess or distribute any material that shows, promotes or glorifies gender-based violence (for example, pornography) or engage in online behaviour that is in breach of the Code of Conduct, the Student Rights and Responsibilities Policy and the Equity, Inclusion and Respect Policy
+
+- alter, or make adjustments to, computer equipment supplied by UTS without prior authorisation from the UTS delegate (excluding the connection of external peripherals using standard input and output ports available on the device)
+
+- use any file sharing software that has not been approved by UTS (refer Information Security Classification: User Handling Guide (available at ISP framework (SharePoint))
+
+- use virtual private networking (VPN) services or network anonymisers that have not been approved by ITU while connected to, or connecting to, the UTS network
+
+- extend the UTS network by introducing an unauthorised hub, switch, router, wireless access point, or any other service or device that permits more than one device to connect to UTS’s network
+
+- connect a UTS network to a non-UTS network or the internet unless there is an explicit business need and approval from the CISO, and/or
+
+- use software or hardware that causes availability or performance issues for UTS IT resources.
+
+4.10 UTS IT resources must only be used for UTS work, study and activities (hereafter UTS activity) and incidental personal use. Examples of incidental personal use (refer Definitions) include:
+
+- contacting a family member about schedule changes because of a UTS activity or obligation
+
+- making or changing childcare, caring or educational arrangements
+
+- contacting health care professionals, particularly where it relates to UTS activities or absences from these activities, and
+
+- other personal business that has a direct association with, or impact on, UTS activities (for example, UTS club or professional memberships).
+
+4.11 Users are responsible for the maintenance, security and integrity of their individually assigned UTS credentials, access and accounts and must not:
+
+- make their individually assigned UTS credentials available to any other person, and/or
+
+- use another person's login, password or any other authentication without express permission.
+
+Conditions of use 4.12 UTS is not responsible for any inaccuracies in results or output when using IT resources. This precludes obligations relating to accuracy of personal information under the Privacy Policy.
+
+4.13 To protect the university and its users, UTS reserves the right to install and operate filtering and/or network monitoring equipment, software or procedures to prevent unauthorised or unlawful emails or other content that is contrary to legislation, that is incompatible with the objectives of the university or that presents a potential cybersecurity threat.
+
+4.14 Access to and use of UTS IT resources may be restricted or cancelled at the discretion of the university at any time. This may occur, for example, where a user breaches this or other UTS policies, breaches their contract of employment or other obligations to UTS, or where their personal use interferes with the overall operation of UTS IT resources and/or burdens UTS with incremental costs.
+
+4.15 UTS may:
+
+- retain copies of emails and communication via other tools (for example, Microsoft Teams) as part of backup processes for business and recordkeeping needs and as part of any legislated requirements, and/or
+
+- authorise access to emails or other records held in staff allocated accounts where required for the business needs of the university in line with this policy, the Delegations, the Privacy Policy and the Records Management Policy and in accordance with any other procedures, delegations or guidelines approved by the CIO.
+
+4.16 Access to all IT resources will be terminated when a user’s association with UTS ends. Any alternative agreement must be negotiated on a case-by-case basis in line with the Delegations before the user leaves UTS.
+
+Bring your own device (BYOD) use 4.17 Users who have been provided with a UTS device are expected to use this device for work and other UTS activities.
+
+4.18 Personal devices (or bring your own device (BYOD)) may be used to undertake UTS activities, however, the requirements of this policy, the Information Security Policy and the BYOD CIO Information Security Directive (available at ISP framework (SharePoint)) and guidance at Student support must be followed at all times. Unsanctioned AI systems must not be used on personal devices that are also used to undertake UTS activities (refer Artificial Intelligence Operations Policy).

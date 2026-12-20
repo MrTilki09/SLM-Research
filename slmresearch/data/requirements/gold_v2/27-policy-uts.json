@@ -1,0 +1,472 @@
+{
+ "page": "27-policy-uts.txt",
+ "split": "check",
+ "doc_type": "policy",
+ "requirements": [
+  {
+   "quote": "The policies and practices of controlled entities must be equivalent to the standards and expectations outlined in this policy and the Information Security Policy.",
+   "type": "obligation",
+   "party": "controlled entities",
+   "category": "other",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Controlled entities that use UTS IT resources must use this policy or develop their own policy that ensures the requirements of this policy are met.",
+   "type": "obligation",
+   "party": "Controlled entities",
+   "category": "other",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "UTS will apply appropriate security measures and protections to its IT resources in line with the Information Security Policyand the ISP framework (SharePoint).",
+   "type": "obligation",
+   "party": "UTS",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "UTS requires users to act with integrity and respect at all times in line with the Code of Conduct, the Equity, Inclusion and Respect Policy and the Student Rights and Responsibilities Policy.",
+   "type": "obligation",
+   "party": "users",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The Information Technology Unit (ITU) under the Chief Information Officer (CIO) is responsible for the acquisition, management and oversight of IT and IT resources at UTS.",
+   "type": "obligation",
+   "party": "Information Technology Unit (ITU)",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Staff and students (and other users where appropriate) are provided with the following IT resources (which remain the property of UTS):",
+   "type": "obligation",
+   "party": null,
+   "category": "commercial",
+   "deadline": null,
+   "amount": null,
+   "note": "ownership rule: resources remain UTS property"
+  },
+  {
+   "quote": "When acquiring, developing, operationalising and maintaining new and existing IT resources, security risks and all other risks must be identified, assessed and mitigated by ITU, to the extent possible, in line with the Information Security Policy, the Privacy Policy, the Records Management Policy, the Risk Management Policy and the Artificial Intelligence Operations Policy.",
+   "type": "obligation",
+   "party": "ITU",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "No user may acquire or develop IT resources without ITU input and authorisation.",
+   "type": "prohibition",
+   "party": "user",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "In addition, IT procurements must be risk assessed, managed and approved in line with the Procurement Policy, the Supplier Management CIO Information Security Directive (available at ISP framework (SharePoint)) and the Delegations.",
+   "type": "obligation",
+   "party": null,
+   "category": "other",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "ITU will provide training to implement this policy and the ISP framework and to ensure appropriate use of centrally managed IT resources.",
+   "type": "obligation",
+   "party": "ITU",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "ITU may also support or provide input into the development of local-level guidance and business processes for specific applications as appropriate.",
+   "type": "permission",
+   "party": "ITU",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "follow the requirements of the Information Security Policy and the ISP framework (SharePoint) and other procedures, directives and guidelines approved by the CIO and published by ITU",
+   "type": "obligation",
+   "party": "Users",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "undertake all mandatory training",
+   "type": "obligation",
+   "party": "Users",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "access, share, disclose and manage information and data with security front of mind in line with the Information Security Policy, the Records Management Policy, the Data Governance Policy, the Privacy Policy and/or the Guidelines to counter foreign interference in the Australian university sector",
+   "type": "obligation",
+   "party": "Users",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "notify their supervisor of any IT resources that will be taken overseas as part of university travel",
+   "type": "obligation",
+   "party": "Users",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "behave in line with the university’s policies on Conduct, behaviour and integrity, including when participating in online lectures, classes, meetings and examinations",
+   "type": "obligation",
+   "party": "Users",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "maintain professional and respectful communication (for example, when using email or other collaboration tools such as Microsoft Teams or Canvas)",
+   "type": "obligation",
+   "party": "Users",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "behave in a manner conducive to a safe working and learning environment.",
+   "type": "obligation",
+   "party": "Users",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "intentionally steal or damage physical property or equipment",
+   "type": "prohibition",
+   "party": "Users",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "share, delete, destroy or otherwise manipulate or alter original UTS digital information and records, data or software without appropriate authorisation",
+   "type": "prohibition",
+   "party": "Users",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "violate licensing agreements or engage in any unauthorised use of software or hardware",
+   "type": "prohibition",
+   "party": "Users",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "facilitate or permit the use of UTS IT resources by unauthorised individuals",
+   "type": "prohibition",
+   "party": "Users",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "misuse, attempt to misuse or otherwise compromise the UTS network",
+   "type": "prohibition",
+   "party": "Users",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "approval for connection with non-UTS networks must be sought from the CIO in advance of any such connection occurring",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": "in advance of any such connection occurring",
+   "amount": null
+  },
+  {
+   "quote": "exploit any vulnerabilities in systems, use any technology designed to locate such vulnerabilities or circumvent security systems",
+   "type": "prohibition",
+   "party": "Users",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "attempt to create or install any form of malicious software that may affect computing or network equipment",
+   "type": "prohibition",
+   "party": "Users",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "change operating system configurations on UTS owned and managed devices without prior approval from the Chief Information Security Officer (CISO) (through an IT Service Desk request)",
+   "type": "prohibition",
+   "party": "Users",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "use any unsanctioned AI system, application or service that has been blocked or restricted following a risk assessment",
+   "type": "prohibition",
+   "party": "Users",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "seek to gain unauthorised access or engage in hacking or take advantage of any vulnerability that leads to unauthorised access",
+   "type": "prohibition",
+   "party": "Users",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "create, possess or distribute illegal content (for example, child pornography) or engage in any illegal activities as defined in Australian legislation (for example, the Crimes Act 1900 (NSW) and the Crimes Act 1914 (Cth)) or pursuant to local laws",
+   "type": "prohibition",
+   "party": "Users",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "view, possess or distribute any material that shows, promotes or glorifies gender-based violence (for example, pornography) or engage in online behaviour that is in breach of the Code of Conduct, the Student Rights and Responsibilities Policy and the Equity, Inclusion and Respect Policy",
+   "type": "prohibition",
+   "party": "Users",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "alter, or make adjustments to, computer equipment supplied by UTS without prior authorisation from the UTS delegate (excluding the connection of external peripherals using standard input and output ports available on the device)",
+   "type": "prohibition",
+   "party": "Users",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "use any file sharing software that has not been approved by UTS",
+   "type": "prohibition",
+   "party": "Users",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "use virtual private networking (VPN) services or network anonymisers that have not been approved by ITU while connected to, or connecting to, the UTS network",
+   "type": "prohibition",
+   "party": "Users",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "extend the UTS network by introducing an unauthorised hub, switch, router, wireless access point, or any other service or device that permits more than one device to connect to UTS’s network",
+   "type": "prohibition",
+   "party": "Users",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "connect a UTS network to a non-UTS network or the internet unless there is an explicit business need and approval from the CISO",
+   "type": "prohibition",
+   "party": "Users",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "use software or hardware that causes availability or performance issues for UTS IT resources.",
+   "type": "prohibition",
+   "party": "Users",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "UTS IT resources must only be used for UTS work, study and activities (hereafter UTS activity) and incidental personal use.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Users are responsible for the maintenance, security and integrity of their individually assigned UTS credentials, access and accounts",
+   "type": "obligation",
+   "party": "Users",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "make their individually assigned UTS credentials available to any other person",
+   "type": "prohibition",
+   "party": "Users",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "use another person's login, password or any other authentication without express permission.",
+   "type": "prohibition",
+   "party": "Users",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "UTS is not responsible for any inaccuracies in results or output when using IT resources.",
+   "type": "obligation",
+   "party": "UTS",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null,
+   "note": "disclaimer (Clarification v2.2)"
+  },
+  {
+   "quote": "To protect the university and its users, UTS reserves the right to install and operate filtering and/or network monitoring equipment, software or procedures to prevent unauthorised or unlawful emails or other content that is contrary to legislation, that is incompatible with the objectives of the university or that presents a potential cybersecurity threat.",
+   "type": "permission",
+   "party": "UTS",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Access to and use of UTS IT resources may be restricted or cancelled at the discretion of the university at any time.",
+   "type": "permission",
+   "party": "university",
+   "category": "penalties",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "retain copies of emails and communication via other tools (for example, Microsoft Teams) as part of backup processes for business and recordkeeping needs and as part of any legislated requirements",
+   "type": "permission",
+   "party": "UTS",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "authorise access to emails or other records held in staff allocated accounts where required for the business needs of the university in line with this policy, the Delegations, the Privacy Policy and the Records Management Policy and in accordance with any other procedures, delegations or guidelines approved by the CIO.",
+   "type": "permission",
+   "party": "UTS",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Access to all IT resources will be terminated when a user’s association with UTS ends.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": "when a user’s association with UTS ends",
+   "amount": null
+  },
+  {
+   "quote": "Any alternative agreement must be negotiated on a case-by-case basis in line with the Delegations before the user leaves UTS.",
+   "type": "obligation",
+   "party": null,
+   "category": "other",
+   "deadline": "before the user leaves UTS",
+   "amount": null
+  },
+  {
+   "quote": "Users who have been provided with a UTS device are expected to use this device for work and other UTS activities.",
+   "type": "obligation",
+   "party": "Users",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Personal devices (or bring your own device (BYOD)) may be used to undertake UTS activities",
+   "type": "permission",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "the requirements of this policy, the Information Security Policy and the BYOD CIO Information Security Directive (available at ISP framework (SharePoint)) and guidance at Student support must be followed at all times.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Unsanctioned AI systems must not be used on personal devices that are also used to undertake UTS activities",
+   "type": "prohibition",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  }
+ ],
+ "traps": [
+  {
+   "type": "background",
+   "quote": "This policy applies in all cases where UTS IT resources are used (for example, the UTS Housing Service).",
+   "note": "scope statement"
+  },
+  {
+   "type": "background",
+   "quote": "This policy does not seek to put restrictions on the types of IT resources used at UTS but, rather, aims to ensure that the use of IT resources is legal, legitimate and consistent with the requirements of this and other UTS policies.",
+   "note": "statement of aim"
+  },
+  {
+   "type": "background",
+   "quote": "Access to UTS IT resources is provided for the purposes of work, study and research and, where appropriate, incidental personal use, noting that:",
+   "note": "describes provision; the binding use rule is in 4.10"
+  },
+  {
+   "type": "background",
+   "quote": "provision, allocation and access will reflect the users’ level, work area and access requirements",
+   "note": "describes how access is allocated"
+  },
+  {
+   "type": "background",
+   "quote": "IT resources may be unavailable from time to time for either planned or unforeseen circumstances.",
+   "note": "'may' as possibility"
+  },
+  {
+   "type": "background",
+   "quote": "The use of UTS IT resources for personal use (incidental or otherwise) may result in UTS holding personal information about the user (and/or others) and other personal data which may then be:",
+   "note": "consequence ('may result in')"
+  },
+  {
+   "type": "heading",
+   "quote": "User obligations",
+   "note": "section heading"
+  },
+  {
+   "type": "example",
+   "quote": "Examples of incidental personal use (refer Definitions) include:",
+   "note": "introduces illustrative examples"
+  },
+  {
+   "type": "example",
+   "quote": "This may occur, for example, where a user breaches this or other UTS policies, breaches their contract of employment or other obligations to UTS, or where their personal use interferes with the overall operation of UTS IT resources and/or burdens UTS with incremental costs.",
+   "note": "illustrates when access may be restricted"
+  }
+ ]
+}

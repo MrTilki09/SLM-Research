@@ -1,0 +1,411 @@
+{
+ "page": "17-policy-ufl.txt",
+ "split": "fresh",
+ "doc_type": "policy",
+ "requirements": [
+  {
+   "quote": "All users of UF IT resources must comply with Policy 1-006, Responsible Use of Artificial Intelligence (\"AI\"), when using AI in connection with educational activities, job responsibilities, research or instruction.",
+   "type": "obligation",
+   "section": "4.1",
+   "party": "All users of UF IT resources",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Users are responsible for verifying that any IT tools, technology, or services, including AI, are approved by UF before being used with UF data or to conduct UF business.",
+   "type": "obligation",
+   "section": "4.1",
+   "party": "Users",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Incidental personal use of UF IT resources is permitted, provided such use does not interfere with UF responsibilities, does not consume significant resources, and does not violate applicable laws or UF regulations, policies or guidelines.",
+   "type": "permission",
+   "section": "4.1",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Supervisors may impose additional limitations on non-work-related use in accordance with standard supervisory practices.",
+   "type": "permission",
+   "section": "4.1",
+   "party": "Supervisors",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "UF IT resources may not be used for personal commercial purposes or for personal financial or other gain.",
+   "type": "prohibition",
+   "section": "4.1",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Users may not use UF IT resources to gain unauthorized access to, or impair or damage the operation of, computers, networks or other IT resources, whether owned by UF or others.",
+   "type": "prohibition",
+   "section": "4.1",
+   "party": "Users",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Prohibited activities include blocking, intercepting, or sniffing of communications",
+   "type": "prohibition",
+   "section": "4.1",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "running, installing or sharing malicious software",
+   "type": "prohibition",
+   "section": "4.1",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "attempting to circumvent data protection or other security measures.",
+   "type": "prohibition",
+   "section": "4.1",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "UF IT resources may not be used to access, create, store, or distribute pornographic material, except where such use has been pre-approved for legitimate academic or research purposes in accordance with applicable UF regulations, policies and guidance.",
+   "type": "prohibition",
+   "section": "4.1",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Users are responsible for safeguarding credentials",
+   "type": "obligation",
+   "section": "4.2",
+   "party": "Users",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "complying with all UF information security requirements, including protecting passwords and other authentication or security mechanisms and following \"safe computing\" practices.",
+   "type": "obligation",
+   "section": "4.2",
+   "party": "Users",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Users are responsible for any activity conducted using their accounts",
+   "type": "obligation",
+   "section": "4.2",
+   "party": "Users",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "it is vital that users do not share their credentials or access.",
+   "type": "prohibition",
+   "section": "4.2",
+   "party": "users",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "'it is vital' read as a binding rule, not a hedge (v2 #10)"
+  },
+  {
+   "quote": "Likewise, users must never use another individual's account or password.",
+   "type": "prohibition",
+   "section": "4.2",
+   "party": "users",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Suspected compromise of credentials or unauthorized account activity must be reported without delay.",
+   "type": "obligation",
+   "section": "4.2",
+   "party": null,
+   "category": "technical",
+   "deadline": "without delay",
+   "amount": null
+  },
+  {
+   "quote": "If a user thinks their credentials have been stolen or compromised, they must report it immediately to the UF Computing Help Desk.",
+   "type": "obligation",
+   "section": "4.2",
+   "party": "user",
+   "category": "technical",
+   "deadline": "immediately",
+   "amount": null
+  },
+  {
+   "quote": "Users are responsible for obtaining appropriate authorization prior to accessing UF IT resources.",
+   "type": "obligation",
+   "section": "4.2",
+   "party": "Users",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Users may not share access to UF data or UF IT resources, including usernames and passwords, multi-factor authentication (\"MFA\") credentials, Application Programming Interface (\"API\") secrets, or any other access mechanism, with systems, software or services that have not been approved for use by UF, including cloud services and AI agents.",
+   "type": "prohibition",
+   "section": "4.2",
+   "party": "Users",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Users must not use UF IT resources in a manner that disrupts access for others.",
+   "type": "prohibition",
+   "section": "4.2",
+   "party": "Users",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The unit responsible for administering the applicable UF IT resource will determine whether a specific use is considered normal, excessive or disruptive.",
+   "type": "obligation",
+   "section": "4.2",
+   "party": "The unit responsible for administering the applicable UF IT resource",
+   "category": "other",
+   "deadline": null,
+   "amount": null,
+   "note": "'will' binding a named party in a policy (v3)"
+  },
+  {
+   "quote": "UF cannot guarantee complete security and confidentiality.",
+   "type": "obligation",
+   "section": "4.2",
+   "party": "UF",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null,
+   "note": "disclaimer (v2 #2)"
+  },
+  {
+   "quote": "UF may monitor or access communications, files, and other records associated with specific users of IT resources without notice to the user when permitted under applicable law or UF regulations, policies or guidelines.",
+   "type": "permission",
+   "section": "4.2",
+   "party": "UF",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Users are not authorized to determine what records are public",
+   "type": "prohibition",
+   "section": "4.3",
+   "party": "Users",
+   "category": "other",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "or to release records.",
+   "type": "prohibition",
+   "section": "4.3",
+   "party": "Users",
+   "category": "other",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "All public records requests must be referred to UF Public Records Center for coordination, review and response.",
+   "type": "obligation",
+   "section": "4.3",
+   "party": null,
+   "category": "other",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "UF records must be retained and disposed of in accordance with applicable public records laws, state retention periods and UF records management requirements.",
+   "type": "obligation",
+   "section": "4.3",
+   "party": null,
+   "category": "other",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Users are responsible for complying with these requirements.",
+   "type": "obligation",
+   "section": "4.3",
+   "party": "Users",
+   "category": "other",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Only Network Service Providers authorized by the Chief Information Officer are allowed to implement network infrastructure, including hubs, switches, routers, network firewalls and wireless access points.",
+   "type": "prohibition",
+   "section": "4.4",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "'only X are allowed' read as a restriction on everyone else"
+  },
+  {
+   "quote": "Users may not implement or provide alternate methods of access to UF IT resources, including through modems, virtual private networks (\"VPNs\"), or by operating or providing network infrastructure services such as Domain Name Systems (\"DNS\") or Dynamic Host Control Protocols (\"DHCP\"), unless expressly authorized by UF.",
+   "type": "prohibition",
+   "section": "4.4",
+   "party": "Users",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Users are strictly prohibited from impersonating other individuals or entities or engaging in spoofing activities while conducting UF business or using UF IT resources.",
+   "type": "prohibition",
+   "section": "4.5",
+   "party": "Users",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Sending communications under another individual's identity or falsified credentials",
+   "type": "prohibition",
+   "section": "4.5",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Creating fake accounts or profiles using another individual's name or likeness",
+   "type": "prohibition",
+   "section": "4.5",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Misrepresenting one's identity, role or authority in communications",
+   "type": "prohibition",
+   "section": "4.5",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Using spoofed email addresses, domains or digital signatures",
+   "type": "prohibition",
+   "section": "4.5",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Impersonating UF officials, departments or external entities",
+   "type": "prohibition",
+   "section": "4.5",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "All communications conducted using UF IT resources must accurately represent the sender's identity and organizational affiliation.",
+   "type": "obligation",
+   "section": "4.5",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  }
+ ],
+ "traps": [
+  {
+   "type": "background",
+   "quote": "This Policy applies to all users of UF IT resources, regardless of affiliation with UF, and regardless of the location from which such resources are accessed or used.",
+   "note": "scope"
+  },
+  {
+   "type": "definition",
+   "quote": "AI System means a machine-based system that, for explicit or implicit objectives, infers, from the input it receives, how to generate outputs such as predictions, content, recommendations or decisions that can influence physical or virtual environments.",
+   "note": "definition"
+  },
+  {
+   "type": "definition",
+   "quote": "Information System means a discrete set of information resources organized for the collection, processing, maintenance, use, sharing, dissemination or disposition of information.",
+   "note": "definition"
+  },
+  {
+   "type": "background",
+   "quote": "In doing so, UF must protect the integrity, security and functionality of its IT resources.",
+   "note": "purpose statement of the issuer, not a duty placed on a user"
+  },
+  {
+   "type": "hedge",
+   "quote": "Questions regarding appropriate use of a system should be directed to the relevant IT support unit or the UF Computing Help Desk.",
+   "note": "should"
+  },
+  {
+   "type": "hedge",
+   "quote": "Users of UF IT resources should be aware that use of such resources is not private.",
+   "note": "should be aware"
+  },
+  {
+   "type": "background",
+   "quote": "the normal operation and maintenance of its IT resources may require activities such as data backup, caching, logging, and monitoring of general usage patterns and other activities necessary or convenient for the provision of service.",
+   "note": "may = possibility"
+  },
+  {
+   "type": "reference",
+   "quote": "Such activities are governed by the Monitoring of IT Resources Policy, which establishes the criteria and approval requirements for such monitoring.",
+   "note": "points to another policy"
+  },
+  {
+   "type": "hedge",
+   "quote": "Users should be aware that most written communications concerning UF matters are public records, regardless of whether UF IT resources are used, and may be subject to disclosure upon request.",
+   "note": "should be aware"
+  },
+  {
+   "type": "hedge",
+   "quote": "Questions regarding records retention and disposition should be directed to University Records Management.",
+   "note": "should"
+  },
+  {
+   "type": "background",
+   "quote": "Any uncoordinated installation of network infrastructure may result in disruption to this network and UF IT resources.",
+   "note": "consequence"
+  },
+  {
+   "type": "background",
+   "quote": "Prohibited activities include, but are not limited to:",
+   "note": "lead-in; list items carry the prohibitions"
+  },
+  {
+   "type": "background",
+   "quote": "Violations may result in disciplinary action up to and including termination in accordance with applicable UF regulations, policies and guidelines, and may be referred to law enforcement where appropriate.",
+   "note": "consequence (v2 #7)"
+  }
+ ]
+}

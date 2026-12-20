@@ -1,0 +1,764 @@
+{
+ "page": "16-contract-commonpaper-psa.txt",
+ "split": "fresh",
+ "doc_type": "contract",
+ "requirements": [
+  {
+   "quote": "Customer or its Affiliates may enter SOWs with Provider.",
+   "type": "permission",
+   "section": "1.1",
+   "party": "Customer or its Affiliates",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Provider will perform the Services as detailed in an applicable SOW.",
+   "type": "obligation",
+   "section": "1.1",
+   "party": "Provider",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Each SOW together with the Key Terms and Standard Terms will constitute a separate agreement.",
+   "type": "obligation",
+   "section": "1.1",
+   "party": null,
+   "category": "commercial",
+   "deadline": null,
+   "amount": null,
+   "note": "legal effect (v2 #3)"
+  },
+  {
+   "quote": "Provider will comply with Customer Policies, if any.",
+   "type": "obligation",
+   "section": "1.1",
+   "party": "Provider",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Customer will reasonably cooperate with Provider to allow the performance of Services.",
+   "type": "obligation",
+   "section": "1.2",
+   "party": "Customer",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Provider is not responsible for an inability to perform the Services caused by Customer's failure to cooperate as reasonably requested.",
+   "type": "obligation",
+   "section": "1.2",
+   "party": "Provider",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null,
+   "note": "allocation of risk (v2 #2)"
+  },
+  {
+   "quote": "Provider will provide its own equipment and tools to perform the Services.",
+   "type": "obligation",
+   "section": "1.2",
+   "party": "Provider",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Provider or Customer may amend any SOW by entering a Change Order.",
+   "type": "permission",
+   "section": "1.3",
+   "party": "Provider or Customer",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "If a party requests a Change Order, the other party will review and consider the proposed changes in good faith",
+   "type": "obligation",
+   "section": "1.3",
+   "party": "the other party",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "respond to the Change Order request within a reasonable timeframe",
+   "type": "obligation",
+   "section": "1.3",
+   "party": "the other party",
+   "category": "schedule",
+   "deadline": "within a reasonable timeframe",
+   "amount": null
+  },
+  {
+   "quote": "a Change Order will not be binding until Provider and Customer agree in writing on the Change Order.",
+   "type": "obligation",
+   "section": "1.3",
+   "party": null,
+   "category": "commercial",
+   "deadline": null,
+   "amount": null,
+   "note": "amendments only in writing (v2 #3)"
+  },
+  {
+   "quote": "If according to the SOW Deliverables are subject to this section, Customer will be deemed to have approved a Deliverable if Customer does not reject the Deliverable within the Rejection Period.",
+   "type": "obligation",
+   "section": "1.4",
+   "party": "Customer",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null,
+   "note": "deadline null: Rejection Period is defined elsewhere"
+  },
+  {
+   "quote": "If Customer rejects a Deliverable, Customer must notify Provider in writing with reasonable detail about why the Deliverable did not meet the requirements in the SOW.",
+   "type": "obligation",
+   "section": "1.4",
+   "party": "Customer",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Provider will correct the issue and resubmit the Deliverable within the Resubmission Period.",
+   "type": "obligation",
+   "section": "1.4",
+   "party": "Provider",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Provider may use Subcontractors to perform the Services only with Customer's prior permission.",
+   "type": "permission",
+   "section": "1.5",
+   "party": "Provider",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "However, Provider may use its Affiliates to perform Services without Customer's prior permission.",
+   "type": "permission",
+   "section": "1.5",
+   "party": "Provider",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "If Provider uses Subcontractors to perform Services, Provider is responsible for (a) all acts and omissions of its Subcontractors",
+   "type": "obligation",
+   "section": "1.5",
+   "party": "Provider",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "(b) ensuring its Subcontractors' compliance with this Agreement and the applicable SOW",
+   "type": "obligation",
+   "section": "1.5",
+   "party": "Provider",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "(c) making all payments owed to its Subcontractors for their portion of the Services.",
+   "type": "obligation",
+   "section": "1.5",
+   "party": "Provider",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Customer will comply with Customer Obligations, if any.",
+   "type": "obligation",
+   "section": "1.6",
+   "party": "Customer",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Except for Pre-Existing Materials and Third-Party Materials, Provider assigns all right, title, and interest in the Deliverables (if any) to Customer at the Time of Assignment.",
+   "type": "obligation",
+   "section": "2.1",
+   "party": "Provider",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Upon the Time of Assignment, Provider will assert no rights over such Deliverables.",
+   "type": "prohibition",
+   "section": "2.1",
+   "party": "Provider",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Provider may copy, display, modify, and use Customer Materials only as needed to provide the Services.",
+   "type": "permission",
+   "section": "2.2",
+   "party": "Provider",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Customer is responsible for the accuracy and content of Customer Materials.",
+   "type": "obligation",
+   "section": "2.2",
+   "party": "Customer",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "To the extent Provider incorporates Pre-Existing Materials into Deliverables, Provider grants Customer a non-exclusive, non-transferrable, perpetual, irrevocable, worldwide license to use Pre-Existing Materials only as necessary to use the Deliverables according to this Agreement.",
+   "type": "obligation",
+   "section": "2.3",
+   "party": "Provider",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Provider may incorporate Third-Party Materials into Deliverables only if allowed in the SOW and as authorized by Customer in writing (including by email).",
+   "type": "permission",
+   "section": "2.4",
+   "party": "Provider",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Provider is responsible for obtaining all rights, licenses, consents, approvals, and authorizations necessary to use and incorporate the Third-Party Materials procured by Provider and incorporated into the Deliverables.",
+   "type": "obligation",
+   "section": "2.4",
+   "party": "Provider",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "This includes securing the ability to grant Customer rights in the Deliverables under this Agreement and ensuring that Customer has all rights necessary in these Provider-procured Third-Party Materials so that Customer may use Deliverables according to this Agreement.",
+   "type": "obligation",
+   "section": "2.4",
+   "party": "Provider",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Customer is responsible for obtaining all rights, licenses, consents, approvals, and authorizations necessary to use and incorporate the Third-Party Materials procured by Customer and incorporated into the Deliverables.",
+   "type": "obligation",
+   "section": "2.4",
+   "party": "Customer",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "This includes securing the ability to grant Provider rights in the Customer-procured Third-Party Materials so Provider can incorporate these Third-Party Materials into Deliverables.",
+   "type": "obligation",
+   "section": "2.4",
+   "party": "Customer",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Provider will reasonably assist Customer in obtaining the necessary rights, licenses, consents, approvals, and authorizations for the Third-Party Materials that Provider recommends but that Customer procures.",
+   "type": "obligation",
+   "section": "2.4",
+   "party": "Provider",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Customer may, but is not required to, give Provider Feedback",
+   "type": "permission",
+   "section": "2.5",
+   "party": "Customer",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "in which case Customer gives Feedback \"AS IS\"",
+   "type": "obligation",
+   "section": "2.5",
+   "party": "Customer",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null,
+   "note": "disclaimer (v2 #2)"
+  },
+  {
+   "quote": "Provider may use all Feedback freely without any restriction or obligation.",
+   "type": "permission",
+   "section": "2.5",
+   "party": "Provider",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Provider may collect and analyze Usage Data",
+   "type": "permission",
+   "section": "2.5",
+   "party": "Provider",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Provider may freely use Usage Data to maintain, improve, and enhance Provider's products and services without restriction or obligation.",
+   "type": "permission",
+   "section": "2.5",
+   "party": "Provider",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "However, Provider may only share Usage Data with others if the Usage Data is aggregated and does not identify Customer.",
+   "type": "permission",
+   "section": "2.5",
+   "party": "Provider",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Except for (a) Customer's ownership of Deliverables (if any) under Section 2.1 (Deliverables); (b) Provider's rights to use Customer Materials in Section 2.2 (Customer Materials); and (c) Customer's rights to Pre-Existing Materials in Section 2.3 (Pre-Existing Materials), neither party transfers any rights in any of their products, data, or any other intellectual property.",
+   "type": "obligation",
+   "section": "2.6",
+   "party": "neither party",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null,
+   "note": "no licence granted (v2 #3)"
+  },
+  {
+   "quote": "If the parties have a DPA, each party will comply with its obligations in the DPA",
+   "type": "obligation",
+   "section": "3.1",
+   "party": "each party",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "the terms of the DPA will control each party's rights and obligations as to Personal Data",
+   "type": "obligation",
+   "section": "3.1",
+   "party": null,
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "the terms of the DPA will control in the event of any conflict with this Agreement.",
+   "type": "obligation",
+   "section": "3.1",
+   "party": null,
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Provider will comply with the Security Policy, if any.",
+   "type": "obligation",
+   "section": "3.2",
+   "party": "Provider",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Unless the currency is specified in the SOW, all Fees are in U.S. Dollars and are exclusive of taxes.",
+   "type": "obligation",
+   "section": "4.1",
+   "party": null,
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Except for the prorated refund of prepaid Fees allowed with specific termination rights, Fees are non-refundable.",
+   "type": "obligation",
+   "section": "4.1",
+   "party": null,
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Provider will send invoices for Fees as described in the SOW.",
+   "type": "obligation",
+   "section": "4.1",
+   "party": "Provider",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Customer will pay Provider the Fees and taxes in each invoice in U.S. Dollars, unless the SOW specifies a different currency, within the Payment Period.",
+   "type": "obligation",
+   "section": "4.2",
+   "party": "Customer",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null,
+   "note": "deadline null: Payment Period defined elsewhere"
+  },
+  {
+   "quote": "Customer is responsible for all duties, taxes, and levies that apply to Fees, including sales, use, VAT, GST, or withholding, that Provider itemizes and includes in an invoice.",
+   "type": "obligation",
+   "section": "4.3",
+   "party": "Customer",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "However, Customer is not responsible for Provider's income taxes.",
+   "type": "obligation",
+   "section": "4.3",
+   "party": "Customer",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "If Customer has a good-faith disagreement about the amounts charged on an invoice, Customer must notify Provider about the dispute during the Payment Period for the invoice",
+   "type": "obligation",
+   "section": "4.4",
+   "party": "Customer",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "must pay all undisputed amounts on time",
+   "type": "obligation",
+   "section": "4.4",
+   "party": "Customer",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The parties will work together to resolve the dispute within 15 days after the end of the Payment Period.",
+   "type": "obligation",
+   "section": "4.4",
+   "party": "The parties",
+   "category": "commercial",
+   "deadline": "within 15 days after the end of the Payment Period",
+   "amount": null
+  },
+  {
+   "quote": "If no resolution is agreed, each party may pursue any remedies available under the Agreement, the applicable SOW, or Applicable Laws.",
+   "type": "permission",
+   "section": "4.4",
+   "party": "each party",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "This Agreement will start on the Effective Date and continue until 12 months have elapsed since the end of the latest SOW Term end date.",
+   "type": "obligation",
+   "section": "5.1",
+   "party": null,
+   "category": "schedule",
+   "deadline": "12 months",
+   "amount": null
+  },
+  {
+   "quote": "Either party may terminate this Agreement or an SOW immediately if the other party (i) fails to cure a material breach of the Agreement or SOW within 30 days after receiving notice of the breach; (ii) materially breaches the Agreement or SOW in a manner that cannot be cured; (iii) dissolves or stops conducting business without a successor; (iv) makes an assignment for the benefit of creditors; or (v) becomes the debtor in insolvency, receivership, or bankruptcy proceedings that continue for more than 60 days.",
+   "type": "permission",
+   "section": "5.2(a)",
+   "party": "Either party",
+   "category": "penalties",
+   "deadline": "within 30 days after receiving notice of the breach",
+   "amount": null,
+   "note": "(i)-(v) are alternative conditions of one right -> one item"
+  },
+  {
+   "quote": "Either party may terminate an affected SOW immediately if a Force Majeure Event prevents Provider from providing the Services for 30 or more consecutive days.",
+   "type": "permission",
+   "section": "5.2(b)",
+   "party": "Either party",
+   "category": "penalties",
+   "deadline": "30 or more consecutive days",
+   "amount": null
+  },
+  {
+   "quote": "Either party may terminate this Agreement for any or no reason if there are no active SOWs.",
+   "type": "permission",
+   "section": "5.2(c)",
+   "party": "Either party",
+   "category": "penalties",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "A party must notify the other of its reason for termination.",
+   "type": "obligation",
+   "section": "5.2(d)",
+   "party": "A party",
+   "category": "penalties",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Termination of the Agreement pursuant to Section 5.2(a) or the Key Terms will automatically terminate all SOWs.",
+   "type": "obligation",
+   "section": "5.3",
+   "party": null,
+   "category": "penalties",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Provider will no longer have to provide the Services.",
+   "type": "permission",
+   "section": "5.3",
+   "party": "Provider",
+   "category": "penalties",
+   "deadline": null,
+   "amount": null,
+   "note": "no-duty statement (v2 #4)"
+  },
+  {
+   "quote": "Each Recipient will return or destroy Discloser's Confidential Information in its possession or control.",
+   "type": "obligation",
+   "section": "5.3",
+   "party": "Each Recipient",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Except where Customer terminates pursuant to Section 5.2(a), Provider will submit a final invoice for all outstanding Fees accrued before termination",
+   "type": "obligation",
+   "section": "5.3",
+   "party": "Provider",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Customer will pay the invoice according to Section 4 (Payment & Taxes).",
+   "type": "obligation",
+   "section": "5.3",
+   "party": "Customer",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Except where Provider terminates pursuant to Section 5.2(a), Provider will issue a refund for any unearned, prepaid Fees.",
+   "type": "obligation",
+   "section": "5.3",
+   "party": "Provider",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The following sections will survive expiration or termination of the Agreement: Section 2.1 (Deliverables), Section 2.3 (Pre-Existing Materials), Section 2.5 (Feedback and Usage Data), Section 2.6 (Reservation of Rights), Section 4 (Payment & Taxes) for fees accrued or payable before expiration or termination, Section 5.3 (Effect of Termination), Section 5.4 (Survival), Section 6 (Representations & Warranties), Section 7 (Disclaimer of Warranties), Section 8 (Limitation of Liability), Section 9 (Indemnification), Section 10 (Insurance) for the time period specified, Section 11 (Confidentiality), Section 12 (General Terms), Section 13 (Definitions), and the portions of a Cover Page referenced by these sections.",
+   "type": "obligation",
+   "section": "5.4",
+   "party": null,
+   "category": "commercial",
+   "deadline": null,
+   "amount": null,
+   "note": "survival (v2 #3)"
+  },
+  {
+   "quote": "Each Recipient may retain Discloser's Confidential Information in accordance with its standard backup or record retention policies maintained in the ordinary course of business or as required by Applicable Laws",
+   "type": "permission",
+   "section": "5.4",
+   "party": "Each Recipient",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "in which case Section 3 (Privacy & Security) and Section 11 (Confidentiality) will continue to apply to retained Confidential Information.",
+   "type": "obligation",
+   "section": "5.4",
+   "party": null,
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "it has the legal power and authority to enter into this Agreement",
+   "type": "obligation",
+   "section": "6.1",
+   "party": "Each party",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "it is duly organized, validly existing, and in good standing under the Applicable Laws of the jurisdiction of its origin",
+   "type": "obligation",
+   "section": "6.1",
+   "party": "Each party",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "it will comply with all Applicable Laws in performing its obligations or exercising its rights in this Agreement",
+   "type": "obligation",
+   "section": "6.1",
+   "party": "Each party",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "it will comply with the Additional Warranties",
+   "type": "obligation",
+   "section": "6.1",
+   "party": "Each party",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Provider's use of Customer Materials and Customer-procured Third-Party Materials under this Agreement does not and will not infringe or misappropriate anyone else's copyright, trademark, trade secret, or right of publicity",
+   "type": "obligation",
+   "section": "6.2",
+   "party": "Customer",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "it has all rights necessary to provide Customer Materials and Customer-procured Third-Party Materials under Section 2.",
+   "type": "obligation",
+   "section": "6.2",
+   "party": "Customer",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "it will perform the Services in a timely, competent, and professional manner",
+   "type": "obligation",
+   "section": "6.3",
+   "party": "Provider",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "the Deliverables (if any, however excluding Customer Materials and Customer-procured Third-Party Materials) do not and will not infringe or misappropriate anyone else's copyright, trademark, trade secret, or right of publicity",
+   "type": "obligation",
+   "section": "6.3",
+   "party": "Provider",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "the Deliverables (if any) will conform to the requirements in the SOW",
+   "type": "obligation",
+   "section": "6.3",
+   "party": "Provider",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "it has all rights necessary to perform the Services and convey the Deliverables (if any, however excluding Customer Materials and Customer-procured Third-Party Materials) under Section 2 (Intellectual Property).",
+   "type": "obligation",
+   "section": "6.3",
+   "party": "Provider",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "If Provider breaches the warranty in Section 6.3(c), Customer must give Provider notice (with enough detail for Provider to understand or replicate the issue) within 45 days of discovering the issue.",
+   "type": "obligation",
+   "section": "6.4",
+   "party": "Customer",
+   "category": "commercial",
+   "deadline": "within 45 days of discovering the issue",
+   "amount": null
+  },
+  {
+   "quote": "Within 45 days of receiving sufficient details of the warranty issue, Provider will reperform the Services.",
+   "type": "obligation",
+   "section": "6.4",
+   "party": "Provider",
+   "category": "technical",
+   "deadline": "Within 45 days of receiving sufficient details of the warranty issue",
+   "amount": null
+  },
+  {
+   "quote": "If Provider cannot resolve the issue, Customer may terminate the affected SOW",
+   "type": "permission",
+   "section": "6.4",
+   "party": "Customer",
+   "category": "penalties",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Provider will pay to Customer a prorated refund of prepaid Fees for the remainder of the SOW Term.",
+   "type": "obligation",
+   "section": "6.4",
+   "party": "Provider",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Provider's reperformance obligations and Customer's termination right are Customer's only remedies if Provider does not meet the warranty in Section 6.3(c).",
+   "type": "obligation",
+   "section": "6.4",
+   "party": null,
+   "category": "commercial",
+   "deadline": null,
+   "amount": null,
+   "note": "limitation of remedies (v2 #2)"
+  }
+ ],
+ "traps": [
+  {
+   "type": "definition",
+   "quote": "If a Customer Affiliate enters an SOW with Provider, references to Customer in the SOW, Key Terms, or Standard Terms will mean that Affiliate for that agreement.",
+   "note": "'will mean' defines a term"
+  },
+  {
+   "type": "background",
+   "quote": "Each party represents and warrants to the other that:",
+   "note": "lead-in; the list items carry the warranties"
+  },
+  {
+   "type": "background",
+   "quote": "Upon any expiration or termination:",
+   "note": "lead-in; the list items carry the effects"
+  }
+ ]
+}

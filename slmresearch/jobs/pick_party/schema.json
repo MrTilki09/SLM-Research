@@ -1,0 +1,8 @@
+{
+  "type": "object",
+  "properties": {
+    "party": {"type": "string", "enum": ["none"]}
+  },
+  "required": ["party"],
+  "additionalProperties": false
+}

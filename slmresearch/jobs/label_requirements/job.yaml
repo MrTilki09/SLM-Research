@@ -1,0 +1,9 @@
+name: label_requirements
+description: Code splits a tender, contract, policy or regulation into units (clauses or sentences); the model gives each unit one label from a closed list. Units labelled obligation, permission or prohibition are kept as requirements, with the unit as the quote and the label as the type.
+inputs: [clause, sentence]
+unit: clauses
+prompt: prompt.md
+schema: schema.json
+checks: checks.py
+model_settings:
+  temperature: 0

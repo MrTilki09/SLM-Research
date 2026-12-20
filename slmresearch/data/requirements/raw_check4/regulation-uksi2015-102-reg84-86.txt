@@ -1,0 +1,149 @@
+The Public Contracts Regulations 2015 (SI 2015/102) - excerpt: regulations 84 and 86 (as made)
+
+Reporting and documentation requirements
+
+Individual reports
+
+84.—(1) For every contract or framework agreement covered by this Part, and every time a dynamic purchasing system is established, contracting authorities shall draw up a written report which shall include at least the following:—
+
+(a) the name and address of the contracting authority, the subject-matter and value of the contract, framework agreement or dynamic purchasing system;
+
+(b) where applicable, the results of the qualitative selection and reduction of numbers pursuant to regulations 65 and 66, namely:—
+
+(i) the names of the selected candidates or tenderers and the reasons for their selection;
+
+(ii) the names of the rejected candidates or tenderers and the reasons for their rejection;
+
+(c) the reasons for the rejection of tenders found to be abnormally low;
+
+(d) the name of the successful tenderer and the reasons why its tender was selected and, where known—
+
+(i) the share (if any) of the contract or framework agreement which the successful tenderer intends to subcontract to third parties, and
+
+(ii) the names of the main contractor's subcontractors (if any);
+
+(e) for competitive procedures with negotiation and competitive dialogues, the circumstances as laid down in regulation 26 which justify the use of those procedures;
+
+(f) for negotiated procedures without prior publication, the circumstances referred to in regulation 32 which justify the use of this procedure;
+
+(g) where applicable, the reasons why the contracting authority has decided not to award a contract or framework agreement or to establish a dynamic purchasing system;
+
+(h) where applicable, the reasons why means of communication other than electronic means have been used for the submission of tenders;
+
+(i) where applicable, conflicts of interests detected and subsequent measures taken.
+
+(2) But such a report is not required in respect of contracts based on framework agreements where these are concluded in accordance with regulation 33(7) or (8)(a).
+
+(3) To the extent that the contract award notice drawn up in accordance with regulation 50 or 75(3) contains the information required in this paragraph, contracting authorities may refer to that notice.
+
+(4) Where the Commission so requests, a contracting authority shall communicate the report, or its main elements, to the Commission.
+
+(5) Where the Cabinet Office so requests, a contracting authority shall communicate the report, or its main elements, to the Cabinet Office or to such other body as the Cabinet Office may direct in connection with any functions which that body exercises for the purposes of Article 83 of the Public Contracts Directive.
+
+Reporting other information required by the Cabinet Office
+
+(6) Contracting authorities shall send to the Cabinet Office a report containing such other information as the Cabinet Office may from time to time request in respect of procurements—
+
+(a) within the scope of this Part, or
+
+(b) which would have been within the scope of this Part if their value had exceeded the relevant threshold mentioned in regulation 5,
+
+for the purpose of enabling the Cabinet Office to provide the Commission with information.
+
+Documentation of progress and decisions
+
+(7) Contracting authorities shall document the progress of all procurement procedures, whether or not they are conducted by electronic means.
+
+(8) To that end, contracting authorities shall ensure that they keep sufficient documentation to justify decisions taken in all stages of the procurement procedure, such as documentation on —
+
+(a) communications with economic operators and internal deliberations,
+
+(b) preparation of the procurement documents,
+
+(c) dialogue or negotiation if any,
+
+(d) selection and award of the contract.
+
+(9) The documentation shall be kept for a period of at least 3 years from the date of award of the contract.
+
+Notices of decisions to award a contract or conclude a framework agreement
+
+86.—(1) Subject to paragraphs (5) and (6), a contracting authority shall send to each candidate and tenderer a notice communicating its decision to award the contract or conclude the framework agreement.
+
+Content of notices
+
+(2) Where it is to be sent to a tenderer, the notice referred to in paragraph (1) shall include—
+
+(a) the criteria for the award of the contract;
+
+(b) the reasons for the decision, including the characteristics and relative advantages of the successful tender, the score (if any) obtained by—
+
+(i) the tenderer which is to receive the notice; and
+
+(ii) the tenderer—
+
+(aa) to be awarded the contract, or
+
+(bb) to become a party to the framework agreement,
+
+and anything required by paragraph (3);
+
+(c) the name of the tenderer—
+
+(i) to be awarded the contract, or
+
+(ii) to become a party to the framework agreement; and
+
+(d) a precise statement of either—
+
+(i) when, in accordance with regulation 87, the standstill period is expected to end and, if relevant, how the timing of its ending might be affected by any and, if so what, contingencies, or
+
+(ii) the date before which the contracting authority will not, in conformity with regulation 87 enter into the contract or conclude the framework agreement.
+
+(3) The reasons referred to in paragraph (2)(b) shall include the reason for any decision by the contracting authority that the economic operator did not meet the technical specifications—
+
+(a) in an equivalent manner as mentioned in regulation 42(14); or
+
+(b) because compliance with a standard, approval, specification or system mentioned in regulation 42(15) does not address the performance or functional requirements laid down by the contracting authority.
+
+(4) Where it is to be sent to a candidate, the notice referred to in paragraph (1) shall include—
+
+(a) the reasons why the candidate was unsuccessful; and
+
+(b) the information mentioned in paragraph (2), but as if the words "and relative advantages" were omitted from sub-paragraph (b).
+
+Exemptions
+
+(5) A contracting authority need not comply with paragraph (1) in any of the following cases:—
+
+(a) where the contract or framework agreement is permitted by Part 2 to be awarded or concluded without prior publication of a contract notice;
+
+(b) where the only tenderer is the one who is to be awarded the contract or who is to become a party to the framework agreement, and there are no candidates;
+
+(c) where the contracting authority awards a contract under a framework agreement or a dynamic purchasing system.
+
+(6) A contracting authority may withhold any information to be provided in accordance with the preceding requirements of this regulation where the release of such information—
+
+(a) would impede law enforcement or would otherwise be contrary to the public interest;
+
+(b) would prejudice the legitimate commercial interests of a particular economic operator, whether public or private; or
+
+(c) might prejudice fair competition between economic operators.
+
+Meaning of "candidate" and "tenderer"
+
+(7) In this regulation,—
+
+(a) "candidate" means a candidate, as defined in regulation 2(1), which—
+
+(i) is not a tenderer, and
+
+(ii) has not been informed of the rejection of its application and the reasons for it;
+
+(b) "tenderer" means a tenderer, as defined in regulation 2(1), which has not been definitively excluded.
+
+(8) For the purposes of paragraph (7)(b), an exclusion is definitive if, and only if, the tenderer has been notified of the exclusion and either—
+
+(a) the exclusion has been held to be lawful in proceedings under Chapter 6; or
+
+(b) the time limit for starting such proceedings has expired even on the assumption that the Court would have granted the maximum extension permitted by regulation 92(4) and (5).

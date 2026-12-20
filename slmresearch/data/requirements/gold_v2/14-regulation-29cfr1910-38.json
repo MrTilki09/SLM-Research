@@ -1,0 +1,22 @@
+{"page": "14-regulation-29cfr1910-38.txt", "split": "dev", "doc_type": "regulation",
+ "requirements": [
+  {"quote": "An employer must have an emergency action plan whenever an OSHA standard in this part requires one.", "type": "obligation", "party": "employer", "category": "technical", "deadline": null, "amount": null},
+  {"quote": "An emergency action plan must be in writing", "type": "obligation", "party": null, "category": "technical", "deadline": null, "amount": null},
+  {"quote": "kept in the workplace", "type": "obligation", "party": null, "category": "technical", "deadline": null, "amount": null},
+  {"quote": "available to employees for review", "type": "obligation", "party": null, "category": "technical", "deadline": null, "amount": null},
+  {"quote": "However, an employer with 10 or fewer employees may communicate the plan orally to employees.", "type": "permission", "party": "employer", "category": "technical", "deadline": null, "amount": "10 or fewer employees"},
+  {"quote": "Procedures for reporting a fire or other emergency;", "type": "obligation", "party": null, "category": "technical", "deadline": null, "amount": null},
+  {"quote": "Procedures for emergency evacuation, including type of evacuation and exit route assignments;", "type": "obligation", "party": null, "category": "technical", "deadline": null, "amount": null},
+  {"quote": "Procedures to be followed by employees who remain to operate critical plant operations before they evacuate;", "type": "obligation", "party": null, "category": "technical", "deadline": null, "amount": null},
+  {"quote": "Procedures to account for all employees after evacuation;", "type": "obligation", "party": null, "category": "technical", "deadline": null, "amount": null},
+  {"quote": "Procedures to be followed by employees performing rescue or medical duties; and", "type": "obligation", "party": null, "category": "technical", "deadline": null, "amount": null},
+  {"quote": "The name or job title of every employee who may be contacted by employees who need more information about the plan or an explanation of their duties under the plan.", "type": "obligation", "party": null, "category": "technical", "deadline": null, "amount": null},
+  {"quote": "An employer must have and maintain an employee alarm system.", "type": "obligation", "party": "employer", "category": "technical", "deadline": null, "amount": null},
+  {"quote": "The employee alarm system must use a distinctive signal for each purpose", "type": "obligation", "party": null, "category": "technical", "deadline": null, "amount": null},
+  {"quote": "comply with the requirements in § 1910.165.", "type": "obligation", "party": null, "category": "technical", "deadline": null, "amount": null},
+  {"quote": "An employer must designate and train employees to assist in a safe and orderly evacuation of other employees.", "type": "obligation", "party": "employer", "category": "technical", "deadline": null, "amount": null},
+  {"quote": "An employer must review the emergency action plan with each employee covered by the plan:", "type": "obligation", "party": "employer", "category": "technical", "deadline": null, "amount": null}
+ ],
+ "traps": [
+  {"type": "background", "quote": "The requirements in this section apply to each such emergency action plan.", "note": "scope statement, sets no duty of its own"}
+ ]}

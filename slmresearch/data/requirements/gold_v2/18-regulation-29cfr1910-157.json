@@ -1,0 +1,565 @@
+{
+ "page": "18-regulation-29cfr1910-157.txt",
+ "split": "fresh",
+ "doc_type": "regulation",
+ "requirements": [
+  {
+   "quote": "Where the employer has established and implemented a written fire safety policy which requires the immediate and total evacuation of employees from the workplace upon the sounding of a fire alarm signal and which includes an emergency action plan and a fire prevention plan which meet the requirements of 29 CFR 1910.38 and 29 CFR 1910.39 respectively, and when extinguishers are not available in the workplace, the employer is exempt from all requirements of this section unless a specific standard in part 1910 requires that a portable fire extinguisher be provided.",
+   "type": "permission",
+   "section": "(b)(1)",
+   "party": "employer",
+   "category": "other",
+   "deadline": null,
+   "amount": null,
+   "note": "exemption = no-duty statement (v2 #4)"
+  },
+  {
+   "quote": "Where the employer has an emergency action plan meeting the requirements of § 1910.38 which designates certain employees to be the only employees authorized to use the available portable fire extinguishers, and which requires all other employees in the fire area to immediately evacuate the affected work area upon the sounding of the fire alarm, the employer is exempt from the distribution requirements in paragraph (d) of this section.",
+   "type": "permission",
+   "section": "(b)(2)",
+   "party": "employer",
+   "category": "other",
+   "deadline": null,
+   "amount": null,
+   "note": "exemption = no-duty statement (v2 #4)"
+  },
+  {
+   "quote": "The employer shall provide portable fire extinguishers",
+   "type": "obligation",
+   "section": "(c)(1)",
+   "party": "employer",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "shall mount, locate and identify them so that they are readily accessible to employees without subjecting the employees to possible injury.",
+   "type": "obligation",
+   "section": "(c)(1)",
+   "party": "employer",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Only approved portable fire extinguishers shall be used to meet the requirements of this section.",
+   "type": "obligation",
+   "section": "(c)(2)",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The employer shall not provide or make available in the workplace portable fire extinguishers using carbon tetrachloride or chlorobromomethane extinguishing agents.",
+   "type": "prohibition",
+   "section": "(c)(3)",
+   "party": "employer",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The employer shall assure that portable fire extinguishers are maintained in a fully charged and operable condition",
+   "type": "obligation",
+   "section": "(c)(4)",
+   "party": "employer",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "kept in their designated places at all times except during use.",
+   "type": "obligation",
+   "section": "(c)(4)",
+   "party": "employer",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The employer shall remove from service all soldered or riveted shell self-generating soda acid or self-generating foam or gas cartridge water type portable fire extinguishers which are operated by inverting the extinguisher to rupture the cartridge or to initiate an uncontrollable pressure generating chemical reaction to expel the agent.",
+   "type": "obligation",
+   "section": "(c)(5)",
+   "party": "employer",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Portable fire extinguishers shall be provided for employee use",
+   "type": "obligation",
+   "section": "(d)(1)",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "selected and distributed based on the classes of anticipated workplace fires and on the size and degree of hazard which would affect their use.",
+   "type": "obligation",
+   "section": "(d)(1)",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The employer shall distribute portable fire extinguishers for use by employees on Class A fires so that the travel distance for employees to any extinguisher is 75 feet (22.9 m) or less.",
+   "type": "obligation",
+   "section": "(d)(2)",
+   "party": "employer",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The employer may use uniformly spaced standpipe systems or hose stations connected to a sprinkler system installed for emergency use by employees instead of Class A portable fire extinguishers, provided that such systems meet the respective requirements of § 1910.158 or § 1910.159, that they provide total coverage of the area to be protected, and that employees are trained at least annually in their use.",
+   "type": "permission",
+   "section": "(d)(3)",
+   "party": "employer",
+   "category": "technical",
+   "deadline": "at least annually",
+   "amount": null
+  },
+  {
+   "quote": "The employer shall distribute portable fire extinguishers for use by employees on Class B fires so that the travel distance from the Class B hazard area to any extinguisher is 50 feet (15.2 m) or less.",
+   "type": "obligation",
+   "section": "(d)(4)",
+   "party": "employer",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The employer shall distribute portable fire extinguishers used for Class C hazards on the basis of the appropriate pattern for the existing Class A or Class B hazards.",
+   "type": "obligation",
+   "section": "(d)(5)",
+   "party": "employer",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The employer shall distribute portable fire extinguishers or other containers of Class D extinguishing agent for use by employees so that the travel distance from the combustible metal working area to any extinguishing agent is 75 feet (22.9 m) or less.",
+   "type": "obligation",
+   "section": "(d)(6)",
+   "party": "employer",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Portable fire extinguishers for Class D hazards are required in those combustible metal working areas where combustible metal powders, flakes, shavings, or similarly sized products are generated at least once every two weeks.",
+   "type": "obligation",
+   "section": "(d)(6)",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The employer shall be responsible for the inspection, maintenance and testing of all portable fire extinguishers in the workplace.",
+   "type": "obligation",
+   "section": "(e)(1)",
+   "party": "employer",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Portable extinguishers or hose used in lieu thereof under paragraph (d)(3) of this section shall be visually inspected monthly.",
+   "type": "obligation",
+   "section": "(e)(2)",
+   "party": null,
+   "category": "schedule",
+   "deadline": "monthly",
+   "amount": null
+  },
+  {
+   "quote": "The employer shall assure that portable fire extinguishers are subjected to an annual maintenance check.",
+   "type": "obligation",
+   "section": "(e)(3)",
+   "party": "employer",
+   "category": "schedule",
+   "deadline": "annual",
+   "amount": null
+  },
+  {
+   "quote": "Stored pressure extinguishers do not require an internal examination.",
+   "type": "permission",
+   "section": "(e)(3)",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "no-duty statement (v2 #4)"
+  },
+  {
+   "quote": "The employer shall record the annual maintenance date",
+   "type": "obligation",
+   "section": "(e)(3)",
+   "party": "employer",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "retain this record for one year after the last entry or the life of the shell, whichever is less.",
+   "type": "obligation",
+   "section": "(e)(3)",
+   "party": "employer",
+   "category": "schedule",
+   "deadline": "one year after the last entry or the life of the shell, whichever is less",
+   "amount": null
+  },
+  {
+   "quote": "The record shall be available to the Assistant Secretary upon request.",
+   "type": "obligation",
+   "section": "(e)(3)",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The employer shall assure that stored pressure dry chemical extinguishers that require a 12-year hydrostatic test are emptied and subjected to applicable maintenance procedures every 6 years.",
+   "type": "obligation",
+   "section": "(e)(4)",
+   "party": "employer",
+   "category": "schedule",
+   "deadline": "every 6 years",
+   "amount": null
+  },
+  {
+   "quote": "Dry chemical extinguishers having non-refillable disposable containers are exempt from this requirement.",
+   "type": "permission",
+   "section": "(e)(4)",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "When recharging or hydrostatic testing is performed, the 6-year requirement begins from that date.",
+   "type": "obligation",
+   "section": "(e)(4)",
+   "party": null,
+   "category": "schedule",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The employer shall assure that alternate equivalent protection is provided when portable fire extinguishers are removed from service for maintenance and recharging.",
+   "type": "obligation",
+   "section": "(e)(5)",
+   "party": "employer",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The employer shall assure that hydrostatic testing is performed by trained persons with suitable testing equipment and facilities.",
+   "type": "obligation",
+   "section": "(f)(1)",
+   "party": "employer",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The employer shall assure that portable extinguishers are hydrostatically tested at the intervals listed in Table L-1 of this section, except under any of the following conditions:",
+   "type": "obligation",
+   "section": "(f)(2)",
+   "party": "employer",
+   "category": "schedule",
+   "deadline": null,
+   "amount": null,
+   "note": "(i)-(v) are conditions of this one requirement (v2 #1 exception); deadline null, intervals are in Table L-1"
+  },
+  {
+   "quote": "In addition to an external visual examination, the employer shall assure that an internal examination of cylinders and shells to be tested is made prior to the hydrostatic tests.",
+   "type": "obligation",
+   "section": "(f)(3)",
+   "party": "employer",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Extinguishers having shells constructed of copper or brass joined by soft solder or rivets shall not be hydrostatically tested",
+   "type": "prohibition",
+   "section": "Table L-1 note",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "shall be removed from service by January 1, 1982.",
+   "type": "obligation",
+   "section": "Table L-1 note",
+   "party": null,
+   "category": "schedule",
+   "deadline": "January 1, 1982",
+   "amount": null
+  },
+  {
+   "quote": "The employer shall assure that portable fire extinguishers are hydrostatically tested whenever they show new evidence of corrosion or mechanical injury, except under the conditions listed in paragraphs (f)(2)(i)-(v) of this section.",
+   "type": "obligation",
+   "section": "(f)(4)",
+   "party": "employer",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The employer shall assure that hydrostatic tests are performed on extinguisher hose assemblies which are equipped with a shut-off nozzle at the discharge end of the hose.",
+   "type": "obligation",
+   "section": "(f)(5)",
+   "party": "employer",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The test interval shall be the same as specified for the extinguisher on which the hose is installed.",
+   "type": "obligation",
+   "section": "(f)(5)",
+   "party": null,
+   "category": "schedule",
+   "deadline": null,
+   "amount": null,
+   "note": "deadline null: points to the extinguisher's interval"
+  },
+  {
+   "quote": "The employer shall assure that carbon dioxide hose assemblies with a shut-off nozzle are hydrostatically tested at 1,250 psi (8,620 kPa).",
+   "type": "obligation",
+   "section": "(f)(6)",
+   "party": "employer",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "psi is a measurement, not an amount"
+  },
+  {
+   "quote": "The employer shall assure that dry chemical and dry powder hose assemblies with a shut-off nozzle are hydrostatically tested at 300 psi (2,070 kPa).",
+   "type": "obligation",
+   "section": "(f)(7)",
+   "party": "employer",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Hose assemblies passing a hydrostatic test do not require any type of recording or stamping.",
+   "type": "permission",
+   "section": "(f)(8)",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "no-duty statement (v2 #4)"
+  },
+  {
+   "quote": "The employer shall assure that hose assemblies for carbon dioxide extinguishers that require a hydrostatic test are tested within a protective cage device.",
+   "type": "obligation",
+   "section": "(f)(9)",
+   "party": "employer",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The employer shall assure that carbon dioxide extinguishers and nitrogen or carbon dioxide cylinders used with wheeled extinguishers are tested every 5 years at 5/3 of the service pressure as stamped into the cylinder.",
+   "type": "obligation",
+   "section": "(f)(10)",
+   "party": "employer",
+   "category": "schedule",
+   "deadline": "every 5 years",
+   "amount": null
+  },
+  {
+   "quote": "Nitrogen cylinders which comply with 49 CFR 173.34(e)(15) may be hydrostatically tested every 10 years.",
+   "type": "permission",
+   "section": "(f)(10)",
+   "party": null,
+   "category": "schedule",
+   "deadline": "every 10 years",
+   "amount": null
+  },
+  {
+   "quote": "The employer shall assure that all stored pressure and Halon 1211 types of extinguishers are hydrostatically tested at the factory test pressure not to exceed two times the service pressure.",
+   "type": "obligation",
+   "section": "(f)(11)",
+   "party": "employer",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The employer shall assure that acceptable self-generating type soda acid and foam extinguishers are tested at 350 psi (2,410 kPa).",
+   "type": "obligation",
+   "section": "(f)(12)",
+   "party": "employer",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Air or gas pressure may not be used for hydrostatic testing.",
+   "type": "prohibition",
+   "section": "(f)(13)",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Extinguisher shells, cylinders, or cartridges which fail a hydrostatic pressure test, or which are not fit for testing shall be removed from service and from the workplace.",
+   "type": "obligation",
+   "section": "(f)(14)",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The equipment for testing compressed gas type cylinders shall be of the water jacket type.",
+   "type": "obligation",
+   "section": "(f)(15)(i)",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The equipment shall be provided with an expansion indicator which operates with an accuracy within one percent of the total expansion or .1cc (.1mL) of liquid.",
+   "type": "obligation",
+   "section": "(f)(15)(i)",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "A hydrostatic test pump, hand or power operated, capable of producing not less than 150 percent of the test pressure, which shall include appropriate check valves and fittings;",
+   "type": "obligation",
+   "section": "(f)(15)(ii)(A)",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "list item; modal in lead-in (v3 nested lists)"
+  },
+  {
+   "quote": "A flexible connection for attachment to fittings to test through the extinguisher nozzle, test bonnet, or hose outlet, as is applicable; and",
+   "type": "obligation",
+   "section": "(f)(15)(ii)(B)",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "A protective cage or barrier for personal protection of the tester, designed to provide visual observation of the extinguisher under test.",
+   "type": "obligation",
+   "section": "(f)(15)(ii)(C)",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The employer shall maintain and provide upon request to the Assistant Secretary evidence that the required hydrostatic testing of fire extinguishers has been performed at the time intervals shown in Table L-1.",
+   "type": "obligation",
+   "section": "(f)(16)",
+   "party": "employer",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Such evidence shall be in the form of a certification record which includes the date of the test, the signature of the person who performed the test and the serial number, or other identifier, of the fire extinguisher that was tested.",
+   "type": "obligation",
+   "section": "(f)(16)",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Such records shall be kept until the extinguisher is hydrostatically retested at the time interval specified in Table L-1 or until the extinguisher is taken out of service, whichever comes first.",
+   "type": "obligation",
+   "section": "(f)(16)",
+   "party": null,
+   "category": "schedule",
+   "deadline": null,
+   "amount": null,
+   "note": "deadline null: retention end points to Table L-1 / an event"
+  },
+  {
+   "quote": "Where the employer has provided portable fire extinguishers for employee use in the workplace, the employer shall also provide an educational program to familiarize employees with the general principles of fire extinguisher use and the hazards involved with incipient stage fire fighting.",
+   "type": "obligation",
+   "section": "(g)(1)",
+   "party": "employer",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The employer shall provide the education required in paragraph (g)(1) of this section upon initial employment and at least annually thereafter.",
+   "type": "obligation",
+   "section": "(g)(2)",
+   "party": "employer",
+   "category": "schedule",
+   "deadline": "upon initial employment and at least annually thereafter",
+   "amount": null
+  },
+  {
+   "quote": "The employer shall provide employees who have been designated to use fire fighting equipment as part of an emergency action plan with training in the use of the appropriate equipment.",
+   "type": "obligation",
+   "section": "(g)(3)",
+   "party": "employer",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The employer shall provide the training required in paragraph (g)(3) of this section upon initial assignment to the designated group of employees and at least annually thereafter.",
+   "type": "obligation",
+   "section": "(g)(4)",
+   "party": "employer",
+   "category": "schedule",
+   "deadline": "upon initial assignment to the designated group of employees and at least annually thereafter",
+   "amount": null
+  }
+ ],
+ "traps": [
+  {
+   "type": "background",
+   "quote": "The requirements of this section apply to the placement, use, maintenance, and testing of portable fire extinguishers provided for the use of employees.",
+   "note": "scope"
+  },
+  {
+   "type": "background",
+   "quote": "Paragraph (d) of this section does not apply to extinguishers provided for employee use on the outside of workplace buildings or structures.",
+   "note": "scope"
+  },
+  {
+   "type": "background",
+   "quote": "Where extinguishers are provided but are not intended for employee use and the employer has an emergency action plan and a fire prevention plan that meet the requirements of 29 CFR 1910.38 and 29 CFR 1910.39 respectively, then only the requirements of paragraphs (e) and (f) of this section apply.",
+   "note": "scope"
+  },
+  {
+   "type": "heading",
+   "quote": "(c) General requirements.",
+   "note": "heading with cue word"
+  },
+  {
+   "type": "background",
+   "quote": "The equipment for testing non-compressed gas type cylinders shall consist of the following:",
+   "note": "lead-in; items (A)-(C) carry the requirements (v2 #1)"
+  }
+ ]
+}

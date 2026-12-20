@@ -2,7 +2,7 @@
 name = "slmresearch"
 version = "0.1.0"
 requires-python = ">=3.11"
-dependencies = ["pydantic>=2", "pyyaml", "beautifulsoup4"]
+dependencies = ["pydantic>=2", "pyyaml", "beautifulsoup4", "trafilatura>=2", "pypdf>=5", "numpy", "scikit-learn"]
 
 [project.optional-dependencies]
 test = ["pytest"]

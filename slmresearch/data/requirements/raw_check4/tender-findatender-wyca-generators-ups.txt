@@ -1,0 +1,228 @@
+Tender
+290-EST-2026 Repairs and Maintenance of WYP Standby Generators and Uninterruptible Power Supplies (UPS)
+West Yorkshire Combined Authority
+
+UK4: Tender notice - Procurement Act 2023
+
+Notice identifier: 2026/S 000-115338
+
+Procurement identifier (OCID): ocds-h6vhtk-07cbaa
+
+Published 4 December 2026, 5:21pm
+
+Scope
+
+Reference
+
+C29066
+
+Description
+
+West Yorkshire Combined Authority as the Contracting Authority for West Yorkshire Police is seeking Tenders from suitable Suppliers to undertake reactive repairs and planned maintenance of West Yorkshire Police's Standby Generators and Uninterruptible Power Supplies (UPS) (the "Services").
+
+The Contract has been broken down into three (3) Lots:
+
+Lot 1 - Uninterruptible Power Supplies - Open Protocol
+
+Lot 2 - Uninterruptible Power Supplies - Closed Protocol
+
+Lot 3 - Standby Generators
+
+Suppliers may tender for any number or combination of Lots.
+
+Please refer to the Tender Pack for more information on the requirements.
+
+Total value (estimated)
+
+£1,764,000 excluding VAT
+
+£2,116,800 including VAT
+
+Above the relevant threshold
+
+Contract dates (estimated)
+
+1 April 2027 to 31 March 2032
+
+Possible extension to 31 March 2034
+
+7 years
+
+Description of possible extension:
+
+This Contract is anticipated to commence on 1st April 2027 and will expire on 31st March 2032 with the provision to extend for up two (2) periods of twelve (12) months each.
+
+Options
+
+The right to additional purchases while the contract is valid.
+
+The provision to extend for up two (2) periods of twelve (12) months each is available to all Lots.
+
+Main procurement category
+
+Services
+
+Lot 1. Lot 1 - Uninterruptible Power Supplies (UPS) - Open Protocol
+
+Description
+
+Uninterruptible Power Supplies - Open Protocol
+
+The service is the maintenance, testing, inspection, and repair of UPS systems. The Contractor will provide a full service, inspection and report for all systems and requirements in strict compliance with:
+
+• BS 7671 Requirements for Electrical Installations (IET Wiring Regulations current revision).
+
+• BS EN 62040 current revision uninterruptible power systems (UPS).
+
+• General and safety requirements for UPS
+
+• Unit-specific / manufacturer's requirements.
+
+Current UPS Systems requiring maintenance under this Lot are Riello and Dale.
+
+Lot value (estimated)
+
+£385,000 excluding VAT
+
+£462,000 including VAT
+
+CPV classifications
+
+31154000 - Uninterruptible power supplies
+
+Lot 2. Lot 2 - Uninterruptible Power Supplies (UPS) - Closed Protocol
+
+Description
+
+Uninterruptible Power Supplies - Closed Protocol
+
+The service is the maintenance, testing, inspection, and repair of UPS systems. The Contractor will provide a full service, inspection and report for all systems and requirements in strict compliance with:
+
+• BS 7671 Requirements for Electrical Installations (IET Wiring Regulations current revision).
+
+• BS EN 62040 current revision uninterruptible power systems (UPS).
+
+• General and safety requirements for UPS
+
+• Unit-specific / manufacturer's requirements.
+
+Current UPS Systems requiring maintenance under this Lot are Vertiv.
+
+Lot value (estimated)
+
+£714,000 excluding VAT
+
+£856,800 including VAT
+
+CPV classifications
+
+31154000 - Uninterruptible power supplies
+
+Lot 3. Lot 3 - Standby Generators
+
+Description
+
+Standby Generators
+
+The WYP Estate has standby generators across their portfolio of buildings which support both non-essential and essential sites providing full site power in the event of an interruption to the District Network Operator mains supply (DNO).
+
+Planned Preventative Maintenance and reactive repairs are required for these generators.
+
+Lot value (estimated)
+
+£665,000 excluding VAT
+
+£798,000 including VAT
+
+CPV classifications
+
+50532300 - Repair and maintenance services of generators
+
+Participation
+
+Legal and financial capacity conditions of participation (Lots 1, 2 and 3)
+
+See Tender Pack for details
+
+Technical ability conditions of participation (Lots 1, 2 and 3)
+
+See Tender Pack for details
+
+Particular suitability (Lots 1, 2 and 3)
+
+Small and medium-sized enterprises (SME)
+
+Submission
+
+Enquiry deadline
+
+11 January 2027, 1:00pm
+
+Tender submission deadline
+
+25 January 2027, 1:00pm
+
+Submission address and any special instructions
+
+Suppliers must be registered at https://atamis-7459.my.site.com/login in order to access the tender documentation. Registration is free.
+
+Completed Tender documentation must be submitted via the Atamis e-tendering portal as per the instructions provided in the Tender Pack.
+
+Suppliers must also be registered on the Central Digital Platform.
+
+Tenders may be submitted electronically
+
+Yes
+
+Languages that may be used for submission
+
+English
+
+Award decision date (estimated)
+
+26 February 2027
+
+Recurring procurement
+
+Publication date of next tender notice (estimated): 3 October 2033
+
+Award criteria (the same for Lots 1, 2 and 3)
+
+Name | Description | Type | Weighting
+Pricing | 60% of the award criteria is attributed to price based on the total tendered price produced by the completed pricing schedule. | Price | 60.00%
+Quality Method Statement Questions | Question 1 - Scenario Based Question (Maximum 15 Marks); Question 2 - Planned Maintenance Approach (Maximum 15 Marks); Question 3 - Training Management (Maximum 10 Marks) | Quality | 30.00%
+Social Value | 10% of the Award Criteria is attributed to Social Value Commitments | Quality | 10.00%
+
+Other information
+
+Description of risks to contract performance
+
+If any UPS or Standby Generator fails, there may be a requirement for a replacement to be installed. The current value anticipates a small number of potential replacements as equipment reaches end of life however there is a possibility that over the life of this contract additional equipment may require replacement where repairs are not able to fix an issue or prolong usage.
+
+Applicable trade agreements
+
+Government Procurement Agreement (GPA)
+
+Conflicts assessment prepared/revised
+
+Yes
+
+Procedure
+
+Procedure type
+
+Open procedure
+
+Contracting authority
+
+West Yorkshire Combined Authority
+
+Wellington House, 40-50 Wellington Street
+
+Leeds
+
+LS1 2DE
+
+United Kingdom
+
+Organisation type: Public authority - sub-central government

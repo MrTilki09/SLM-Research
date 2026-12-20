@@ -1,0 +1,92 @@
+NSF 25-518: Structure and Physics of the Solid Earth (SPSE) - Program Solicitation (excerpt: sections IV and V)
+
+IV. Eligibility Information
+
+Who May Submit Proposals:
+
+Proposals may only be submitted by the following:
+
+- Institutions of Higher Education (IHEs): Two- and four-year IHEs (including community colleges) accredited in, and having a campus located in the US, acting on behalf of their faculty members. Special Instructions for International Branch Campuses of US IHEs: If the proposal includes funding to be provided to an international branch campus of a US institution of higher education (including through use of sub-awards and consultant arrangements), the proposer must explain the benefit(s) to the project of performance at the international branch campus, and justify why the project activities cannot be performed at the US campus.
+- Non-profit, non-academic organizations: Independent museums, observatories, research laboratories, professional societies and similar organizations located in the U.S. that are directly associated with educational or research activities.
+
+Who May Serve as PI:
+
+There are no restrictions or limits.
+
+Limit on Number of Proposals per Organization:
+
+There are no restrictions or limits.
+
+Limit on Number of Proposals per PI or co-PI:
+
+There are no restrictions or limits.
+
+Additional Eligibility Info:
+
+Proposals must conform to the EAR Policy on Resubmission of Declined Proposals:
+
+Proposals that have been declined are not eligible for resubmission for one year from the original date of submission and must be substantially revised to be considered. In accordance with the NSF PAPPG, a proposal that has not been substantially revised will be returned without review. Exceptions to this policy require prior approval by an EAR Program Officer.
+
+V. Proposal Preparation And Submission Instructions
+A. Proposal Preparation Instructions
+
+Full Proposal Preparation Instructions: Proposers may opt to submit proposals in response to this Program Solicitation via Research.gov or Grants.gov.
+
+- Full Proposals submitted via Research.gov: Proposals submitted in response to this program solicitation should be prepared and submitted in accordance with the general guidelines contained in the NSF Proposal and Award Policies and Procedures Guide (PAPPG). The complete text of the PAPPG is available electronically on the NSF website at: https://www.nsf.gov/publications/pub_summ.jsp?ods_key=pappg. Paper copies of the PAPPG may be obtained from the NSF Publications Clearinghouse, telephone (703) 292-8134 or by e-mail from nsfpubs@nsf.gov. The Prepare New Proposal setup will prompt you for the program solicitation number.
+- Full proposals submitted via Grants.gov: Proposals submitted in response to this program solicitation via Grants.gov should be prepared and submitted in accordance with the NSF Grants.gov Application Guide: A Guide for the Preparation and Submission of NSF Applications via Grants.gov. The complete text of the NSF Grants.gov Application Guide is available on the Grants.gov website and on the NSF website at: (https://www.nsf.gov/publications/pub_summ.jsp?ods_key=grantsgovguide). To obtain copies of the Application Guide and Application Forms Package, click on the Apply tab on the Grants.gov site, then click on the Apply Step 1: Download a Grant Application Package and Application Instructions link and enter the funding opportunity number, (the program solicitation number without the NSF prefix) and press the Download Package button. Paper copies of the Grants.gov Application Guide also may be obtained from the NSF Publications Clearinghouse, telephone (703) 292-8134 or by e-mail from nsfpubs@nsf.gov.
+
+In determining which method to utilize in the electronic preparation and submission of the proposal, please note the following:
+
+Collaborative Proposals. All collaborative proposals submitted as separate submissions from multiple organizations must be submitted via Research.gov. PAPPG Chapter II.E.3 provides additional information on collaborative proposals.
+
+See PAPPG Chapter II.D.2 for guidance on the required sections of a full research proposal submitted to NSF. Please note that the proposal preparation instructions provided in this program solicitation may deviate from the PAPPG instructions.
+
+The following instructions supplement the PAPPG and the NSF Grants.gov application guide.
+
+Nature of collaborations: PIs are required to articulate their plans to ensure mutually beneficial intellectual and educational collaborations with all individuals and organizations involved in the proposed project. The nature of the collaboration should be addressed in the Project Description or in a one-page letter of collaboration uploaded to Special Information & Supplementary Documents. For the purposes of this solicitation letters of collaboration can be up to one page in length and can contain information on capabilities of laboratories, samples to be exchanged, or other details critical to the evaluation of the proposal.
+
+Undergraduate student mentoring plan: PIs are required to include a mentoring plan for any undergraduate students involved in the proposed project. The undergraduate student mentoring plan should be addressed in a one-page document uploaded to Special Information & Supplementary Documents.
+
+Field safety protocols: If the proposed project includes field work (i.e., research, education, or outreach activities in a natural environment outside of a classroom, laboratory, library, museum, office, or workplace), PIs are required to include information on the protocols that will be undertaken to ensure the physical and psychological safety of all participants. Field safety protocols should address potential hazards and risks of the field areas in the proposed work, e.g., dangerous, remote, or unpredictable conditions; societal discrimination; U.S. State Department Travel Advisories; and participants who may not have experience working under conditions that can be, at times, uncomfortable, unfamiliar, or threatening. Field protocols should incorporate leading practices. This field safety protocol is separate from and in addition to the certification for "Safe and Inclusive Working Environments for Off-Campus or Off-Site Research" described in in Chapter II.E of the PAPPG. The field safety protocol should be uploaded as a 1-page document in the Special Information & Supplementary Documents section. The scale of the protocol can and should scale with the scope of the proposed activities.
+
+Permits: If formal approvals (e.g., licenses, permits, authorizations, or agreements) are necessary to undertake the proposed activities, PIs are required to describe in the Project Description how those requirements will be addressed and to document any approvals in the Special Information and Supplementary Documents, as appropriate. Such information may include authorizations from international, federal, state or local authorities, or permissions that are legally required to collect, destroy (as applicable), import, and export samples, instrumentation, and data. Failure to obtain the appropriate permits and approvals for all aspects of the research effort may jeopardize not only the proposed research, but also the well-being of the personnel.
+
+Data and Sample Management Plans:
+
+Principal investigators (PIs) are required to adhere to the EAR Division Data Sharing Policy available on the NSF website.
+
+RAPID proposals: As outlined in Section II, the SPSE Program accepts RAPID proposals. PIs are required to discuss RAPID proposal budget requests with a Program Director before submission. Generally, RAPID proposals submitted to EAR programs support costs associated with collection of perishable data that requires a rapid response and do not support PI salary, student tuition, or student salaries beyond the period of urgent data collection. RAPID proposals submitted to EAR programs must include a plan for providing data and samples to the community in an efficient manner and as close to the time of collection as is practicable.
+
+B. Budgetary Information
+
+Cost Sharing:
+
+Inclusion of voluntary committed cost sharing is prohibited.
+
+Other Budgetary Limitations:
+
+Equipment needs that can be demonstrably linked to the conduct of a specific research project being proposed to EAR may be included within the budget of the related research proposal. In general, equipment requests on proposals submitted to EAR research programs should not exceed a total of $50,000. Investigators planning on submitting an EAR research proposal with a significant equipment budget are encouraged to discuss these plans with the relevant research program officer prior to submission.
+
+C. Due Dates
+
+Full Proposal Deadline(s) (due by 5 p.m. submitting organization’s local time):
+
+Proposals Accepted Anytime
+
+D. Research.gov/Grants.gov Requirements
+
+For Proposals Submitted Via Research.gov:
+
+To prepare and submit a proposal via Research.gov, see detailed technical instructions available at: https://www.research.gov/research-portal/appmanager/base/desktop?_nfpb=true&_pageLabel=research_node_display&_nodePath=/researchGov/Service/Desktop/ProposalPreparationandSubmission.html. For Research.gov user support, call the Research.gov Help Desk at 1-800-381-1532 or e-mail rgov@nsf.gov. The Research.gov Help Desk answers general technical questions related to the use of the Research.gov system. Specific questions related to this program solicitation should be referred to the NSF program staff contact(s) listed in Section VIII of this funding opportunity.
+
+For Proposals Submitted Via Grants.gov:
+
+Before using Grants.gov for the first time, each organization must register to create an institutional profile. Once registered, the applicant's organization can then apply for any federal grant on the Grants.gov website. Comprehensive information about using Grants.gov is available on the Grants.gov Applicant Resources webpage: https://www.grants.gov/applicants. In addition, the NSF Grants.gov Application Guide (see link in Section V.A) provides instructions regarding the technical preparation of proposals via Grants.gov. For Grants.gov user support, contact the Grants.gov Contact Center at 1-800-518-4726 or by email: support@grants.gov. The Grants.gov Contact Center answers general technical questions related to the use of Grants.gov. Specific questions related to this program solicitation should be referred to the NSF program staff contact(s) listed in Section VIII of this solicitation.
+
+Submitting the Proposal: Once all documents have been completed, the Authorized Organizational Representative (AOR) must submit the application to Grants.gov and verify the desired funding opportunity and agency to which the application is submitted. The AOR must then sign and submit the application to Grants.gov. The completed application will be transferred to Research.gov for further processing.
+
+The NSF Grants.gov Proposal Processing in Research.gov informational page provides submission guidance to applicants and links to helpful resources including the NSF Grants.gov Application Guide, Grants.gov Proposal Processing in Research.gov how-to guide, and Grants.gov Submitted Proposals Frequently Asked Questions. Grants.gov proposals must pass all NSF pre-check and post-check validations in order to be accepted by Research.gov at NSF.
+
+When submitting via Grants.gov, NSF strongly recommends applicants initiate proposal submission at least five business days in advance of a deadline to allow adequate time to address NSF compliance errors and resubmissions by 5:00 p.m. submitting organization's local time on the deadline. Please note that some errors cannot be corrected in Grants.gov. Once a proposal passes pre-checks but fails any post-check, an applicant can only correct and submit the in-progress proposal in Research.gov.
+
+Proposers that submitted via Research.gov may use Research.gov to verify the status of their submission to NSF. For proposers that submitted via Grants.gov, until an application has been received and validated by NSF, the Authorized Organizational Representative may check the status of an application on Grants.gov. After proposers have received an e-mail notification from NSF, Research.gov should be used to check the status of an application.

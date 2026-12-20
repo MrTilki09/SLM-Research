@@ -1,0 +1,8 @@
+{
+  "type": "object",
+  "properties": {
+    "relation": {"type": "string", "enum": ["same", "adds_detail", "contradicts", "related", "unrelated"]}
+  },
+  "required": ["relation"],
+  "additionalProperties": false
+}

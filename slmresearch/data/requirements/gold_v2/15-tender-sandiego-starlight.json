@@ -1,0 +1,392 @@
+{
+ "page": "15-tender-sandiego-starlight.txt",
+ "split": "fresh",
+ "doc_type": "tender",
+ "requirements": [
+  {
+   "quote": "ALL INQUIRIES REGARDING THIS RFP SHALL BE DIRECTED TO:",
+   "type": "obligation",
+   "section": "cover",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null,
+   "note": "instruction to route inquiries; the e-mail address itself is contact detail, not an item"
+  },
+  {
+   "quote": "Submit Questions By: November 20, 2026",
+   "type": "obligation",
+   "section": "Key RFP Dates",
+   "party": null,
+   "category": "schedule",
+   "deadline": "November 20, 2026",
+   "amount": null
+  },
+  {
+   "quote": "Submit Proposals By: December 11, 2026, by 4:00pm",
+   "type": "obligation",
+   "section": "Key RFP Dates",
+   "party": null,
+   "category": "schedule",
+   "deadline": "December 11, 2026, by 4:00pm",
+   "amount": null
+  },
+  {
+   "quote": "By submitting a proposal, the proposer guarantees that the offer is firm for one hundred and eighty (180) calendar days commencing the day following the RFP closing date.",
+   "type": "obligation",
+   "section": "Signature page",
+   "party": "proposer",
+   "category": "schedule",
+   "deadline": "one hundred and eighty (180) calendar days commencing the day following the RFP closing date",
+   "amount": null
+  },
+  {
+   "quote": "Proposer agrees to accept the resulting contract subject to the terms and conditions stated herein.",
+   "type": "obligation",
+   "section": "Signature page",
+   "party": "Proposer",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "If an award is not made during that period, proposer's offer shall automatically extend for ninety (90) calendar days unless the proposer indicates otherwise in writing thirty (30) calendar days prior to the end of the one hundred and eighty (180) calendar day period to the City's contact e-mail address listed above.",
+   "type": "obligation",
+   "section": "Signature page",
+   "party": "proposer",
+   "category": "schedule",
+   "deadline": "ninety (90) calendar days",
+   "amount": null
+  },
+  {
+   "quote": "Proposer is required to sign this document",
+   "type": "obligation",
+   "section": "Signature page",
+   "party": "Proposer",
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "include it in their proposal submission",
+   "type": "obligation",
+   "section": "Signature page",
+   "party": "Proposer",
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Proposer agrees to furnish and deliver all goods and/or provide all services set forth or otherwise identified above subject to the terms and conditions specified herein.",
+   "type": "obligation",
+   "section": "Signature page",
+   "party": "Proposer",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "An original signature below is required.",
+   "type": "obligation",
+   "section": "Signature page",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "If the RFP is being submitted by more than one entity/individual, each entity/individual must sign and submit this page separately along with the proposal.",
+   "type": "obligation",
+   "section": "Signature page",
+   "party": "each entity/individual",
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Operation of a food service or café venue, including food and beverage service and dining space.",
+   "type": "obligation",
+   "section": "I.A",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "list item under 'All proposals shall provide at a minimum'"
+  },
+  {
+   "quote": "Any proposed improvements to support the proposed use, if applicable.",
+   "type": "obligation",
+   "section": "I.A",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Operation and maintenance of the Property and any associated service areas and facilities, as specified in the lease.",
+   "type": "obligation",
+   "section": "I.A",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Proposals may also include uses, activities, and services directly related or incidental to the primary uses (collectively, Ancillary Uses).",
+   "type": "permission",
+   "section": "I.A",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "All improvements, operations, uses and maintenance shall be subject to applicable laws, permits and the terms and conditions of the lease, including any required City approvals.",
+   "type": "obligation",
+   "section": "I.A",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Proposer is responsible for carefully examining this RFP and all documents incorporated into this RFP by reference before submitting a proposal.",
+   "type": "obligation",
+   "section": "II.A.1",
+   "party": "Proposer",
+   "category": "other",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Proposer is responsible for making all investigations and examinations necessary for formulating proposals and operating the Property.",
+   "type": "obligation",
+   "section": "II.A.2",
+   "party": "Proposer",
+   "category": "other",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The selected Proposer shall be responsible for obtaining all necessary approval and permits, as required.",
+   "type": "obligation",
+   "section": "II.A.3",
+   "party": "selected Proposer",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Existing business materials may be used where they address the requested information",
+   "type": "permission",
+   "section": "II.B",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "information provided in one section need not be repeated elsewhere.",
+   "type": "permission",
+   "section": "II.B",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null,
+   "note": "no-duty statement -> permission (v2 #4)"
+  },
+  {
+   "quote": "Provide a brief Cover Letter introducing the Proposer, identifying primary contact and summarizing why the Proposer is well suited to being selected.",
+   "type": "obligation",
+   "section": "II.B.1",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Submit the signed RFP Signature Page(s) located on Page 2.",
+   "type": "obligation",
+   "section": "II.B.2",
+   "party": null,
+   "category": "submission",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Summarize the Proposer's relevant experience operating a food service, café or comparable business.",
+   "type": "obligation",
+   "section": "II.B.3.a",
+   "party": null,
+   "category": "eligibility",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Proposers may demonstrate qualifications through the experience of their proposed operator or key management personnel.",
+   "type": "permission",
+   "section": "II.B.3.a",
+   "party": "Proposers",
+   "category": "eligibility",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Identify the proposed operator and key management personnel, their anticipated roles, and the general approach to staffing and on-site oversight.",
+   "type": "obligation",
+   "section": "II.B.3.b",
+   "party": null,
+   "category": "eligibility",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "If multiple individuals or entities are submitting together, briefly explain their respective responsibilities.",
+   "type": "obligation",
+   "section": "II.B.3.b",
+   "party": null,
+   "category": "eligibility",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Provide the names and contact information for two (2) professional or business references familiar with the Proposer's relevant experience or ability to carry out the proposed operation.",
+   "type": "obligation",
+   "section": "II.B.3.c",
+   "party": null,
+   "category": "eligibility",
+   "deadline": null,
+   "amount": "two (2)"
+  },
+  {
+   "quote": "Disclose any material citations, permit or license suspensions or revocations, or unresolved enforcement matters within the past five (5) years involving the Proposer or proposed operator that relate to food safety, business operations, building or land use compliance, or management of leased property.",
+   "type": "obligation",
+   "section": "II.B.3.d",
+   "party": null,
+   "category": "eligibility",
+   "deadline": null,
+   "amount": null,
+   "note": "'past five (5) years' is a look-back scope, not a deadline"
+  },
+  {
+   "quote": "Briefly describe the circumstances, outcome and corrective actions taken, if applicable.",
+   "type": "obligation",
+   "section": "II.B.3.d",
+   "party": null,
+   "category": "eligibility",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Provide a brief financial summary demonstrating the Proposer's financial capacity to implement the Proposal.",
+   "type": "obligation",
+   "section": "II.B.4",
+   "party": null,
+   "category": "eligibility",
+   "deadline": null,
+   "amount": null
+  }
+ ],
+ "traps": [
+  {
+   "type": "background",
+   "quote": "By signing below, the signer declares under penalty of perjury that signer is authorized to submit and sign this proposal.",
+   "note": "certification wording the signer adopts (v2 #6); the duty is the signature requirement"
+  },
+  {
+   "type": "background",
+   "quote": "which will be secured by the Parks and Recreation Department to prevent access.",
+   "note": "issuer's own process (will)"
+  },
+  {
+   "type": "background",
+   "quote": "The selected operator would be responsible for operating and maintain the Property and making tenant improvements necessary to support its proposed use.",
+   "note": "describes the future lease, 'would', not a bid requirement"
+  },
+  {
+   "type": "background",
+   "quote": "The City's objectives for the Property are to:",
+   "note": "lead-in to objectives (purpose), list items are goals not duties"
+  },
+  {
+   "type": "background",
+   "quote": "Ensure the Property is professionally maintained and operated.",
+   "note": "objective of the City, imperative form only"
+  },
+  {
+   "type": "example",
+   "quote": "These may include small-scale events or activities in the concrete breezeway in front of the upper concourse or other appropriate areas, subject to City approval, applicable permits and the terms of the lease.",
+   "note": "illustrates possible ancillary uses"
+  },
+  {
+   "type": "hedge",
+   "quote": "The City encourages innovative proposals for tenant improvements that enhance the appearance and functionality of the space and complement the architectural character of Balboa Park.",
+   "note": "encourages"
+  },
+  {
+   "type": "hedge",
+   "quote": "Proposers are encouraged to visit the City's website for additional information about these activities and events.",
+   "note": "encouraged"
+  },
+  {
+   "type": "background",
+   "quote": "The lease will be negotiated to allow for the upper concourse portion of the Starlight Bowl in front of the open-air amphitheater to be activated operated, leased, and maintained",
+   "note": "issuer's future process (will)"
+  },
+  {
+   "type": "background",
+   "quote": "Review of any proposed renovations will include the City's Parks and Recreation Department, the Balboa Park Committee, and the Balboa Park Historic Resources staff.",
+   "note": "issuer's review process (will)"
+  },
+  {
+   "type": "heading",
+   "quote": "II. INSTRUCTIONS TO PROPOSERS AND SUBMITTAL REQUIREMENTS",
+   "note": "heading"
+  },
+  {
+   "type": "heading",
+   "quote": "A. RESPONSIBILITIES OF PROPOSER",
+   "note": "heading"
+  },
+  {
+   "type": "heading",
+   "quote": "B. PROPOSAL SUBMISSION REQUIREMENTS",
+   "note": "heading"
+  },
+  {
+   "type": "heading",
+   "quote": "ALL PROPOSALS MUST INCLUDE, AT A MINIMUM, THE INFORMATION SPECIFIED BELOW.",
+   "note": "all-caps banner / lead-in to the numbered items that carry the requirements"
+  },
+  {
+   "type": "background",
+   "quote": "Submission of a proposal will be considered evidence that Proposer has familiarized themselves with the nature and extent of the requirements and have made such investigations and examinations.",
+   "note": "consequence / legal effect of submitting (will be considered)"
+  },
+  {
+   "type": "background",
+   "quote": "Failure to include the information specified below may be cause for the City to deem the proposal non-responsive and result in its complete rejection.",
+   "note": "consequence (v2 #7)"
+  },
+  {
+   "type": "hedge",
+   "quote": "The inclusion of any additional information that will assist the City in the evaluation is encouraged.",
+   "note": "encouraged"
+  },
+  {
+   "type": "background",
+   "quote": "The adequacy, depth and clarity of the proposal will influence its evaluation as stated in Section III.",
+   "note": "describes evaluation process"
+  },
+  {
+   "type": "hedge",
+   "quote": "Responses should be concise and proportionate to the proposed food service or café operation.",
+   "note": "should"
+  },
+  {
+   "type": "hedge",
+   "quote": "Each Proposer should include at a minimum:",
+   "note": "should; list is cut off in the page"
+  }
+ ]
+}

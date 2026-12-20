@@ -1,0 +1,389 @@
+{
+ "page": "07-policy-georgetown.txt",
+ "split": "heldout",
+ "doc_type": "policy",
+ "requirements": [
+  {
+   "quote": "Access to information representing a multitude of views on current and historical issues is allowed for the interest, information and enlightenment of the Georgetown University community.",
+   "type": "permission",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "Under 'Guiding Principles' but 'is allowed' grants access; counted as permission."
+  },
+  {
+   "quote": "Georgetown University computing and network resources are to be used only for University-related research, instruction, learning, enrichment, dissemination of scholarly information, and administrative activities.",
+   "type": "obligation",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "You must ensure that your actions and the computers you own or that are assigned for your use do not negatively impact the functionality and availability of the Georgetown University computer systems, enterprise and application systems, and network services.",
+   "type": "obligation",
+   "party": "You",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "You must ensure that your computer is properly maintained, including having up-to-date anti-virus protection and operating system patches.",
+   "type": "obligation",
+   "party": "You",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "You must not disrupt routine operations by tampering with any hardware, networks, applications, system files or other users’ files without authorization or permission;",
+   "type": "prohibition",
+   "party": "You",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "Sentence lists two prohibited means (tampering; circumventing protections); split."
+  },
+  {
+   "quote": "circumventing or altering software or physical protections or other restrictions placed on computers, networks, software, applications or files (other than your own files or applications you manage).",
+   "type": "prohibition",
+   "party": "You",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Similarly, you may not make resources available to circumvent or alter software protections or other restrictions placed on computers, networks, applications or files (other than your own files)",
+   "type": "prohibition",
+   "party": "you",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "You must use only your own computer account(s),",
+   "type": "obligation",
+   "party": "You",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "may not attempt to impersonate the identities of others.",
+   "type": "prohibition",
+   "party": "You",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "You may not supply false or misleading data",
+   "type": "prohibition",
+   "party": "You",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "'may not ... nor ...' split into two prohibitions."
+  },
+  {
+   "quote": "nor improperly obtain another’s password in order to gain access to computers or network systems, data or information.",
+   "type": "prohibition",
+   "party": "You",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "You must not attempt to subvert the restrictions associated with your computer accounts or network access.",
+   "type": "prohibition",
+   "party": "You",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "You are responsible and accountable for all use and security of the electronic resources you own or use, including but not limited to computer account(s), passwords, personal computer(s), electronic data, and network access.",
+   "type": "obligation",
+   "party": "You",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "You are responsible for the security of all NetIDs, accounts and passwords assigned for your use.",
+   "type": "obligation",
+   "party": "You",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Passwords must never be shared.",
+   "type": "prohibition",
+   "party": null,
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "You are expected to abide by the Georgetown University Information Security Policy.",
+   "type": "obligation",
+   "party": "You",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "'are expected to' in a policy read as a binding expectation, not a hedge."
+  },
+  {
+   "quote": "You may not encroach on another’s use of computer resources.",
+   "type": "prohibition",
+   "party": "You",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "You are responsible for making use of software and electronic materials in accordance with copyright and licensing restrictions and applicable university policies.",
+   "type": "obligation",
+   "party": "You",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "You may not use Georgetown University networks, equipment and software to violate copyright or the terms of any license agreement.",
+   "type": "prohibition",
+   "party": "You",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "No one may inspect, modify, distribute, or copy proprietary data, directories, programs, files, disks or software without proper authorization.",
+   "type": "prohibition",
+   "party": "No one",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The materials used in Georgetown University courses (“Course Materials”) generally represent the intellectual property of course instructors which may not be disseminated or reproduced in any form for public distribution (e.g., sale, exchange, etc.) without the written permission of the course instructor.",
+   "type": "prohibition",
+   "party": null,
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Course Materials may only be used by students enrolled in the course for academic (course-related) purposes.",
+   "type": "permission",
+   "party": "students enrolled in the course",
+   "category": "commercial",
+   "deadline": null,
+   "amount": null,
+   "note": "'may only' read by its cue as a limited permission; it also restricts other uses."
+  },
+  {
+   "quote": "They are protected by copyright law, and may not be further disseminated or reproduced in any form for distribution (e.g., uploading to websites, sale, exchange, etc.) without permission of the copyright owner",
+   "type": "prohibition",
+   "party": null,
+   "category": "commercial",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "While respecting confidentiality and privacy, the University reserves the right to examine all university owned and operated computer systems and electronic/digital resources.",
+   "type": "permission",
+   "party": "University",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The University may restrict the use of its computers and network systems for electronic communications when faced with evidence of violation of University policies, or federal or local laws.",
+   "type": "permission",
+   "party": "University",
+   "category": "penalties",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "The University will comply with, and respond to, all validly issued legal process, including subpoenas.",
+   "type": "obligation",
+   "party": "University",
+   "category": "other",
+   "deadline": null,
+   "amount": null,
+   "note": "In a policy the University is a bound party and 'will' commits it; counted as obligation."
+  },
+  {
+   "quote": "The University reserves the right to limit access to its networks through University-owned or other computers,",
+   "type": "permission",
+   "party": "University",
+   "category": "technical",
+   "deadline": null,
+   "amount": null,
+   "note": "Two independent reserved rights in one sentence; split."
+  },
+  {
+   "quote": "to remove or limit access to material posted or distributed on University-owned computers.",
+   "type": "permission",
+   "party": "University",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "All members of the University community are bound by federal and local laws relating to civil rights, harassment, copyright, security and other statutes relating to electronic media.",
+   "type": "obligation",
+   "party": "All members of the University community",
+   "category": "other",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "All users are expected to conduct themselves consistent with these responsibilities and all other applicable University policies.",
+   "type": "obligation",
+   "party": "All users",
+   "category": "technical",
+   "deadline": null,
+   "amount": null
+  },
+  {
+   "quote": "Abuse of computing and/or network privileges will subject the user to disciplinary action, as established by the applicable operating policies and procedures of the University.",
+   "type": "obligation",
+   "party": null,
+   "category": "penalties",
+   "deadline": null,
+   "amount": null,
+   "note": "Definite sanction rule ('will subject'), not a possibility ('may result in'); counted as obligation in penalties."
+  },
+  {
+   "quote": "Abuse of networks or computers at other sites through the use of Georgetown University resources will be treated as though it occurred at the University.",
+   "type": "obligation",
+   "party": null,
+   "category": "penalties",
+   "deadline": null,
+   "amount": null,
+   "note": "Binding scope rule for sanctions; counted as obligation."
+  }
+ ],
+ "traps": [
+  {
+   "type": "hedge",
+   "quote": "The Georgetown University community is encouraged to make innovative and creative use of information technologies in support of education and research.",
+   "note": "'is encouraged'."
+  },
+  {
+   "type": "background",
+   "quote": "Consistent with other University policies, this policy is intended to respect the rights and obligations of academic freedom.",
+   "note": "Purpose statement."
+  },
+  {
+   "type": "hedge",
+   "quote": "an individual’s right of access to information technology resources and materials should not be denied or abridged because of race, creed, color, age, national origin, gender, sexual orientation, or disability.",
+   "note": "'should not': looks like a non-discrimination rule but is phrased as a recommendation."
+  },
+  {
+   "type": "hedge",
+   "quote": "The computing and network facilities of the University are limited and should be used wisely and carefully with consideration for the needs of others.",
+   "note": "'should'."
+  },
+  {
+   "type": "background",
+   "quote": "The University cannot protect individuals against the existence or receipt of material that may be offensive to them.",
+   "note": "Disclaimer."
+  },
+  {
+   "type": "background",
+   "quote": "those who make use of electronic resources and communications are warned that they may come across or be recipients of material they find offensive.",
+   "note": "Warning, 'may' as possibility."
+  },
+  {
+   "type": "hedge",
+   "quote": "The University encourages all members of its community to use electronic communications in a manner that is respectful to others.",
+   "note": "'encourages'."
+  },
+  {
+   "type": "background",
+   "quote": "Responsible use of computing and network resources requires users to realize that any attempt to modify or extend resources could result in degradation of systems or performance elsewhere on the network.",
+   "note": "'requires users to realize' only states awareness of a consequence; no action required."
+  },
+  {
+   "type": "definition",
+   "quote": "The negligence or naivete of another person in revealing an account name or password is not considered authorization of use.",
+   "note": "Interpretive statement of what does not count as authorization."
+  },
+  {
+   "type": "hedge",
+   "quote": "You should not use the convenience of file or printer sharing as justification for sharing a computer account.",
+   "note": "'should not'."
+  },
+  {
+   "type": "hedge",
+   "quote": "You should make appropriate use of the software, system and network-provided protection features and take precautions against others obtaining access to your computer resources.",
+   "note": "'should'."
+  },
+  {
+   "type": "example",
+   "quote": "Such activities would include, but are not limited to, tying up computer and network resources for illegally downloading or sharing music, movies, software or other files, or other non-University related applications;",
+   "note": "Illustrations of the encroachment prohibition."
+  },
+  {
+   "type": "definition",
+   "quote": "Course Materials include all written or electronic documents and materials, including syllabi, current and past examination questions/answers, and presentations such as lectures, videos, PowerPoints, etc., provided by a course instructor.",
+   "note": "Defines Course Materials."
+  },
+  {
+   "type": "reference",
+   "quote": "More information about intellectual property and copyright can be found in the Lauinger Library copyright resource.",
+   "note": "Pointer."
+  },
+  {
+   "type": "hedge",
+   "quote": "You should remember that information you distribute through the University’s web or other computing and networking facilities is a form of publishing and many of the same standards apply.",
+   "note": "'should'."
+  },
+  {
+   "type": "example",
+   "quote": "For example, any web publication attributed to Georgetown, even with disclaimers, represents you and the University and appropriate language, behavior and style is warranted.",
+   "note": "Introduced as an example of the preceding recommendation."
+  },
+  {
+   "type": "hedge",
+   "quote": "You should be cautious about making information about yourself and others available on the Internet.",
+   "note": "'should'."
+  },
+  {
+   "type": "background",
+   "quote": "The University cannot protect you from invasions of privacy, identity theft and other possible dangers that could result from the individual’s distribution of personal information.",
+   "note": "Disclaimer."
+  },
+  {
+   "type": "background",
+   "quote": "The University takes this step to enforce its policies regarding harassment and the safety of individuals;",
+   "note": "Purpose of the examination right."
+  },
+  {
+   "type": "background",
+   "quote": "It should be understood that this policy does not preclude enforcement under the laws and regulations of the United States of America or the District of Columbia.",
+   "note": "Statement of effect; 'should be understood' is not a recommendation to act."
+  },
+  {
+   "type": "background",
+   "quote": "When appropriate, restrictive actions will be taken by system or network administrators pending further disciplinary or legal action.",
+   "note": "Describes the enforcement process ('will', 'when appropriate'); no bound party's duty."
+  },
+  {
+   "type": "reference",
+   "quote": "Spam may be forwarded to spam@georgetown.edu",
+   "note": "Entry in a list of resources/contacts; 'may' only points to an address."
+  },
+  {
+   "type": "background",
+   "quote": "This policy will be periodically reviewed and updated as appropriate.",
+   "note": "Issuer's process ('will')."
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+# Sources (raw_next) - downloaded 2026-12-04
+
+| file | type | publisher | title | URL | licence / public status | size |
+|---|---|---|---|---|---|---|
+| tender-florencesc-fleet-maintenance-rfp.pdf | tender | City of Florence, SC (Office of Purchasing/Contracting) | Request for Proposals No. 2025-66, Fleet Maintenance Software Solution | https://www.cityofflorencesc.gov/sites/default/files/uploads/bids/2025-66-request-for-proposals.pdf | Public municipal solicitation, freely posted (no licence stated) | 8 pages, ~2.8k words |
+| contract-commonpaper-dpa.md | contract | Common Paper | Data Processing Agreement (Standard Terms, v1; repo commit 9f1c40d, 2025-05-09) | https://raw.githubusercontent.com/CommonPaper/DPA/main/DPA.md | CC BY 4.0 | ~3.2k words (Markdown with inline span tags) |
+| policy-utaustin-aup.html | policy | University of Texas at Austin, Information Security Office | Acceptable Use Policy for University Students | https://security.utexas.edu/policies/aup | Publicly posted; (c) UT Austin ISO, all rights reserved | ~4.7k words incl. site navigation |
+| regulation-40cfr112-7.xml | regulation | US eCFR (Office of the Federal Register / GPO); EPA rule | 40 CFR 112.7 General requirements for Spill Prevention, Control, and Countermeasure Plans | https://www.ecfr.gov/api/versioner/v1/full/2026-12-02/title-40.xml?part=112&section=112.7 | US government work, public domain | ~2.15k words |
+| messy-chinohills-janitorial-rfp.pdf | messy | City of Chino Hills, CA | Request for Proposals, Janitorial Services (due March 27, 2025) | https://www.chinohills.org/DocumentCenter/View/28715/City-of-Chino-Hills-Janitorial-Services-RFP | Public municipal solicitation, freely posted (no licence stated) | 34 pages, ~12.4k words; text on every page |
+| policy-ucberkeley-mssnd.html | policy (optional) | UC Berkeley, Information Security Office | Minimum Security Standards for Networked Devices (MSSND) | https://security.berkeley.edu/policy/minimum-security-standards-networked-devices-mssnd | Publicly posted; (c) UC Regents | ~2.7k words incl. site navigation |

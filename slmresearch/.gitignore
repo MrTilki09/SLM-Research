@@ -1,0 +1,11 @@
+# generated, large or machine-local (Stage 13 housekeeping)
+# embedding cache (reqclf), ~130 MB, rebuilt on demand
+cache/
+# local Python environment
+.venv/
+.pytest_cache/
+# some .pyc files were committed before this file existed; they stay tracked until removed from the index
+__pycache__/
+*.pyc
+# run folders: logs and reports, ~2.4 GB, some calls.jsonl over GitHub's 100 MB limit
+runs/

@@ -1,0 +1,9 @@
+{
+  "type": "object",
+  "properties": {
+    "category": {"type": "string",
+                 "enum": ["submission", "eligibility", "technical", "commercial", "schedule", "penalties", "other"]}
+  },
+  "required": ["category"],
+  "additionalProperties": false
+}

@@ -1,0 +1,9 @@
+name: pick_party
+description: J4. For one kept requirement, the model picks who must act / may act / must not act, from the closed list of parties code found in the same document (or none). The schema's enum is the document's list, so the answer can only be one of them.
+inputs: [clause, sentence, question]
+unit: claims
+prompt: prompt.md
+schema: schema.json
+checks: checks.py
+model_settings:
+  temperature: 0

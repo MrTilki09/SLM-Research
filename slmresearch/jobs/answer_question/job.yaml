@@ -1,0 +1,9 @@
+name: answer_question
+description: Ask mode. Code finds the vault facts closest to a question (embeddings + keywords); the model answers in 1-4 short sentences using only those numbered facts and cites the facts each sentence uses. Code checks every sentence against the facts it cites (words, numbers, negations) and drops any that fail.
+inputs: [question, facts]
+unit: questions
+prompt: prompt.md
+schema: schema.json
+checks: checks.py
+model_settings:
+  temperature: 0

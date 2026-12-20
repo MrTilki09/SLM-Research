@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Requirements finder</title>
+<style>
+  :root {
+    --bg: #f6f6f3; --panel: #ffffff; --ink: #1c1c1a; --muted: #6a6a64; --line: #dfdfd8;
+    --soft: #f1f1ec; --accent: #2b5fd9; --accent-ink: #ffffff; --bad: #b3261e; --badbg: #fbe7e5;
+    --ok: #1f7a3a; --okbg: #e3f3e6; --warn: #8a5a00; --warnbg: #fdf1d8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161614; --panel: #1f1f1c; --ink: #ecece6; --muted: #a2a29a; --line: #34342f;
+      --soft: #262622; --accent: #6f95f0; --accent-ink: #0d1424; --bad: #f2948d; --badbg: #3a1f1d;
+      --ok: #7fd497; --okbg: #1d3324; --warn: #f0c46b; --warnbg: #3a2f17;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .app { max-width: 1400px; margin: 0 auto; padding: 0 16px 40px; }
+  header { padding: 14px 0 6px; }
+  header h1 { margin: 0; font-size: 17px; }
+  .muted { color: var(--muted); font-size: 13px; }
+  .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; margin: 10px 0; }
+  .panel h2 { font-size: 15px; margin: 0 0 8px; }
+  label { display: block; font-size: 12px; color: var(--muted); margin: 8px 0 3px; }
+  textarea, input[type=text], input[type=search], select { font: 14px/1.4 system-ui, sans-serif; padding: 6px 8px;
+    border: 1px solid var(--line); border-radius: 6px; background: var(--panel); color: var(--ink); }
+  textarea { width: 100%; min-height: 54px; resize: vertical; font-family: ui-monospace, Consolas, monospace; }
+  .row { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin-top: 10px; }
+  button { font: inherit; padding: 7px 16px; border-radius: 6px; border: 1px solid var(--accent);
+    background: var(--accent); color: var(--accent-ink); cursor: pointer; font-weight: 600; }
+  button.ghost { background: transparent; color: var(--accent); }
+  button:disabled { opacity: .55; cursor: default; }
+  #status { font-size: 14px; margin-top: 8px; min-height: 1.3em; }
+  #status.err { color: var(--bad); }
+  #log { font: 12.5px/1.5 ui-monospace, Consolas, monospace; white-space: pre-wrap; word-break: break-word;
+    background: var(--soft); border-radius: 6px; padding: 8px 10px; margin: 8px 0 0; max-height: 140px; overflow: auto; }
+  #log:empty { display: none; }
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; align-items: end; }
+  .filters > div { display: flex; flex-direction: column; }
+  .filters label { margin: 0 0 3px; }
+  .filters input[type=search] { width: 220px; }
+  .check { display: flex; gap: 6px; align-items: center; font-size: 14px; padding-bottom: 6px; }
+  .grid { display: grid; grid-template-columns: minmax(0, 3fr) minmax(280px, 1fr); gap: 12px; align-items: start; }
+  @media (max-width: 1000px) { .grid { grid-template-columns: minmax(0, 1fr); } }
+  .tablewrap { overflow: auto; max-height: 70vh; }
+  table { border-collapse: collapse; width: 100%; font-size: 13px; }
+  th, td { border-bottom: 1px solid var(--line); padding: 5px 7px; text-align: left; vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; position: sticky; top: 0; background: var(--panel); white-space: nowrap; }
+  td.q { min-width: 260px; max-width: 640px; }
+  td.nw { white-space: nowrap; }
+  td.sec { min-width: 120px; max-width: 220px; color: var(--muted); }
+  table.onedoc .doccol { display: none; }
+  .tag { display: inline-block; padding: 0 7px; border-radius: 10px; font-size: 12px; font-weight: 600; }
+  .t-obligation { background: var(--soft); color: var(--ink); }
+  .t-permission { background: var(--okbg); color: var(--ok); }
+  .t-prohibition { background: var(--badbg); color: var(--bad); }
+  .review li { font-size: 13px; margin: 0 0 8px; }
+  .review ul { padding-left: 18px; margin: 0; max-height: 70vh; overflow: auto; }
+  .why { color: var(--warn); background: var(--warnbg); border-radius: 4px; padding: 0 5px; font-size: 12px; }
+  .counts span { margin-right: 14px; font-size: 14px; }
+  code { font: 12.5px ui-monospace, Consolas, monospace; background: var(--soft); padding: 1px 4px; border-radius: 4px; word-break: break-all; }
+  #results[hidden] { display: none; }
+</style>
+</head>
+<body>
+<div class="app">
+  <header>
+    <h1>Requirements finder</h1>
+    <div class="muted">Finds every must / may / must-not in tenders, contracts, policies and regulations as exact quotes,
+      with type, section, party, category, deadline and amount. Runs on the local model; same as
+      <code>python -m slmresearch run --method requirements</code>. Results are a draft: check the review list.</div>
+  </header>
+
+  <div class="panel">
+    <label for="files">Pick files (.pdf, .html, .txt, .md)</label>
+    <input type="file" id="files" multiple accept=".pdf,.html,.htm,.txt,.md">
+    <label for="paths">…or web links (https://…, a page or a PDF) and files / folders on this computer, one per line,
+      mixed (folders are searched recursively; links are fetched once and saved under <code>data/fetched/</code>)</label>
+    <textarea id="paths" rows="4" placeholder="https://www.legislation.gov.uk/uksi/2015/102/regulation/57&#10;https://example.gov/tender.pdf&#10;D:\tenders\city-rfp.pdf"></textarea>
+    <div class="row">
+      <button id="run">Find requirements</button>
+      <label class="check"><input type="checkbox" id="classifier" checked> also use the trained classifier
+        (finds about 3 more in 100 requirements, same precision)</label>
+      <span class="muted">A 30-page tender takes about 2 minutes with LM Studio loaded at 8 parallel requests (about 3 minutes at 4).</span>
+    </div>
+    <div id="status" role="status"></div>
+    <pre id="log"></pre>
+  </div>
+
+  <section id="results" hidden>
+    <div class="panel" id="sources-panel">
+      <h2>Inputs</h2>
+      <table id="sources"><thead><tr><th>Input</th><th>Result</th><th>Words</th></tr></thead><tbody></tbody></table>
+    </div>
+    <div class="panel">
+      <div class="counts" id="counts"></div>
+      <div class="muted" id="files-out"></div>
+    </div>
+    <div class="panel" id="keydates-panel" hidden>
+      <h2>Key dates <span class="muted">(found by code: a date next to a tender event such as due, closing, questions,
+        site visit, award or start; check against the document)</span></h2>
+      <ul id="keydates" style="margin:0;padding-left:18px"></ul>
+    </div>
+    <div class="panel filters" aria-label="Filters">
+      <div><label for="f-text">Search quote</label><input type="search" id="f-text" placeholder="e.g. insurance"></div>
+      <div><label for="f-doc">Document</label><select id="f-doc"></select></div>
+      <div><label for="f-type">Type</label><select id="f-type"></select></div>
+      <div><label for="f-party">Party</label><select id="f-party"></select></div>
+      <div><label for="f-cat">Category</label><select id="f-cat"></select></div>
+      <label class="check"><input type="checkbox" id="f-deadline"> has deadline</label>
+      <label class="check"><input type="checkbox" id="f-amount"> has amount</label>
+      <div class="row" style="margin:0 0 0 auto">
+        <button class="ghost" id="exp-csv">Export CSV</button>
+        <button class="ghost" id="exp-md">Export Markdown</button>
+      </div>
+    </div>
+    <div class="grid">
+      <div class="panel">
+        <h2>Compliance matrix <span class="muted" id="shown"></span></h2>
+        <div class="tablewrap">
+          <table id="matrix">
+            <thead><tr><th>Type</th><th>Quote</th><th>Section</th><th>Party</th><th>Category</th><th>Deadline</th><th>Amount</th><th class="doccol">Document</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="panel review">
+        <h2>Please check <span class="muted" id="review-n"></span></h2>
+        <div class="muted" style="margin-bottom:8px">Sentences that were not kept but have a modal, legal-effect or
+          deadline cue. About a third of the misses show up here.</div>
+        <ul id="review"></ul>
+        <details id="rec-box" style="margin-top:12px">
+          <summary>Recommendations <span class="muted" id="rec-n"></span></summary>
+          <div class="muted" style="margin:6px 0 8px">"Should" / "recommended" / "encouraged" sentences. They are advice
+            under the annotation rules, so they are not counted as requirements, but tenders often mean them.</div>
+          <ul id="recs"></ul>
+        </details>
+      </div>
+    </div>
+  </section>
+</div>
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+const base = p => String(p || "").split(/[\\/]/).pop();
+let data = null;
+
+function setStatus(text, err) { $("status").textContent = text; $("status").className = err ? "err" : ""; }
+
+async function api(path, body) {
+  const r = await fetch(path, body ? {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(body)} : {});
+  const j = await r.json();
+  if (!r.ok) throw new Error(j.error || r.statusText);
+  return j;
+}
+
+function toBase64(file) {
+  return new Promise((ok, bad) => {
+    const fr = new FileReader();
+    fr.onload = () => ok(String(fr.result).split(",")[1] || "");
+    fr.onerror = () => bad(fr.error);
+    fr.readAsDataURL(file);
+  });
+}
+
+$("run").onclick = async () => {
+  $("run").disabled = true; $("log").textContent = ""; $("results").hidden = true;
+  try {
+    const paths = $("paths").value.split(/\r?\n/).map(s => s.trim()).filter(Boolean);
+    for (const f of $("files").files) {
+      setStatus(`Uploading ${f.name}…`);
+      paths.push((await api("/api/upload", {name: f.name, data: await toBase64(f)})).path);
+    }
+    if (!paths.length) throw new Error("Pick a file or type a path first.");
+    const {job, files} = await api("/api/documents/run", {paths, method: "requirements", classifier: $("classifier").checked});
+    setStatus(`Running on ${files} input(s)… links are fetched first`);
+    while (true) {
+      await new Promise(r => setTimeout(r, 1500));
+      const s = await api(`/api/documents/status?job=${encodeURIComponent(job)}`);
+      $("log").textContent = s.lines.join("\n"); $("log").scrollTop = 1e9;
+      if (s.state === "error") throw new Error(s.error);
+      if (s.state === "done") break;
+    }
+    data = await api(`/api/requirements/result?job=${encodeURIComponent(job)}`);
+    const bad = (data.documents || []).filter(d => d.error).length;
+    setStatus(bad ? `Done. ${bad} input(s) could not be used: see Inputs.` : "Done.");
+    show();
+  } catch (e) {
+    setStatus(e.message, true);
+  } finally {
+    $("run").disabled = false;
+  }
+};
+
+function options(sel, values, all) {
+  const cur = sel.value;
+  sel.innerHTML = `<option value="">${all}</option>` +
+    [...new Set(values)].filter(v => v !== "").sort().map(v => `<option>${esc(v)}</option>`).join("");
+  if ([...sel.options].some(o => o.value === cur)) sel.value = cur;
+}
+
+function showSources() {
+  const docs = data.documents || [];
+  $("sources").tBodies[0].innerHTML = docs.map(d => {
+    const name = d.source_url ? `<a href="${esc(d.source_url)}" target="_blank" rel="noopener">${esc(d.source_url)}</a>` +
+      (d.error ? "" : `<br><span class="muted">saved: ${esc(base(d.file))}</span>`) : esc(base(d.file));
+    const res = d.error ? `<span class="tag t-prohibition">failed</span> ${esc(d.error)}`
+      : `<span class="tag t-permission">${d.source_url ? "fetched ok" : "read ok"}</span> ${esc(d.type || "")}`;
+    return `<tr><td class="q">${name}</td><td>${res}</td><td class="nw">${esc(d.words ?? "")}</td></tr>`;
+  }).join("") || `<tr><td colspan="3" class="muted">No inputs.</td></tr>`;
+}
+
+function show() {
+  showSources();
+  const rows = data.rows;
+  const by = t => rows.filter(r => r.type === t).length;
+  $("counts").innerHTML = `<span><b>${rows.length}</b> requirements</span><span>${by("obligation")} obligations</span>` +
+    `<span>${by("permission")} permissions</span><span>${by("prohibition")} prohibitions</span>` +
+    `<span><b>${data.review.length}</b> to check</span>`;
+  $("files-out").innerHTML = `Saved: <code>${esc(data.requirements_csv)}</code> · <code>${esc(data.review_csv || "")}</code>`;
+  options($("f-doc"), rows.map(r => r.document).concat(data.review.map(r => r.document)), "all");
+  options($("f-type"), rows.map(r => r.type), "all");
+  options($("f-party"), rows.map(r => r.party || "(none)"), "all");
+  options($("f-cat"), rows.map(r => r.category || "(none)"), "all");
+  $("results").hidden = false;
+  render();
+}
+
+function filtered() {
+  const text = $("f-text").value.trim().toLowerCase(), doc = $("f-doc").value, type = $("f-type").value,
+        party = $("f-party").value, cat = $("f-cat").value;
+  return data.rows.filter(r =>
+    (!text || (r.quote + " " + r.section).toLowerCase().includes(text)) && (!doc || r.document === doc) &&
+    (!type || r.type === type) && (!party || (r.party || "(none)") === party) &&
+    (!cat || (r.category || "(none)") === cat) && (!$("f-deadline").checked || r.deadline) &&
+    (!$("f-amount").checked || r.amount));
+}
+
+function render() {
+  if (!data) return;
+  const rows = filtered();
+  $("shown").textContent = `(${rows.length} of ${data.rows.length})`;
+  const many = new Set(data.rows.map(r => r.document)).size > 1;
+  $("matrix").classList.toggle("onedoc", !many);
+  $("matrix").tBodies[0].innerHTML = rows.map(r => `<tr><td><span class="tag t-${esc(r.type)}">${esc(r.type)}</span></td>` +
+    `<td class="q">${esc(r.quote)}</td><td class="sec">${esc(r.section)}</td><td>${esc(r.party)}</td><td>${esc(r.category)}</td>` +
+    `<td>${esc(r.deadline)}</td><td>${esc(r.amount)}</td><td class="nw doccol">${r.source_url ? `<a href="${esc(r.source_url)}" target="_blank" rel="noopener" title="${esc(r.source_url)}">${esc(base(r.document))}</a>` : esc(base(r.document))}</td></tr>`).join("") ||
+    `<tr><td colspan="8" class="muted">No requirement matches these filters.</td></tr>`;
+  const doc = $("f-doc").value, text = $("f-text").value.trim().toLowerCase();
+  const rev = data.review.filter(r => (!doc || r.document === doc) && (!text || r.text.toLowerCase().includes(text)));
+  $("review-n").textContent = `(${rev.length})`;
+  $("review").innerHTML = rev.map(r => `<li>${esc(r.text)}<br><span class="muted">${esc(base(r.document))}` +
+    `${r.section ? " · " + esc(r.section) : ""} · cue: ${esc(r.cue)}</span> <span class="why">${esc(r.why_not_kept)}</span></li>`).join("") ||
+    `<li class="muted">Nothing to check.</li>`;
+  const recs = (data.recommendations || []).filter(r => (!doc || r.document === doc) && (!text || r.text.toLowerCase().includes(text)));
+  $("rec-n").textContent = `(${recs.length})`;
+  $("recs").innerHTML = recs.map(r => `<li>${esc(r.text)}<br><span class="muted">${esc(base(r.document))}` +
+    `${r.section ? " · " + esc(r.section) : ""}</span></li>`).join("") || `<li class="muted">None.</li>`;
+  const kd = (data.key_dates || []).filter(r => !doc || r.document === doc);
+  $("keydates-panel").hidden = !kd.length;
+  $("keydates").innerHTML = kd.map(r => `<li><b>${esc(r.date)}</b> · ${esc(r.text)}` +
+    `${many ? ' <span class="muted">' + esc(base(r.document)) + "</span>" : ""}</li>`).join("");
+}
+
+for (const id of ["f-text", "f-doc", "f-type", "f-party", "f-cat", "f-deadline", "f-amount"])
+  $(id).addEventListener("input", render);
+
+const COLS = ["document", "section", "type", "party", "category", "deadline", "amount", "quote", "source_url"];
+function download(name, text, type) {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([text], {type}));
+  a.download = name; a.click(); URL.revokeObjectURL(a.href);
+}
+$("exp-csv").onclick = () => {
+  const cell = v => `"${String(v ?? "").replace(/"/g, '""')}"`;
+  const lines = [COLS.join(",")].concat(filtered().map(r => COLS.map(c => cell(c === "document" ? base(r[c]) : r[c])).join(",")));
+  download("requirements.csv", "\ufeff" + lines.join("\r\n"), "text/csv");
+};
+$("exp-md").onclick = () => {
+  const cell = v => String(v ?? "").replace(/\|/g, "\\|").replace(/\s+/g, " ");
+  const lines = ["| " + COLS.join(" | ") + " |", "|" + COLS.map(() => "---").join("|") + "|"]
+    .concat(filtered().map(r => "| " + COLS.map(c => cell(c === "document" ? base(r[c]) : r[c])).join(" | ") + " |"));
+  download("requirements.md", "# Requirements\n\n" + lines.join("\n") + "\n", "text/markdown");
+};
+</script>
+</body>
+</html>

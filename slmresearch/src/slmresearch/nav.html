@@ -1,0 +1,28 @@
+<style>
+  .slm-nav { position: fixed; top: 0; left: 0; bottom: 0; width: 148px; z-index: 50;
+             background: var(--panel, #fff); border-right: 1px solid var(--line, #dfdfd8);
+             padding: 14px 10px; font: 14px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .slm-nav b { display: block; font-size: 13px; color: var(--muted, #6a6a64); margin: 0 6px 10px; }
+  .slm-nav a { display: block; padding: 7px 8px; border-radius: 6px; color: var(--ink, #1c1c1a);
+               text-decoration: none; margin-bottom: 2px; }
+  .slm-nav a:hover { background: var(--soft, #f1f1ec); }
+  .slm-nav a[aria-current="page"] { background: var(--accent, #2b5fd9); color: var(--accent-ink, #fff); }
+  .slm-nav small { display: block; font-size: 11px; opacity: .8; }
+  body { padding-left: 148px; }
+  @media (max-width: 760px) {
+    .slm-nav { position: static; width: auto; display: flex; gap: 6px; align-items: center;
+               border-right: 0; border-bottom: 1px solid var(--line, #dfdfd8); padding: 8px 12px; }
+    .slm-nav b { margin: 0 6px 0 0; }
+    .slm-nav a { margin: 0; }
+    .slm-nav small { display: none; }
+    body { padding-left: 0; }
+  }
+</style>
+<nav class="slm-nav" aria-label="Pages">
+  <b>slmresearch</b>
+  <a href="/chat" data-page="chat">Chat<small>test any text</small></a>
+  <a href="/stage1" data-page="stage1">Eval lab<small>score methods on test pages</small></a>
+  <a href="/stage2" data-page="stage2">Method compare<small>one message, 4 methods</small></a>
+  <a href="/documents" data-page="documents">Documents<small>files to notes</small></a>
+  <a href="/requirements" data-page="requirements">Requirements<small>compliance matrix</small></a>
+</nav>

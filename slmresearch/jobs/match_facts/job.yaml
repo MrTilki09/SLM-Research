@@ -1,0 +1,9 @@
+name: match_facts
+description: Vault connect. For two facts that code found close in meaning (embeddings), the model picks how they relate from a closed list. Code checks the answer (a "same" with different numbers becomes "related").
+inputs: [a, b]
+unit: pairs
+prompt: prompt.md
+schema: schema.json
+checks: checks.py
+model_settings:
+  temperature: 0

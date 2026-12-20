@@ -1,0 +1,44 @@
+---
+title: "Bayezid then turned to the east (pasted-txt-20261218-1630 759)"
+type: fact
+tags: [slm, fact]
+summary: "Bayezid then turned to the east"
+status: unreviewed
+date: 2026-12-18
+sources:
+  - "[[Source - pasted.txt 2026-12-18 1630]]"
+method: label_clauses
+label: fact
+source: "[[Source - pasted.txt 2026-12-18 1630]]"
+created: "2026-12-18T16:30:32"
+order: 759
+sentence_no: 288
+entities:
+  - "Bayezid"
+inferred:
+  - "Middle East"
+inferred_via:
+  - "the east"
+fragment: false
+---
+
+# Bayezid then turned to the east (pasted-txt-20261218-1630 759)
+
+> Bayezid then turned to the east
+
+**Sentence:** Bayezid then turned to the east, where previous conquests as far as the Euphrates River had brought the Ottomans up to the Mamluk empire.
+
+<!-- auto:start -->
+## Entities
+- [[Bayezid]]
+## Possible entities (inferred)
+- [[Middle East]] - via "the east"
+## Same sentence
+- [[Bayezid then turned … where previous conquests as far as (pasted-txt-20261218-1630 760)]]
+## Related
+- [[Bayezid’s predecessors had avoided forceful annexation (pasted-txt-20261218-1630 154)]] - shares [[Bayezid]]
+- [[That stimulated a general revolt in (pasted-txt-20261218-1630 163)]] - shares [[Bayezid]]
+- [[By 1390 Bayezid had overwhelmed (pasted-txt-20261218-1630 164)]] - shares [[Bayezid]]
+- [[Bayezid quickly smashed the rebels (1390–93), (pasted-txt-20261218-1630 171)]] - shares [[Bayezid]]
+- [[The effort was beaten back by (pasted-txt-20261218-1630 174)]] - shares [[Bayezid]]
+<!-- auto:end -->

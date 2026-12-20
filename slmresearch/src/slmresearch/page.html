@@ -174,6 +174,7 @@ async function init() {
   const st = await api("/api/state");
   const d = st.defaults;
   for (const j of st.jobs) $("job").add(new Option(j, j));
+  if (st.jobs.includes("label_clauses")) $("job").value = "label_clauses";  // best setup so far (round 3)
   const models = st.models.includes(d.model) ? st.models : [d.model, ...st.models];
   for (const m of models) $("model").add(new Option(m, m));
   $("model").value = d.model;

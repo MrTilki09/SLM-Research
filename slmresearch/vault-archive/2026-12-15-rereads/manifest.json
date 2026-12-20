@@ -1,0 +1,1262 @@
+{
+ "made": "2026-12-15T16:03:06",
+ "kept": {
+  "01-tender-tompkins.txt": "Source - 01-tender-tompkins.txt 2026-12-04 1558",
+  "test.txt": "Source - test.txt 2026-12-07 1338"
+ },
+ "moved": [
+  {
+   "from": "vault\\sources\\Source - 01-tender-tompkins.txt 2026-12-04 1555.md",
+   "to": "vault-archive\\2026-12-15-rereads\\sources\\Source - 01-tender-tompkins.txt 2026-12-04 1555.md"
+  },
+  {
+   "from": "vault\\facts\\(a) The execution of a contract (01-tender-tompkins-txt-20261204-1555 63).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\(a) The execution of a contract (01-tender-tompkins-txt-20261204-1555 63).md"
+  },
+  {
+   "from": "vault\\facts\\(b) If there are unauthorized additions, (01-tender-tompkins-txt-20261204-1555 29).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\(b) If there are unauthorized additions, (01-tender-tompkins-txt-20261204-1555 29).md"
+  },
+  {
+   "from": "vault\\facts\\(b) The issue of a purchase (01-tender-tompkins-txt-20261204-1555 64).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\(b) The issue of a purchase (01-tender-tompkins-txt-20261204-1555 64).md"
+  },
+  {
+   "from": "vault\\facts\\(c) If the bid is not (01-tender-tompkins-txt-20261204-1555 30).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\(c) If the bid is not (01-tender-tompkins-txt-20261204-1555 30).md"
+  },
+  {
+   "from": "vault\\facts\\A bid may be rejected if (01-tender-tompkins-txt-20261204-1555 25).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\A bid may be rejected if (01-tender-tompkins-txt-20261204-1555 25).md"
+  },
+  {
+   "from": "vault\\facts\\A bid may be rejected if (01-tender-tompkins-txt-20261204-1555 26).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\A bid may be rejected if (01-tender-tompkins-txt-20261204-1555 26).md"
+  },
+  {
+   "from": "vault\\facts\\A conditional or … and Contract award may be made (01-tender-tompkins-txt-20261204-1555 62).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\A conditional or … and Contract award may be made (01-tender-tompkins-txt-20261204-1555 62).md"
+  },
+  {
+   "from": "vault\\facts\\All names must be printed or (01-tender-tompkins-txt-20261204-1555 46).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\All names must be printed or (01-tender-tompkins-txt-20261204-1555 46).md"
+  },
+  {
+   "from": "vault\\facts\\Any attempt to withdraw a bid (01-tender-tompkins-txt-20261204-1555 69).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Any attempt to withdraw a bid (01-tender-tompkins-txt-20261204-1555 69).md"
+  },
+  {
+   "from": "vault\\facts\\Any confidential information, such as a (01-tender-tompkins-txt-20261204-1555 03).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Any confidential information, such as a (01-tender-tompkins-txt-20261204-1555 03).md"
+  },
+  {
+   "from": "vault\\facts\\Bid Due Date Time August 13, 2026, (01-tender-tompkins-txt-20261204-1555 06).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Bid Due Date Time August 13, 2026, (01-tender-tompkins-txt-20261204-1555 06).md"
+  },
+  {
+   "from": "vault\\facts\\BID SECURITY The bid security for (01-tender-tompkins-txt-20261204-1555 22).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\BID SECURITY The bid security for (01-tender-tompkins-txt-20261204-1555 22).md"
+  },
+  {
+   "from": "vault\\facts\\Bidders are to indicate on their (01-tender-tompkins-txt-20261204-1555 50).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Bidders are to indicate on their (01-tender-tompkins-txt-20261204-1555 50).md"
+  },
+  {
+   "from": "vault\\facts\\Bidders who do not have or (01-tender-tompkins-txt-20261204-1555 14).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Bidders who do not have or (01-tender-tompkins-txt-20261204-1555 14).md"
+  },
+  {
+   "from": "vault\\facts\\Bids and any other required documents (01-tender-tompkins-txt-20261204-1555 13).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Bids and any other required documents (01-tender-tompkins-txt-20261204-1555 13).md"
+  },
+  {
+   "from": "vault\\facts\\Bids by corporations must be executed (01-tender-tompkins-txt-20261204-1555 40).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Bids by corporations must be executed (01-tender-tompkins-txt-20261204-1555 40).md"
+  },
+  {
+   "from": "vault\\facts\\Bids by corporations … and the corporate seal must be (01-tender-tompkins-txt-20261204-1555 41).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Bids by corporations … and the corporate seal must be (01-tender-tompkins-txt-20261204-1555 41).md"
+  },
+  {
+   "from": "vault\\facts\\Bids by partnerships must be executed (01-tender-tompkins-txt-20261204-1555 43).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Bids by partnerships must be executed (01-tender-tompkins-txt-20261204-1555 43).md"
+  },
+  {
+   "from": "vault\\facts\\Bids by partnerships … and signed by a partner whose (01-tender-tompkins-txt-20261204-1555 44).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Bids by partnerships … and signed by a partner whose (01-tender-tompkins-txt-20261204-1555 44).md"
+  },
+  {
+   "from": "vault\\facts\\Bids completed in ink must be (01-tender-tompkins-txt-20261204-1555 38).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Bids completed in ink must be (01-tender-tompkins-txt-20261204-1555 38).md"
+  },
+  {
+   "from": "vault\\facts\\Bids may be modified or withdrawn (01-tender-tompkins-txt-20261204-1555 67).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Bids may be modified or withdrawn (01-tender-tompkins-txt-20261204-1555 67).md"
+  },
+  {
+   "from": "vault\\facts\\Bids must be made on the (01-tender-tompkins-txt-20261204-1555 36).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Bids must be made on the (01-tender-tompkins-txt-20261204-1555 36).md"
+  },
+  {
+   "from": "vault\\facts\\Bids must be … and must be completed in ink (01-tender-tompkins-txt-20261204-1555 37).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Bids must be … and must be completed in ink (01-tender-tompkins-txt-20261204-1555 37).md"
+  },
+  {
+   "from": "vault\\facts\\Bids proposals received from bidders who have (01-tender-tompkins-txt-20261204-1555 23).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Bids proposals received from bidders who have (01-tender-tompkins-txt-20261204-1555 23).md"
+  },
+  {
+   "from": "vault\\facts\\Bids proposals received from … may be rejected. (01-tender-tompkins-txt-20261204-1555 24).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Bids proposals received from … may be rejected. (01-tender-tompkins-txt-20261204-1555 24).md"
+  },
+  {
+   "from": "vault\\facts\\Bids shall be uploaded and responded (01-tender-tompkins-txt-20261204-1555 15).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Bids shall be uploaded and responded (01-tender-tompkins-txt-20261204-1555 15).md"
+  },
+  {
+   "from": "vault\\facts\\Bids will be considered irregular (01-tender-tompkins-txt-20261204-1555 28).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Bids will be considered irregular (01-tender-tompkins-txt-20261204-1555 28).md"
+  },
+  {
+   "from": "vault\\facts\\By submitting a bid the bidder (01-tender-tompkins-txt-20261204-1555 35).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\By submitting a bid the bidder (01-tender-tompkins-txt-20261204-1555 35).md"
+  },
+  {
+   "from": "vault\\facts\\Complete sets of Bid Documents must (01-tender-tompkins-txt-20261204-1555 07).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Complete sets of Bid Documents must (01-tender-tompkins-txt-20261204-1555 07).md"
+  },
+  {
+   "from": "vault\\facts\\CONTRACT REASSIGNMENT The respondent shall not (01-tender-tompkins-txt-20261204-1555 51).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\CONTRACT REASSIGNMENT The respondent shall not (01-tender-tompkins-txt-20261204-1555 51).md"
+  },
+  {
+   "from": "vault\\facts\\DEADLINE FOR QUESTIONS August 6, 2026 (01-tender-tompkins-txt-20261204-1555 01).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\DEADLINE FOR QUESTIONS August 6, 2026 (01-tender-tompkins-txt-20261204-1555 01).md"
+  },
+  {
+   "from": "vault\\facts\\DELIVERY All pricing shall include delivery. (01-tender-tompkins-txt-20261204-1555 49).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\DELIVERY All pricing shall include delivery. (01-tender-tompkins-txt-20261204-1555 49).md"
+  },
+  {
+   "from": "vault\\facts\\Deviations to the specifications shall be (01-tender-tompkins-txt-20261204-1555 48).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Deviations to the specifications shall be (01-tender-tompkins-txt-20261204-1555 48).md"
+  },
+  {
+   "from": "vault\\facts\\Failure to do so does not (01-tender-tompkins-txt-20261204-1555 10).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Failure to do so does not (01-tender-tompkins-txt-20261204-1555 10).md"
+  },
+  {
+   "from": "vault\\facts\\If, prior to awarding of the (01-tender-tompkins-txt-20261204-1555 68).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\If, prior to awarding of the (01-tender-tompkins-txt-20261204-1555 68).md"
+  },
+  {
+   "from": "vault\\facts\\It is the respondent’s responsibility to (01-tender-tompkins-txt-20261204-1555 12).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\It is the respondent’s responsibility to (01-tender-tompkins-txt-20261204-1555 12).md"
+  },
+  {
+   "from": "vault\\facts\\LITERATURE Bidders must provide literature with (01-tender-tompkins-txt-20261204-1555 54).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\LITERATURE Bidders must provide literature with (01-tender-tompkins-txt-20261204-1555 54).md"
+  },
+  {
+   "from": "vault\\facts\\No payments on Prevailing Wage projects (01-tender-tompkins-txt-20261204-1555 33).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\No payments on Prevailing Wage projects (01-tender-tompkins-txt-20261204-1555 33).md"
+  },
+  {
+   "from": "vault\\facts\\Projects that are out for bid (01-tender-tompkins-txt-20261204-1555 31).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Projects that are out for bid (01-tender-tompkins-txt-20261204-1555 31).md"
+  },
+  {
+   "from": "vault\\facts\\PROPOSALS DUE August 13, 2026 BEFORE (01-tender-tompkins-txt-20261204-1555 02).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\PROPOSALS DUE August 13, 2026 BEFORE (01-tender-tompkins-txt-20261204-1555 02).md"
+  },
+  {
+   "from": "vault\\facts\\Questions received less than seven (7) (01-tender-tompkins-txt-20261204-1555 56).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Questions received less than seven (7) (01-tender-tompkins-txt-20261204-1555 56).md"
+  },
+  {
+   "from": "vault\\facts\\Requests for clarification to the specifications (01-tender-tompkins-txt-20261204-1555 55).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Requests for clarification to the specifications (01-tender-tompkins-txt-20261204-1555 55).md"
+  },
+  {
+   "from": "vault\\facts\\Respondents shall read all documents contained (01-tender-tompkins-txt-20261204-1555 09).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Respondents shall read all documents contained (01-tender-tompkins-txt-20261204-1555 09).md"
+  },
+  {
+   "from": "vault\\facts\\Respondents shall submit all forms that (01-tender-tompkins-txt-20261204-1555 16).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Respondents shall submit all forms that (01-tender-tompkins-txt-20261204-1555 16).md"
+  },
+  {
+   "from": "vault\\facts\\TERM of BID The term of (01-tender-tompkins-txt-20261204-1555 20).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\TERM of BID The term of (01-tender-tompkins-txt-20261204-1555 20).md"
+  },
+  {
+   "from": "vault\\facts\\The address to which communications regarding (01-tender-tompkins-txt-20261204-1555 47).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\The address to which communications regarding (01-tender-tompkins-txt-20261204-1555 47).md"
+  },
+  {
+   "from": "vault\\facts\\The Bid Form must be signed (01-tender-tompkins-txt-20261204-1555 39).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\The Bid Form must be signed (01-tender-tompkins-txt-20261204-1555 39).md"
+  },
+  {
+   "from": "vault\\facts\\The contract may not be amended (01-tender-tompkins-txt-20261204-1555 52).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\The contract may not be amended (01-tender-tompkins-txt-20261204-1555 52).md"
+  },
+  {
+   "from": "vault\\facts\\The contract may … nor may any obligations be waived (01-tender-tompkins-txt-20261204-1555 53).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\The contract may … nor may any obligations be waived (01-tender-tompkins-txt-20261204-1555 53).md"
+  },
+  {
+   "from": "vault\\facts\\The corporate address and state of (01-tender-tompkins-txt-20261204-1555 42).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\The corporate address and state of (01-tender-tompkins-txt-20261204-1555 42).md"
+  },
+  {
+   "from": "vault\\facts\\The County does not assume any (01-tender-tompkins-txt-20261204-1555 08).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\The County does not assume any (01-tender-tompkins-txt-20261204-1555 08).md"
+  },
+  {
+   "from": "vault\\facts\\The County reserves the right to (01-tender-tompkins-txt-20261204-1555 11).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\The County reserves the right to (01-tender-tompkins-txt-20261204-1555 11).md"
+  },
+  {
+   "from": "vault\\facts\\The County reserves the right to (01-tender-tompkins-txt-20261204-1555 58).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\The County reserves the right to (01-tender-tompkins-txt-20261204-1555 58).md"
+  },
+  {
+   "from": "vault\\facts\\The County reserves the right to (01-tender-tompkins-txt-20261204-1555 65).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\The County reserves the right to (01-tender-tompkins-txt-20261204-1555 65).md"
+  },
+  {
+   "from": "vault\\facts\\The County reserves the right to (01-tender-tompkins-txt-20261204-1555 66).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\The County reserves the right to (01-tender-tompkins-txt-20261204-1555 66).md"
+  },
+  {
+   "from": "vault\\facts\\The County reserves … and omissions if the County determines (01-tender-tompkins-txt-20261204-1555 59).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\The County reserves … and omissions if the County determines (01-tender-tompkins-txt-20261204-1555 59).md"
+  },
+  {
+   "from": "vault\\facts\\The County will be bound only (01-tender-tompkins-txt-20261204-1555 57).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\The County will be bound only (01-tender-tompkins-txt-20261204-1555 57).md"
+  },
+  {
+   "from": "vault\\facts\\The County, in its sole discretion, (01-tender-tompkins-txt-20261204-1555 60).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\The County, in its sole discretion, (01-tender-tompkins-txt-20261204-1555 60).md"
+  },
+  {
+   "from": "vault\\facts\\The County, in … and the County’s decision shall be (01-tender-tompkins-txt-20261204-1555 61).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\The County, in … and the County’s decision shall be (01-tender-tompkins-txt-20261204-1555 61).md"
+  },
+  {
+   "from": "vault\\facts\\The official address of the partnership (01-tender-tompkins-txt-20261204-1555 45).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\The official address of the partnership (01-tender-tompkins-txt-20261204-1555 45).md"
+  },
+  {
+   "from": "vault\\facts\\The successful bidder is responsible for (01-tender-tompkins-txt-20261204-1555 32).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\The successful bidder is responsible for (01-tender-tompkins-txt-20261204-1555 32).md"
+  },
+  {
+   "from": "vault\\facts\\This contract may be extended by (01-tender-tompkins-txt-20261204-1555 21).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\This contract may be extended by (01-tender-tompkins-txt-20261204-1555 21).md"
+  },
+  {
+   "from": "vault\\facts\\This invitation to respond does not (01-tender-tompkins-txt-20261204-1555 04).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\This invitation to respond does not (01-tender-tompkins-txt-20261204-1555 04).md"
+  },
+  {
+   "from": "vault\\facts\\This invitation to … nor shall the County be responsible (01-tender-tompkins-txt-20261204-1555 05).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\This invitation to … nor shall the County be responsible (01-tender-tompkins-txt-20261204-1555 05).md"
+  },
+  {
+   "from": "vault\\facts\\Tompkins County reserves the right to (01-tender-tompkins-txt-20261204-1555 17).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Tompkins County reserves the right to (01-tender-tompkins-txt-20261204-1555 17).md"
+  },
+  {
+   "from": "vault\\facts\\Tompkins County reserves the right to (01-tender-tompkins-txt-20261204-1555 27).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Tompkins County reserves the right to (01-tender-tompkins-txt-20261204-1555 27).md"
+  },
+  {
+   "from": "vault\\facts\\Tompkins County reserves … and to disregard all non-conforming, non-responsive (01-tender-tompkins-txt-20261204-1555 19).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Tompkins County reserves … and to disregard all non-conforming, non-responsive (01-tender-tompkins-txt-20261204-1555 19).md"
+  },
+  {
+   "from": "vault\\facts\\Tompkins County reserves … to waive all informalities (01-tender-tompkins-txt-20261204-1555 18).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Tompkins County reserves … to waive all informalities (01-tender-tompkins-txt-20261204-1555 18).md"
+  },
+  {
+   "from": "vault\\facts\\Vendors currently on the NYS Department (01-tender-tompkins-txt-20261204-1555 34).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Vendors currently on the NYS Department (01-tender-tompkins-txt-20261204-1555 34).md"
+  },
+  {
+   "from": "vault\\sources\\Source - 01-tender-tompkins.txt 2026-12-04 1556.md",
+   "to": "vault-archive\\2026-12-15-rereads\\sources\\Source - 01-tender-tompkins.txt 2026-12-04 1556.md"
+  },
+  {
+   "from": "vault\\facts\\(a) The execution of a contract (01-tender-tompkins-txt-20261204-1556 63).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\(a) The execution of a contract (01-tender-tompkins-txt-20261204-1556 63).md"
+  },
+  {
+   "from": "vault\\facts\\(b) If there are unauthorized additions, (01-tender-tompkins-txt-20261204-1556 29).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\(b) If there are unauthorized additions, (01-tender-tompkins-txt-20261204-1556 29).md"
+  },
+  {
+   "from": "vault\\facts\\(b) The issue of a purchase (01-tender-tompkins-txt-20261204-1556 64).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\(b) The issue of a purchase (01-tender-tompkins-txt-20261204-1556 64).md"
+  },
+  {
+   "from": "vault\\facts\\(c) If the bid is not (01-tender-tompkins-txt-20261204-1556 30).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\(c) If the bid is not (01-tender-tompkins-txt-20261204-1556 30).md"
+  },
+  {
+   "from": "vault\\facts\\A bid may be rejected if (01-tender-tompkins-txt-20261204-1556 25).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\A bid may be rejected if (01-tender-tompkins-txt-20261204-1556 25).md"
+  },
+  {
+   "from": "vault\\facts\\A bid may be rejected if (01-tender-tompkins-txt-20261204-1556 26).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\A bid may be rejected if (01-tender-tompkins-txt-20261204-1556 26).md"
+  },
+  {
+   "from": "vault\\facts\\A conditional or … and Contract award may be made (01-tender-tompkins-txt-20261204-1556 62).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\A conditional or … and Contract award may be made (01-tender-tompkins-txt-20261204-1556 62).md"
+  },
+  {
+   "from": "vault\\facts\\All names must be printed or (01-tender-tompkins-txt-20261204-1556 46).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\All names must be printed or (01-tender-tompkins-txt-20261204-1556 46).md"
+  },
+  {
+   "from": "vault\\facts\\Any attempt to withdraw a bid (01-tender-tompkins-txt-20261204-1556 69).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Any attempt to withdraw a bid (01-tender-tompkins-txt-20261204-1556 69).md"
+  },
+  {
+   "from": "vault\\facts\\Any confidential information, such as a (01-tender-tompkins-txt-20261204-1556 03).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Any confidential information, such as a (01-tender-tompkins-txt-20261204-1556 03).md"
+  },
+  {
+   "from": "vault\\facts\\Bid Due Date Time August 13, 2026, (01-tender-tompkins-txt-20261204-1556 06).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Bid Due Date Time August 13, 2026, (01-tender-tompkins-txt-20261204-1556 06).md"
+  },
+  {
+   "from": "vault\\facts\\BID SECURITY The bid security for (01-tender-tompkins-txt-20261204-1556 22).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\BID SECURITY The bid security for (01-tender-tompkins-txt-20261204-1556 22).md"
+  },
+  {
+   "from": "vault\\facts\\Bidders are to indicate on their (01-tender-tompkins-txt-20261204-1556 50).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Bidders are to indicate on their (01-tender-tompkins-txt-20261204-1556 50).md"
+  },
+  {
+   "from": "vault\\facts\\Bidders who do not have or (01-tender-tompkins-txt-20261204-1556 14).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Bidders who do not have or (01-tender-tompkins-txt-20261204-1556 14).md"
+  },
+  {
+   "from": "vault\\facts\\Bids and any other required documents (01-tender-tompkins-txt-20261204-1556 13).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Bids and any other required documents (01-tender-tompkins-txt-20261204-1556 13).md"
+  },
+  {
+   "from": "vault\\facts\\Bids by corporations must be executed (01-tender-tompkins-txt-20261204-1556 40).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Bids by corporations must be executed (01-tender-tompkins-txt-20261204-1556 40).md"
+  },
+  {
+   "from": "vault\\facts\\Bids by corporations … and the corporate seal must be (01-tender-tompkins-txt-20261204-1556 41).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Bids by corporations … and the corporate seal must be (01-tender-tompkins-txt-20261204-1556 41).md"
+  },
+  {
+   "from": "vault\\facts\\Bids by partnerships must be executed (01-tender-tompkins-txt-20261204-1556 43).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Bids by partnerships must be executed (01-tender-tompkins-txt-20261204-1556 43).md"
+  },
+  {
+   "from": "vault\\facts\\Bids by partnerships … and signed by a partner whose (01-tender-tompkins-txt-20261204-1556 44).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Bids by partnerships … and signed by a partner whose (01-tender-tompkins-txt-20261204-1556 44).md"
+  },
+  {
+   "from": "vault\\facts\\Bids completed in ink must be (01-tender-tompkins-txt-20261204-1556 38).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Bids completed in ink must be (01-tender-tompkins-txt-20261204-1556 38).md"
+  },
+  {
+   "from": "vault\\facts\\Bids may be modified or withdrawn (01-tender-tompkins-txt-20261204-1556 67).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Bids may be modified or withdrawn (01-tender-tompkins-txt-20261204-1556 67).md"
+  },
+  {
+   "from": "vault\\facts\\Bids must be made on the (01-tender-tompkins-txt-20261204-1556 36).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Bids must be made on the (01-tender-tompkins-txt-20261204-1556 36).md"
+  },
+  {
+   "from": "vault\\facts\\Bids must be … and must be completed in ink (01-tender-tompkins-txt-20261204-1556 37).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Bids must be … and must be completed in ink (01-tender-tompkins-txt-20261204-1556 37).md"
+  },
+  {
+   "from": "vault\\facts\\Bids proposals received from bidders who have (01-tender-tompkins-txt-20261204-1556 23).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Bids proposals received from bidders who have (01-tender-tompkins-txt-20261204-1556 23).md"
+  },
+  {
+   "from": "vault\\facts\\Bids proposals received from … may be rejected. (01-tender-tompkins-txt-20261204-1556 24).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Bids proposals received from … may be rejected. (01-tender-tompkins-txt-20261204-1556 24).md"
+  },
+  {
+   "from": "vault\\facts\\Bids shall be uploaded and responded (01-tender-tompkins-txt-20261204-1556 15).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Bids shall be uploaded and responded (01-tender-tompkins-txt-20261204-1556 15).md"
+  },
+  {
+   "from": "vault\\facts\\Bids will be considered irregular (01-tender-tompkins-txt-20261204-1556 28).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Bids will be considered irregular (01-tender-tompkins-txt-20261204-1556 28).md"
+  },
+  {
+   "from": "vault\\facts\\By submitting a bid the bidder (01-tender-tompkins-txt-20261204-1556 35).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\By submitting a bid the bidder (01-tender-tompkins-txt-20261204-1556 35).md"
+  },
+  {
+   "from": "vault\\facts\\Complete sets of Bid Documents must (01-tender-tompkins-txt-20261204-1556 07).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Complete sets of Bid Documents must (01-tender-tompkins-txt-20261204-1556 07).md"
+  },
+  {
+   "from": "vault\\facts\\CONTRACT REASSIGNMENT The respondent shall not (01-tender-tompkins-txt-20261204-1556 51).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\CONTRACT REASSIGNMENT The respondent shall not (01-tender-tompkins-txt-20261204-1556 51).md"
+  },
+  {
+   "from": "vault\\facts\\DEADLINE FOR QUESTIONS August 6, 2026 (01-tender-tompkins-txt-20261204-1556 01).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\DEADLINE FOR QUESTIONS August 6, 2026 (01-tender-tompkins-txt-20261204-1556 01).md"
+  },
+  {
+   "from": "vault\\facts\\DELIVERY All pricing shall include delivery. (01-tender-tompkins-txt-20261204-1556 49).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\DELIVERY All pricing shall include delivery. (01-tender-tompkins-txt-20261204-1556 49).md"
+  },
+  {
+   "from": "vault\\facts\\Deviations to the specifications shall be (01-tender-tompkins-txt-20261204-1556 48).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Deviations to the specifications shall be (01-tender-tompkins-txt-20261204-1556 48).md"
+  },
+  {
+   "from": "vault\\facts\\Failure to do so does not (01-tender-tompkins-txt-20261204-1556 10).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Failure to do so does not (01-tender-tompkins-txt-20261204-1556 10).md"
+  },
+  {
+   "from": "vault\\facts\\If, prior to awarding of the (01-tender-tompkins-txt-20261204-1556 68).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\If, prior to awarding of the (01-tender-tompkins-txt-20261204-1556 68).md"
+  },
+  {
+   "from": "vault\\facts\\It is the respondent’s responsibility to (01-tender-tompkins-txt-20261204-1556 12).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\It is the respondent’s responsibility to (01-tender-tompkins-txt-20261204-1556 12).md"
+  },
+  {
+   "from": "vault\\facts\\LITERATURE Bidders must provide literature with (01-tender-tompkins-txt-20261204-1556 54).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\LITERATURE Bidders must provide literature with (01-tender-tompkins-txt-20261204-1556 54).md"
+  },
+  {
+   "from": "vault\\facts\\No payments on Prevailing Wage projects (01-tender-tompkins-txt-20261204-1556 33).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\No payments on Prevailing Wage projects (01-tender-tompkins-txt-20261204-1556 33).md"
+  },
+  {
+   "from": "vault\\facts\\Projects that are out for bid (01-tender-tompkins-txt-20261204-1556 31).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Projects that are out for bid (01-tender-tompkins-txt-20261204-1556 31).md"
+  },
+  {
+   "from": "vault\\facts\\PROPOSALS DUE August 13, 2026 BEFORE (01-tender-tompkins-txt-20261204-1556 02).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\PROPOSALS DUE August 13, 2026 BEFORE (01-tender-tompkins-txt-20261204-1556 02).md"
+  },
+  {
+   "from": "vault\\facts\\Questions received less than seven (7) (01-tender-tompkins-txt-20261204-1556 56).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Questions received less than seven (7) (01-tender-tompkins-txt-20261204-1556 56).md"
+  },
+  {
+   "from": "vault\\facts\\Requests for clarification to the specifications (01-tender-tompkins-txt-20261204-1556 55).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Requests for clarification to the specifications (01-tender-tompkins-txt-20261204-1556 55).md"
+  },
+  {
+   "from": "vault\\facts\\Respondents shall read all documents contained (01-tender-tompkins-txt-20261204-1556 09).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Respondents shall read all documents contained (01-tender-tompkins-txt-20261204-1556 09).md"
+  },
+  {
+   "from": "vault\\facts\\Respondents shall submit all forms that (01-tender-tompkins-txt-20261204-1556 16).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Respondents shall submit all forms that (01-tender-tompkins-txt-20261204-1556 16).md"
+  },
+  {
+   "from": "vault\\facts\\TERM of BID The term of (01-tender-tompkins-txt-20261204-1556 20).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\TERM of BID The term of (01-tender-tompkins-txt-20261204-1556 20).md"
+  },
+  {
+   "from": "vault\\facts\\The address to which communications regarding (01-tender-tompkins-txt-20261204-1556 47).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\The address to which communications regarding (01-tender-tompkins-txt-20261204-1556 47).md"
+  },
+  {
+   "from": "vault\\facts\\The Bid Form must be signed (01-tender-tompkins-txt-20261204-1556 39).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\The Bid Form must be signed (01-tender-tompkins-txt-20261204-1556 39).md"
+  },
+  {
+   "from": "vault\\facts\\The contract may not be amended (01-tender-tompkins-txt-20261204-1556 52).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\The contract may not be amended (01-tender-tompkins-txt-20261204-1556 52).md"
+  },
+  {
+   "from": "vault\\facts\\The contract may … nor may any obligations be waived (01-tender-tompkins-txt-20261204-1556 53).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\The contract may … nor may any obligations be waived (01-tender-tompkins-txt-20261204-1556 53).md"
+  },
+  {
+   "from": "vault\\facts\\The corporate address and state of (01-tender-tompkins-txt-20261204-1556 42).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\The corporate address and state of (01-tender-tompkins-txt-20261204-1556 42).md"
+  },
+  {
+   "from": "vault\\facts\\The County does not assume any (01-tender-tompkins-txt-20261204-1556 08).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\The County does not assume any (01-tender-tompkins-txt-20261204-1556 08).md"
+  },
+  {
+   "from": "vault\\facts\\The County reserves the right to (01-tender-tompkins-txt-20261204-1556 11).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\The County reserves the right to (01-tender-tompkins-txt-20261204-1556 11).md"
+  },
+  {
+   "from": "vault\\facts\\The County reserves the right to (01-tender-tompkins-txt-20261204-1556 58).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\The County reserves the right to (01-tender-tompkins-txt-20261204-1556 58).md"
+  },
+  {
+   "from": "vault\\facts\\The County reserves the right to (01-tender-tompkins-txt-20261204-1556 65).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\The County reserves the right to (01-tender-tompkins-txt-20261204-1556 65).md"
+  },
+  {
+   "from": "vault\\facts\\The County reserves the right to (01-tender-tompkins-txt-20261204-1556 66).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\The County reserves the right to (01-tender-tompkins-txt-20261204-1556 66).md"
+  },
+  {
+   "from": "vault\\facts\\The County reserves … and omissions if the County determines (01-tender-tompkins-txt-20261204-1556 59).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\The County reserves … and omissions if the County determines (01-tender-tompkins-txt-20261204-1556 59).md"
+  },
+  {
+   "from": "vault\\facts\\The County will be bound only (01-tender-tompkins-txt-20261204-1556 57).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\The County will be bound only (01-tender-tompkins-txt-20261204-1556 57).md"
+  },
+  {
+   "from": "vault\\facts\\The County, in its sole discretion, (01-tender-tompkins-txt-20261204-1556 60).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\The County, in its sole discretion, (01-tender-tompkins-txt-20261204-1556 60).md"
+  },
+  {
+   "from": "vault\\facts\\The County, in … and the County’s decision shall be (01-tender-tompkins-txt-20261204-1556 61).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\The County, in … and the County’s decision shall be (01-tender-tompkins-txt-20261204-1556 61).md"
+  },
+  {
+   "from": "vault\\facts\\The official address of the partnership (01-tender-tompkins-txt-20261204-1556 45).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\The official address of the partnership (01-tender-tompkins-txt-20261204-1556 45).md"
+  },
+  {
+   "from": "vault\\facts\\The successful bidder is responsible for (01-tender-tompkins-txt-20261204-1556 32).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\The successful bidder is responsible for (01-tender-tompkins-txt-20261204-1556 32).md"
+  },
+  {
+   "from": "vault\\facts\\This contract may be extended by (01-tender-tompkins-txt-20261204-1556 21).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\This contract may be extended by (01-tender-tompkins-txt-20261204-1556 21).md"
+  },
+  {
+   "from": "vault\\facts\\This invitation to respond does not (01-tender-tompkins-txt-20261204-1556 04).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\This invitation to respond does not (01-tender-tompkins-txt-20261204-1556 04).md"
+  },
+  {
+   "from": "vault\\facts\\This invitation to … nor shall the County be responsible (01-tender-tompkins-txt-20261204-1556 05).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\This invitation to … nor shall the County be responsible (01-tender-tompkins-txt-20261204-1556 05).md"
+  },
+  {
+   "from": "vault\\facts\\Tompkins County reserves the right to (01-tender-tompkins-txt-20261204-1556 17).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Tompkins County reserves the right to (01-tender-tompkins-txt-20261204-1556 17).md"
+  },
+  {
+   "from": "vault\\facts\\Tompkins County reserves the right to (01-tender-tompkins-txt-20261204-1556 27).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Tompkins County reserves the right to (01-tender-tompkins-txt-20261204-1556 27).md"
+  },
+  {
+   "from": "vault\\facts\\Tompkins County reserves … and to disregard all non-conforming, non-responsive (01-tender-tompkins-txt-20261204-1556 19).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Tompkins County reserves … and to disregard all non-conforming, non-responsive (01-tender-tompkins-txt-20261204-1556 19).md"
+  },
+  {
+   "from": "vault\\facts\\Tompkins County reserves … to waive all informalities (01-tender-tompkins-txt-20261204-1556 18).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Tompkins County reserves … to waive all informalities (01-tender-tompkins-txt-20261204-1556 18).md"
+  },
+  {
+   "from": "vault\\facts\\Vendors currently on the NYS Department (01-tender-tompkins-txt-20261204-1556 34).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Vendors currently on the NYS Department (01-tender-tompkins-txt-20261204-1556 34).md"
+  },
+  {
+   "from": "vault\\sources\\Source - test.txt 2026-12-07 1321.md",
+   "to": "vault-archive\\2026-12-15-rereads\\sources\\Source - test.txt 2026-12-07 1321.md"
+  },
+  {
+   "from": "vault\\facts\\Creatine is a natural source of (test-txt-20261207-1321 01).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Creatine is a natural source of (test-txt-20261207-1321 01).md"
+  },
+  {
+   "from": "vault\\facts\\It helps create a steady supply (test-txt-20261207-1321 02).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\It helps create a steady supply (test-txt-20261207-1321 02).md"
+  },
+  {
+   "from": "vault\\facts\\It helps keep your muscles working (test-txt-20261207-1321 03).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\It helps keep your muscles working (test-txt-20261207-1321 03).md"
+  },
+  {
+   "from": "vault\\sources\\Source - test.txt 2026-12-07 1323.md",
+   "to": "vault-archive\\2026-12-15-rereads\\sources\\Source - test.txt 2026-12-07 1323.md"
+  },
+  {
+   "from": "vault\\facts\\A short-term decrease in natural creatine (test-txt-20261207-1323 55).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\A short-term decrease in natural creatine (test-txt-20261207-1323 55).md"
+  },
+  {
+   "from": "vault\\facts\\About half of your body’s supply (test-txt-20261207-1323 06).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\About half of your body’s supply (test-txt-20261207-1323 06).md"
+  },
+  {
+   "from": "vault\\facts\\About the size of 1 to (test-txt-20261207-1323 07).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\About the size of 1 to (test-txt-20261207-1323 07).md"
+  },
+  {
+   "from": "vault\\facts\\Advertising on our site helps support (test-txt-20261207-1323 05).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Advertising on our site helps support (test-txt-20261207-1323 05).md"
+  },
+  {
+   "from": "vault\\facts\\Anabolic hormones contribute to growth (test-txt-20261207-1323 43).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Anabolic hormones contribute to growth (test-txt-20261207-1323 43).md"
+  },
+  {
+   "from": "vault\\facts\\Anabolic hormones contribute to tissue repair. (test-txt-20261207-1323 44).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Anabolic hormones contribute to tissue repair. (test-txt-20261207-1323 44).md"
+  },
+  {
+   "from": "vault\\facts\\Animal milk and sheep milk. (test-txt-20261207-1323 10).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Animal milk and sheep milk. (test-txt-20261207-1323 10).md"
+  },
+  {
+   "from": "vault\\facts\\As you recover, the micro-tears in (test-txt-20261207-1323 39).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\As you recover, the micro-tears in (test-txt-20261207-1323 39).md"
+  },
+  {
+   "from": "vault\\facts\\ATP is a source of energy (test-txt-20261207-1323 35).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\ATP is a source of energy (test-txt-20261207-1323 35).md"
+  },
+  {
+   "from": "vault\\facts\\Better cell hydration … and muscle cramps. (test-txt-20261207-1323 50).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Better cell hydration … and muscle cramps. (test-txt-20261207-1323 50).md"
+  },
+  {
+   "from": "vault\\facts\\Better cell hydration … and reduce dehydration (test-txt-20261207-1323 49).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Better cell hydration … and reduce dehydration (test-txt-20261207-1323 49).md"
+  },
+  {
+   "from": "vault\\facts\\Boost water content in muscle cells. (test-txt-20261207-1323 48).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Boost water content in muscle cells. (test-txt-20261207-1323 48).md"
+  },
+  {
+   "from": "vault\\facts\\Cleveland Clinic is a non-profit academic (test-txt-20261207-1323 04).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Cleveland Clinic is a non-profit academic (test-txt-20261207-1323 04).md"
+  },
+  {
+   "from": "vault\\facts\\Creatine can also increase the amount (test-txt-20261207-1323 51).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Creatine can also increase the amount (test-txt-20261207-1323 51).md"
+  },
+  {
+   "from": "vault\\facts\\Creatine creates 'quick burst' energy. (test-txt-20261207-1323 21).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Creatine creates 'quick burst' energy. (test-txt-20261207-1323 21).md"
+  },
+  {
+   "from": "vault\\facts\\Creatine creates ‘quick burst’ energy and (test-txt-20261207-1323 22).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Creatine creates ‘quick burst’ energy and (test-txt-20261207-1323 22).md"
+  },
+  {
+   "from": "vault\\facts\\Creatine helps activate satellite cells in (test-txt-20261207-1323 41).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Creatine helps activate satellite cells in (test-txt-20261207-1323 41).md"
+  },
+  {
+   "from": "vault\\facts\\Creatine improves your performance without affecting (test-txt-20261207-1323 23).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Creatine improves your performance without affecting (test-txt-20261207-1323 23).md"
+  },
+  {
+   "from": "vault\\facts\\Creatine is a natural source of (test-txt-20261207-1323 01).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Creatine is a natural source of (test-txt-20261207-1323 01).md"
+  },
+  {
+   "from": "vault\\facts\\especially protein-rich foods such as (test-txt-20261207-1323 08).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\especially protein-rich foods such as (test-txt-20261207-1323 08).md"
+  },
+  {
+   "from": "vault\\facts\\estrogen and testosterone. (test-txt-20261207-1323 47).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\estrogen and testosterone. (test-txt-20261207-1323 47).md"
+  },
+  {
+   "from": "vault\\facts\\exercising can help increase muscle growth (test-txt-20261207-1323 19).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\exercising can help increase muscle growth (test-txt-20261207-1323 19).md"
+  },
+  {
+   "from": "vault\\facts\\However, there isn’t enough research to (test-txt-20261207-1323 20).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\However, there isn’t enough research to (test-txt-20261207-1323 20).md"
+  },
+  {
+   "from": "vault\\facts\\In addition to providing more energy, (test-txt-20261207-1323 37).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\In addition to providing more energy, (test-txt-20261207-1323 37).md"
+  },
+  {
+   "from": "vault\\facts\\Insulin (test-txt-20261207-1323 45).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Insulin (test-txt-20261207-1323 45).md"
+  },
+  {
+   "from": "vault\\facts\\It helps create a steady supply (test-txt-20261207-1323 02).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\It helps create a steady supply (test-txt-20261207-1323 02).md"
+  },
+  {
+   "from": "vault\\facts\\It helps create a steady supply (test-txt-20261207-1323 03).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\It helps create a steady supply (test-txt-20261207-1323 03).md"
+  },
+  {
+   "from": "vault\\facts\\It increases muscle performance in short-duration, (test-txt-20261207-1323 30).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\It increases muscle performance in short-duration, (test-txt-20261207-1323 30).md"
+  },
+  {
+   "from": "vault\\facts\\It’s a dietary supplement increases muscle (test-txt-20261207-1323 27).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\It’s a dietary supplement increases muscle (test-txt-20261207-1323 27).md"
+  },
+  {
+   "from": "vault\\facts\\It’s a dietary … high-intensity resistance exercises (test-txt-20261207-1323 28).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\It’s a dietary … high-intensity resistance exercises (test-txt-20261207-1323 28).md"
+  },
+  {
+   "from": "vault\\facts\\It’s a dietary … such as weightlifting (test-txt-20261207-1323 29).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\It’s a dietary … such as weightlifting (test-txt-20261207-1323 29).md"
+  },
+  {
+   "from": "vault\\facts\\Manufacturers also make creatine supplements. (test-txt-20261207-1323 16).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Manufacturers also make creatine supplements. (test-txt-20261207-1323 16).md"
+  },
+  {
+   "from": "vault\\facts\\Most creatine goes to your skeletal (test-txt-20261207-1323 31).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Most creatine goes to your skeletal (test-txt-20261207-1323 31).md"
+  },
+  {
+   "from": "vault\\facts\\Most creatine goes … and phosphoric acid (phosphocreatine or creatine (test-txt-20261207-1323 33).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Most creatine goes … and phosphoric acid (phosphocreatine or creatine (test-txt-20261207-1323 33).md"
+  },
+  {
+   "from": "vault\\facts\\Phosphocreatine then helps create adenosine triphosphate (test-txt-20261207-1323 34).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Phosphocreatine then helps create adenosine triphosphate (test-txt-20261207-1323 34).md"
+  },
+  {
+   "from": "vault\\facts\\Professional sports organizations, … and the National Collegiate Athletic Association (test-txt-20261207-1323 24).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Professional sports organizations, … and the National Collegiate Athletic Association (test-txt-20261207-1323 24).md"
+  },
+  {
+   "from": "vault\\facts\\satellite cells help the micro-tears heal. (test-txt-20261207-1323 42).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\satellite cells help the micro-tears heal. (test-txt-20261207-1323 42).md"
+  },
+  {
+   "from": "vault\\facts\\Seafood and shellfish. (test-txt-20261207-1323 09).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Seafood and shellfish. (test-txt-20261207-1323 09).md"
+  },
+  {
+   "from": "vault\\facts\\skeletal muscles convert creatine into a (test-txt-20261207-1323 32).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\skeletal muscles convert creatine into a (test-txt-20261207-1323 32).md"
+  },
+  {
+   "from": "vault\\facts\\So, creatine helps … creatine helps maintain a continuous energy (test-txt-20261207-1323 36).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\So, creatine helps … creatine helps maintain a continuous energy (test-txt-20261207-1323 36).md"
+  },
+  {
+   "from": "vault\\facts\\Studies show that it’s safe for (test-txt-20261207-1323 17).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Studies show that it’s safe for (test-txt-20261207-1323 17).md"
+  },
+  {
+   "from": "vault\\facts\\Studies show that regularly taking creatine (test-txt-20261207-1323 18).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Studies show that regularly taking creatine (test-txt-20261207-1323 18).md"
+  },
+  {
+   "from": "vault\\facts\\The most common creatine supplement is (test-txt-20261207-1323 26).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\The most common creatine supplement is (test-txt-20261207-1323 26).md"
+  },
+  {
+   "from": "vault\\facts\\The rest goes to your heart (test-txt-20261207-1323 14).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\The rest goes to your heart (test-txt-20261207-1323 14).md"
+  },
+  {
+   "from": "vault\\facts\\The rest goes … and other tissues. (test-txt-20261207-1323 15).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\The rest goes … and other tissues. (test-txt-20261207-1323 15).md"
+  },
+  {
+   "from": "vault\\facts\\They deliver about 95% of the (test-txt-20261207-1323 13).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\They deliver about 95% of the (test-txt-20261207-1323 13).md"
+  },
+  {
+   "from": "vault\\facts\\They include insulin, … human growth hormone (hGH) (test-txt-20261207-1323 46).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\They include insulin, … human growth hormone (hGH) (test-txt-20261207-1323 46).md"
+  },
+  {
+   "from": "vault\\facts\\When you exercise, you create micro-tears (test-txt-20261207-1323 38).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\When you exercise, you create micro-tears (test-txt-20261207-1323 38).md"
+  },
+  {
+   "from": "vault\\facts\\When you stop taking creatine, your (test-txt-20261207-1323 53).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\When you stop taking creatine, your (test-txt-20261207-1323 53).md"
+  },
+  {
+   "from": "vault\\facts\\women report benefits to using creatine. (test-txt-20261207-1323 25).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\women report benefits to using creatine. (test-txt-20261207-1323 25).md"
+  },
+  {
+   "from": "vault\\facts\\Your body is unique (test-txt-20261207-1323 52).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Your body is unique (test-txt-20261207-1323 52).md"
+  },
+  {
+   "from": "vault\\facts\\Your body produces the other half (test-txt-20261207-1323 11).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Your body produces the other half (test-txt-20261207-1323 11).md"
+  },
+  {
+   "from": "vault\\facts\\Your body produces the other half (test-txt-20261207-1323 12).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Your body produces the other half (test-txt-20261207-1323 12).md"
+  },
+  {
+   "from": "vault\\facts\\Your body will still make creatine (test-txt-20261207-1323 54).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Your body will still make creatine (test-txt-20261207-1323 54).md"
+  },
+  {
+   "from": "vault\\facts\\your muscles get stronger. (test-txt-20261207-1323 40).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\your muscles get stronger. (test-txt-20261207-1323 40).md"
+  },
+  {
+   "from": "vault\\sources\\Source - test.txt 2026-12-07 1327.md",
+   "to": "vault-archive\\2026-12-15-rereads\\sources\\Source - test.txt 2026-12-07 1327.md"
+  },
+  {
+   "from": "vault\\facts\\A short-term decrease in natural creatine (test-txt-20261207-1327 55).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\A short-term decrease in natural creatine (test-txt-20261207-1327 55).md"
+  },
+  {
+   "from": "vault\\facts\\About half of your body’s supply (test-txt-20261207-1327 06).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\About half of your body’s supply (test-txt-20261207-1327 06).md"
+  },
+  {
+   "from": "vault\\facts\\About the size of 1 to (test-txt-20261207-1327 07).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\About the size of 1 to (test-txt-20261207-1327 07).md"
+  },
+  {
+   "from": "vault\\facts\\Advertising on our site helps support (test-txt-20261207-1327 05).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Advertising on our site helps support (test-txt-20261207-1327 05).md"
+  },
+  {
+   "from": "vault\\facts\\Anabolic hormones contribute to growth (test-txt-20261207-1327 43).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Anabolic hormones contribute to growth (test-txt-20261207-1327 43).md"
+  },
+  {
+   "from": "vault\\facts\\Anabolic hormones contribute to tissue repair. (test-txt-20261207-1327 44).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Anabolic hormones contribute to tissue repair. (test-txt-20261207-1327 44).md"
+  },
+  {
+   "from": "vault\\facts\\Animal milk and sheep milk. (test-txt-20261207-1327 10).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Animal milk and sheep milk. (test-txt-20261207-1327 10).md"
+  },
+  {
+   "from": "vault\\facts\\As you recover, the micro-tears in (test-txt-20261207-1327 39).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\As you recover, the micro-tears in (test-txt-20261207-1327 39).md"
+  },
+  {
+   "from": "vault\\facts\\ATP is a source of energy (test-txt-20261207-1327 35).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\ATP is a source of energy (test-txt-20261207-1327 35).md"
+  },
+  {
+   "from": "vault\\facts\\Better cell hydration … and muscle cramps. (test-txt-20261207-1327 50).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Better cell hydration … and muscle cramps. (test-txt-20261207-1327 50).md"
+  },
+  {
+   "from": "vault\\facts\\Boost water content in muscle cells. (test-txt-20261207-1327 48).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Boost water content in muscle cells. (test-txt-20261207-1327 48).md"
+  },
+  {
+   "from": "vault\\facts\\Cleveland Clinic is a non-profit academic (test-txt-20261207-1327 04).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Cleveland Clinic is a non-profit academic (test-txt-20261207-1327 04).md"
+  },
+  {
+   "from": "vault\\facts\\Creatine can also increase the amount (test-txt-20261207-1327 51).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Creatine can also increase the amount (test-txt-20261207-1327 51).md"
+  },
+  {
+   "from": "vault\\facts\\Creatine creates 'quick burst' energy. (test-txt-20261207-1327 21).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Creatine creates 'quick burst' energy. (test-txt-20261207-1327 21).md"
+  },
+  {
+   "from": "vault\\facts\\Creatine creates ‘quick burst’ energy and (test-txt-20261207-1327 22).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Creatine creates ‘quick burst’ energy and (test-txt-20261207-1327 22).md"
+  },
+  {
+   "from": "vault\\facts\\Creatine helps activate satellite cells in (test-txt-20261207-1327 41).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Creatine helps activate satellite cells in (test-txt-20261207-1327 41).md"
+  },
+  {
+   "from": "vault\\facts\\Creatine improves your performance without affecting (test-txt-20261207-1327 23).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Creatine improves your performance without affecting (test-txt-20261207-1327 23).md"
+  },
+  {
+   "from": "vault\\facts\\Creatine is a natural source of (test-txt-20261207-1327 01).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Creatine is a natural source of (test-txt-20261207-1327 01).md"
+  },
+  {
+   "from": "vault\\facts\\especially protein-rich foods such as (test-txt-20261207-1327 08).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\especially protein-rich foods such as (test-txt-20261207-1327 08).md"
+  },
+  {
+   "from": "vault\\facts\\estrogen and testosterone. (test-txt-20261207-1327 47).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\estrogen and testosterone. (test-txt-20261207-1327 47).md"
+  },
+  {
+   "from": "vault\\facts\\exercising can help increase muscle growth (test-txt-20261207-1327 19).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\exercising can help increase muscle growth (test-txt-20261207-1327 19).md"
+  },
+  {
+   "from": "vault\\facts\\However, there isn’t enough research to (test-txt-20261207-1327 20).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\However, there isn’t enough research to (test-txt-20261207-1327 20).md"
+  },
+  {
+   "from": "vault\\facts\\In addition to providing more energy, (test-txt-20261207-1327 37).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\In addition to providing more energy, (test-txt-20261207-1327 37).md"
+  },
+  {
+   "from": "vault\\facts\\Insulin (test-txt-20261207-1327 45).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Insulin (test-txt-20261207-1327 45).md"
+  },
+  {
+   "from": "vault\\facts\\It helps create a steady supply (test-txt-20261207-1327 02).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\It helps create a steady supply (test-txt-20261207-1327 02).md"
+  },
+  {
+   "from": "vault\\facts\\It helps create a steady supply (test-txt-20261207-1327 03).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\It helps create a steady supply (test-txt-20261207-1327 03).md"
+  },
+  {
+   "from": "vault\\facts\\It increases muscle performance in short-duration, (test-txt-20261207-1327 30).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\It increases muscle performance in short-duration, (test-txt-20261207-1327 30).md"
+  },
+  {
+   "from": "vault\\facts\\It’s a dietary supplement increases muscle (test-txt-20261207-1327 27).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\It’s a dietary supplement increases muscle (test-txt-20261207-1327 27).md"
+  },
+  {
+   "from": "vault\\facts\\It’s a dietary … high-intensity resistance exercises (test-txt-20261207-1327 28).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\It’s a dietary … high-intensity resistance exercises (test-txt-20261207-1327 28).md"
+  },
+  {
+   "from": "vault\\facts\\It’s a dietary … such as weightlifting (test-txt-20261207-1327 29).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\It’s a dietary … such as weightlifting (test-txt-20261207-1327 29).md"
+  },
+  {
+   "from": "vault\\facts\\Manufacturers also make creatine supplements. (test-txt-20261207-1327 16).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Manufacturers also make creatine supplements. (test-txt-20261207-1327 16).md"
+  },
+  {
+   "from": "vault\\facts\\Most creatine goes to your skeletal (test-txt-20261207-1327 31).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Most creatine goes to your skeletal (test-txt-20261207-1327 31).md"
+  },
+  {
+   "from": "vault\\facts\\Most creatine goes … and phosphoric acid (phosphocreatine or creatine (test-txt-20261207-1327 33).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Most creatine goes … and phosphoric acid (phosphocreatine or creatine (test-txt-20261207-1327 33).md"
+  },
+  {
+   "from": "vault\\facts\\Phosphocreatine then helps create adenosine triphosphate (test-txt-20261207-1327 34).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Phosphocreatine then helps create adenosine triphosphate (test-txt-20261207-1327 34).md"
+  },
+  {
+   "from": "vault\\facts\\Professional sports organizations, … and the National Collegiate Athletic Association (test-txt-20261207-1327 24).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Professional sports organizations, … and the National Collegiate Athletic Association (test-txt-20261207-1327 24).md"
+  },
+  {
+   "from": "vault\\facts\\reduce dehydration (test-txt-20261207-1327 49).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\reduce dehydration (test-txt-20261207-1327 49).md"
+  },
+  {
+   "from": "vault\\facts\\satellite cells help the micro-tears heal. (test-txt-20261207-1327 42).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\satellite cells help the micro-tears heal. (test-txt-20261207-1327 42).md"
+  },
+  {
+   "from": "vault\\facts\\Seafood and shellfish. (test-txt-20261207-1327 09).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Seafood and shellfish. (test-txt-20261207-1327 09).md"
+  },
+  {
+   "from": "vault\\facts\\skeletal muscles convert creatine into a (test-txt-20261207-1327 32).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\skeletal muscles convert creatine into a (test-txt-20261207-1327 32).md"
+  },
+  {
+   "from": "vault\\facts\\So, creatine helps … creatine helps maintain a continuous energy (test-txt-20261207-1327 36).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\So, creatine helps … creatine helps maintain a continuous energy (test-txt-20261207-1327 36).md"
+  },
+  {
+   "from": "vault\\facts\\Studies show that it’s safe for (test-txt-20261207-1327 17).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Studies show that it’s safe for (test-txt-20261207-1327 17).md"
+  },
+  {
+   "from": "vault\\facts\\Studies show that regularly taking creatine (test-txt-20261207-1327 18).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Studies show that regularly taking creatine (test-txt-20261207-1327 18).md"
+  },
+  {
+   "from": "vault\\facts\\The most common creatine supplement is (test-txt-20261207-1327 26).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\The most common creatine supplement is (test-txt-20261207-1327 26).md"
+  },
+  {
+   "from": "vault\\facts\\The rest goes to your heart (test-txt-20261207-1327 14).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\The rest goes to your heart (test-txt-20261207-1327 14).md"
+  },
+  {
+   "from": "vault\\facts\\The rest goes … and other tissues. (test-txt-20261207-1327 15).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\The rest goes … and other tissues. (test-txt-20261207-1327 15).md"
+  },
+  {
+   "from": "vault\\facts\\They deliver about 95% of the (test-txt-20261207-1327 13).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\They deliver about 95% of the (test-txt-20261207-1327 13).md"
+  },
+  {
+   "from": "vault\\facts\\They include insulin, … human growth hormone (hGH) (test-txt-20261207-1327 46).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\They include insulin, … human growth hormone (hGH) (test-txt-20261207-1327 46).md"
+  },
+  {
+   "from": "vault\\facts\\When you exercise, you create micro-tears (test-txt-20261207-1327 38).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\When you exercise, you create micro-tears (test-txt-20261207-1327 38).md"
+  },
+  {
+   "from": "vault\\facts\\When you stop taking creatine, your (test-txt-20261207-1327 53).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\When you stop taking creatine, your (test-txt-20261207-1327 53).md"
+  },
+  {
+   "from": "vault\\facts\\women report benefits to using creatine. (test-txt-20261207-1327 25).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\women report benefits to using creatine. (test-txt-20261207-1327 25).md"
+  },
+  {
+   "from": "vault\\facts\\Your body is unique (test-txt-20261207-1327 52).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Your body is unique (test-txt-20261207-1327 52).md"
+  },
+  {
+   "from": "vault\\facts\\Your body produces the other half (test-txt-20261207-1327 11).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Your body produces the other half (test-txt-20261207-1327 11).md"
+  },
+  {
+   "from": "vault\\facts\\Your body produces the other half (test-txt-20261207-1327 12).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Your body produces the other half (test-txt-20261207-1327 12).md"
+  },
+  {
+   "from": "vault\\facts\\Your body will still make creatine (test-txt-20261207-1327 54).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Your body will still make creatine (test-txt-20261207-1327 54).md"
+  },
+  {
+   "from": "vault\\facts\\your muscles get stronger. (test-txt-20261207-1327 40).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\your muscles get stronger. (test-txt-20261207-1327 40).md"
+  },
+  {
+   "from": "vault\\sources\\Source - test.txt 2026-12-07 1331.md",
+   "to": "vault-archive\\2026-12-15-rereads\\sources\\Source - test.txt 2026-12-07 1331.md"
+  },
+  {
+   "from": "vault\\facts\\A short-term decrease in natural creatine (test-txt-20261207-1331 56).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\A short-term decrease in natural creatine (test-txt-20261207-1331 56).md"
+  },
+  {
+   "from": "vault\\facts\\About half of your body’s supply (test-txt-20261207-1331 06).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\About half of your body’s supply (test-txt-20261207-1331 06).md"
+  },
+  {
+   "from": "vault\\facts\\About the size of 1 to (test-txt-20261207-1331 07).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\About the size of 1 to (test-txt-20261207-1331 07).md"
+  },
+  {
+   "from": "vault\\facts\\Advertising on our site helps support (test-txt-20261207-1331 05).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Advertising on our site helps support (test-txt-20261207-1331 05).md"
+  },
+  {
+   "from": "vault\\facts\\Anabolic hormones contribute to growth (test-txt-20261207-1331 44).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Anabolic hormones contribute to growth (test-txt-20261207-1331 44).md"
+  },
+  {
+   "from": "vault\\facts\\Anabolic hormones contribute to tissue repair. (test-txt-20261207-1331 45).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Anabolic hormones contribute to tissue repair. (test-txt-20261207-1331 45).md"
+  },
+  {
+   "from": "vault\\facts\\Animal milk and sheep milk. (test-txt-20261207-1331 10).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Animal milk and sheep milk. (test-txt-20261207-1331 10).md"
+  },
+  {
+   "from": "vault\\facts\\As you recover, the micro-tears in (test-txt-20261207-1331 40).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\As you recover, the micro-tears in (test-txt-20261207-1331 40).md"
+  },
+  {
+   "from": "vault\\facts\\ATP is a source of energy (test-txt-20261207-1331 36).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\ATP is a source of energy (test-txt-20261207-1331 36).md"
+  },
+  {
+   "from": "vault\\facts\\Better cell hydration … and muscle cramps. (test-txt-20261207-1331 51).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Better cell hydration … and muscle cramps. (test-txt-20261207-1331 51).md"
+  },
+  {
+   "from": "vault\\facts\\Boost water content in muscle cells. (test-txt-20261207-1331 49).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Boost water content in muscle cells. (test-txt-20261207-1331 49).md"
+  },
+  {
+   "from": "vault\\facts\\Cleveland Clinic is a non-profit academic (test-txt-20261207-1331 04).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Cleveland Clinic is a non-profit academic (test-txt-20261207-1331 04).md"
+  },
+  {
+   "from": "vault\\facts\\Creatine can also increase the amount (test-txt-20261207-1331 52).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Creatine can also increase the amount (test-txt-20261207-1331 52).md"
+  },
+  {
+   "from": "vault\\facts\\Creatine creates 'quick burst' energy. (test-txt-20261207-1331 21).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Creatine creates 'quick burst' energy. (test-txt-20261207-1331 21).md"
+  },
+  {
+   "from": "vault\\facts\\Creatine creates ‘quick burst’ energy and (test-txt-20261207-1331 22).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Creatine creates ‘quick burst’ energy and (test-txt-20261207-1331 22).md"
+  },
+  {
+   "from": "vault\\facts\\Creatine helps activate satellite cells in (test-txt-20261207-1331 42).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Creatine helps activate satellite cells in (test-txt-20261207-1331 42).md"
+  },
+  {
+   "from": "vault\\facts\\Creatine improves your performance without affecting (test-txt-20261207-1331 23).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Creatine improves your performance without affecting (test-txt-20261207-1331 23).md"
+  },
+  {
+   "from": "vault\\facts\\Creatine is a natural source of (test-txt-20261207-1331 01).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Creatine is a natural source of (test-txt-20261207-1331 01).md"
+  },
+  {
+   "from": "vault\\facts\\especially protein-rich foods such as (test-txt-20261207-1331 08).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\especially protein-rich foods such as (test-txt-20261207-1331 08).md"
+  },
+  {
+   "from": "vault\\facts\\estrogen and testosterone. (test-txt-20261207-1331 48).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\estrogen and testosterone. (test-txt-20261207-1331 48).md"
+  },
+  {
+   "from": "vault\\facts\\exercising can help increase muscle growth (test-txt-20261207-1331 19).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\exercising can help increase muscle growth (test-txt-20261207-1331 19).md"
+  },
+  {
+   "from": "vault\\facts\\However, there isn’t enough research to (test-txt-20261207-1331 20).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\However, there isn’t enough research to (test-txt-20261207-1331 20).md"
+  },
+  {
+   "from": "vault\\facts\\In addition to providing more energy, (test-txt-20261207-1331 38).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\In addition to providing more energy, (test-txt-20261207-1331 38).md"
+  },
+  {
+   "from": "vault\\facts\\Insulin (test-txt-20261207-1331 46).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Insulin (test-txt-20261207-1331 46).md"
+  },
+  {
+   "from": "vault\\facts\\It helps create a steady supply (test-txt-20261207-1331 02).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\It helps create a steady supply (test-txt-20261207-1331 02).md"
+  },
+  {
+   "from": "vault\\facts\\It helps create a steady supply (test-txt-20261207-1331 03).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\It helps create a steady supply (test-txt-20261207-1331 03).md"
+  },
+  {
+   "from": "vault\\facts\\It increases muscle performance in short-duration, (test-txt-20261207-1331 30).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\It increases muscle performance in short-duration, (test-txt-20261207-1331 30).md"
+  },
+  {
+   "from": "vault\\facts\\It’s a dietary supplement increases muscle (test-txt-20261207-1331 27).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\It’s a dietary supplement increases muscle (test-txt-20261207-1331 27).md"
+  },
+  {
+   "from": "vault\\facts\\It’s a dietary … high-intensity resistance exercises (test-txt-20261207-1331 28).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\It’s a dietary … high-intensity resistance exercises (test-txt-20261207-1331 28).md"
+  },
+  {
+   "from": "vault\\facts\\It’s a dietary … such as weightlifting (test-txt-20261207-1331 29).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\It’s a dietary … such as weightlifting (test-txt-20261207-1331 29).md"
+  },
+  {
+   "from": "vault\\facts\\Manufacturers also make creatine supplements. (test-txt-20261207-1331 16).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Manufacturers also make creatine supplements. (test-txt-20261207-1331 16).md"
+  },
+  {
+   "from": "vault\\facts\\Most creatine goes to your skeletal (test-txt-20261207-1331 32).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Most creatine goes to your skeletal (test-txt-20261207-1331 32).md"
+  },
+  {
+   "from": "vault\\facts\\Most creatine goes … and phosphoric acid (phosphocreatine or creatine (test-txt-20261207-1331 34).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Most creatine goes … and phosphoric acid (phosphocreatine or creatine (test-txt-20261207-1331 34).md"
+  },
+  {
+   "from": "vault\\facts\\Other forms of creatine don’t appear (test-txt-20261207-1331 31).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Other forms of creatine don’t appear (test-txt-20261207-1331 31).md"
+  },
+  {
+   "from": "vault\\facts\\Phosphocreatine then helps create adenosine triphosphate (test-txt-20261207-1331 35).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Phosphocreatine then helps create adenosine triphosphate (test-txt-20261207-1331 35).md"
+  },
+  {
+   "from": "vault\\facts\\Professional sports organizations, … and the National Collegiate Athletic Association (test-txt-20261207-1331 24).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Professional sports organizations, … and the National Collegiate Athletic Association (test-txt-20261207-1331 24).md"
+  },
+  {
+   "from": "vault\\facts\\reduce dehydration (test-txt-20261207-1331 50).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\reduce dehydration (test-txt-20261207-1331 50).md"
+  },
+  {
+   "from": "vault\\facts\\satellite cells help the micro-tears heal. (test-txt-20261207-1331 43).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\satellite cells help the micro-tears heal. (test-txt-20261207-1331 43).md"
+  },
+  {
+   "from": "vault\\facts\\Seafood and shellfish. (test-txt-20261207-1331 09).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Seafood and shellfish. (test-txt-20261207-1331 09).md"
+  },
+  {
+   "from": "vault\\facts\\skeletal muscles convert creatine into a (test-txt-20261207-1331 33).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\skeletal muscles convert creatine into a (test-txt-20261207-1331 33).md"
+  },
+  {
+   "from": "vault\\facts\\So, creatine helps … creatine helps maintain a continuous energy (test-txt-20261207-1331 37).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\So, creatine helps … creatine helps maintain a continuous energy (test-txt-20261207-1331 37).md"
+  },
+  {
+   "from": "vault\\facts\\Studies show that it’s safe for (test-txt-20261207-1331 17).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Studies show that it’s safe for (test-txt-20261207-1331 17).md"
+  },
+  {
+   "from": "vault\\facts\\Studies show that regularly taking creatine (test-txt-20261207-1331 18).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Studies show that regularly taking creatine (test-txt-20261207-1331 18).md"
+  },
+  {
+   "from": "vault\\facts\\The most common creatine supplement is (test-txt-20261207-1331 26).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\The most common creatine supplement is (test-txt-20261207-1331 26).md"
+  },
+  {
+   "from": "vault\\facts\\The rest goes to your heart (test-txt-20261207-1331 14).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\The rest goes to your heart (test-txt-20261207-1331 14).md"
+  },
+  {
+   "from": "vault\\facts\\The rest goes … and other tissues. (test-txt-20261207-1331 15).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\The rest goes … and other tissues. (test-txt-20261207-1331 15).md"
+  },
+  {
+   "from": "vault\\facts\\They deliver about 95% of the (test-txt-20261207-1331 13).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\They deliver about 95% of the (test-txt-20261207-1331 13).md"
+  },
+  {
+   "from": "vault\\facts\\They include insulin, … human growth hormone (hGH) (test-txt-20261207-1331 47).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\They include insulin, … human growth hormone (hGH) (test-txt-20261207-1331 47).md"
+  },
+  {
+   "from": "vault\\facts\\When you exercise, you create micro-tears (test-txt-20261207-1331 39).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\When you exercise, you create micro-tears (test-txt-20261207-1331 39).md"
+  },
+  {
+   "from": "vault\\facts\\When you stop taking creatine, your (test-txt-20261207-1331 54).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\When you stop taking creatine, your (test-txt-20261207-1331 54).md"
+  },
+  {
+   "from": "vault\\facts\\women report benefits to using creatine. (test-txt-20261207-1331 25).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\women report benefits to using creatine. (test-txt-20261207-1331 25).md"
+  },
+  {
+   "from": "vault\\facts\\Your body is unique (test-txt-20261207-1331 53).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Your body is unique (test-txt-20261207-1331 53).md"
+  },
+  {
+   "from": "vault\\facts\\Your body produces the other half (test-txt-20261207-1331 11).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Your body produces the other half (test-txt-20261207-1331 11).md"
+  },
+  {
+   "from": "vault\\facts\\Your body produces the other half (test-txt-20261207-1331 12).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Your body produces the other half (test-txt-20261207-1331 12).md"
+  },
+  {
+   "from": "vault\\facts\\Your body will still make creatine (test-txt-20261207-1331 55).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\Your body will still make creatine (test-txt-20261207-1331 55).md"
+  },
+  {
+   "from": "vault\\facts\\your muscles get stronger. (test-txt-20261207-1331 41).md",
+   "to": "vault-archive\\2026-12-15-rereads\\facts\\your muscles get stronger. (test-txt-20261207-1331 41).md"
+  }
+ ],
+ "undo": "move each 'to' back to its 'from', then press Connect vault (or run relink)"
+}

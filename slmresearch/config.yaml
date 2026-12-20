@@ -19,7 +19,20 @@ sentence_overlap: 0
 # 1 = one call per chunk. 3 = three calls, keep facts that at least 2 produced.
 votes: 1
 
+# Documents (work round): HTML reader "main" (trafilatura main text) or "basic" (round-1 reader);
+# label_clauses keeps an appositive (", the X Y,") with its clause; kept fragments get a
+# standalone claim from write_claims (checked by code; the quote stays the exact clause).
+html_extractor: main
+clause_appositives: true
+clause_intros: true
+write_claims: true
+vault_dir: vault
+
 # Recall match: share of a gold quote's words that must appear in the produced quote.
 match_threshold: 0.6
 # Dedupe: claims this similar (word overlap) count as the same fact.
 dedupe_claim_threshold: 0.8
+
+# Stage 2 vault: let possible (inferred) entities, e.g. "the observatory" or "it", make Related links.
+# The "Possible entities (inferred)" section is always written; this only changes Related.
+use_inferred_in_related: false

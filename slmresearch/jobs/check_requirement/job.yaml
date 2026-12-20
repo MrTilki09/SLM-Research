@@ -1,0 +1,9 @@
+name: check_requirement
+description: Second, narrow check on a unit that label_requirements kept. One closed choice - binding (it sets a duty, a right or a ban for a party) or not_binding (it describes a process, defines a term, states a fact, is a title or only recommends). Units judged not_binding are dropped.
+inputs: [clause, sentence]
+unit: claims
+prompt: prompt.md
+schema: schema.json
+checks: checks.py
+model_settings:
+  temperature: 0

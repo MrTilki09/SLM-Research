@@ -1,0 +1,10 @@
+name: extract_requirements
+description: Single-prompt baseline (thesis comparison). The whole document goes to one model in one call; the model lists every requirement with a word-for-word quote and a type. No code splitting, no code rules, no classifier. Code only checks the JSON and marks quotes that are not found word for word in the document.
+inputs: [chunk]
+unit: document
+prompt: prompt.md
+schema: schema.json
+checks: checks.py
+model_settings:
+  temperature: 0
+  max_tokens: 16384   # same cap for every model; a looping answer is cut and fails the JSON check

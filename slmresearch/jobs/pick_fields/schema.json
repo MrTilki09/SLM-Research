@@ -1,0 +1,10 @@
+{
+  "type": "object",
+  "properties": {
+    "party": {"type": "string", "enum": ["none"]},
+    "category": {"type": "string",
+                 "enum": ["submission", "eligibility", "technical", "commercial", "schedule", "penalties", "other"]}
+  },
+  "required": ["party", "category"],
+  "additionalProperties": false
+}

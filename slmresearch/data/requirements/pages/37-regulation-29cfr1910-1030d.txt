@@ -1,0 +1,171 @@
+29 CFR § 1910.1030 Bloodborne pathogens (excerpt: paragraph (d) Methods of compliance)
+
+(d) Methods of compliance—(1) General. Universal precautions shall be observed to prevent contact with blood or other potentially infectious materials. Under circumstances in which differentiation between body fluid types is difficult or impossible, all body fluids shall be considered potentially infectious materials.
+
+(2) Engineering and work practice controls.
+
+(i) Engineering and work practice controls shall be used to eliminate or minimize employee exposure. Where occupational exposure remains after institution of these controls, personal protective equipment shall also be used.
+
+(ii) Engineering controls shall be examined and maintained or replaced on a regular schedule to ensure their effectiveness.
+
+(iii) Employers shall provide handwashing facilities which are readily accessible to employees.
+
+(iv) When provision of handwashing facilities is not feasible, the employer shall provide either an appropriate antiseptic hand cleanser in conjunction with clean cloth/paper towels or antiseptic towelettes. When antiseptic hand cleansers or towelettes are used, hands shall be washed with soap and running water as soon as feasible.
+
+(v) Employers shall ensure that employees wash their hands immediately or as soon as feasible after removal of gloves or other personal protective equipment.
+
+(vi) Employers shall ensure that employees wash hands and any other skin with soap and water, or flush mucous membranes with water immediately or as soon as feasible following contact of such body areas with blood or other potentially infectious materials.
+
+(vii) Contaminated needles and other contaminated sharps shall not be bent, recapped, or removed except as noted in paragraphs (d)(2)(vii)(A) and (d)(2)(vii)(B) below. Shearing or breaking of contaminated needles is prohibited.
+
+(A) Contaminated needles and other contaminated sharps shall not be bent, recapped or removed unless the employer can demonstrate that no alternative is feasible or that such action is required by a specific medical or dental procedure.
+
+(B) Such bending, recapping or needle removal must be accomplished through the use of a mechanical device or a one-handed technique.
+
+(viii) Immediately or as soon as possible after use, contaminated reusable sharps shall be placed in appropriate containers until properly reprocessed. These containers shall be:
+
+(A) Puncture resistant;
+
+(B) Labeled or color-coded in accordance with this standard;
+
+(C) Leakproof on the sides and bottom; and
+
+(D) In accordance with the requirements set forth in paragraph (d)(4)(ii)(E) for reusable sharps.
+
+(ix) Eating, drinking, smoking, applying cosmetics or lip balm, and handling contact lenses are prohibited in work areas where there is a reasonable likelihood of occupational exposure.
+
+(x) Food and drink shall not be kept in refrigerators, freezers, shelves, cabinets or on countertops or benchtops where blood or other potentially infectious materials are present.
+
+(xi) All procedures involving blood or other potentially infectious materials shall be performed in such a manner as to minimize splashing, spraying, spattering, and generation of droplets of these substances.
+
+(xii) Mouth pipetting/suctioning of blood or other potentially infectious materials is prohibited.
+
+(xiii) Specimens of blood or other potentially infectious materials shall be placed in a container which prevents leakage during collection, handling, processing, storage, transport, or shipping.
+
+(A) The container for storage, transport, or shipping shall be labeled or color-coded according to paragraph (g)(1)(i) and closed prior to being stored, transported, or shipped. When a facility utilizes Universal Precautions in the handling of all specimens, the labeling/color-coding of specimens is not necessary provided containers are recognizable as containing specimens. This exemption only applies while such specimens/containers remain within the facility. Labeling or color-coding in accordance with paragraph (g)(1)(i) is required when such specimens/containers leave the facility.
+
+(B) If outside contamination of the primary container occurs, the primary container shall be placed within a second container which prevents leakage during handling, processing, storage, transport, or shipping and is labeled or color-coded according to the requirements of this standard.
+
+(C) If the specimen could puncture the primary container, the primary container shall be placed within a secondary container which is puncture-resistant in addition to the above characteristics.
+
+(xiv) Equipment which may become contaminated with blood or other potentially infectious materials shall be examined prior to servicing or shipping and shall be decontaminated as necessary, unless the employer can demonstrate that decontamination of such equipment or portions of such equipment is not feasible.
+
+(A) A readily observable label in accordance with paragraph (g)(1)(i)(H) shall be attached to the equipment stating which portions remain contaminated.
+
+(B) The employer shall ensure that this information is conveyed to all affected employees, the servicing representative, and/or the manufacturer, as appropriate, prior to handling, servicing, or shipping so that appropriate precautions will be taken.
+
+(3) Personal protective equipment—(i) Provision. When there is occupational exposure, the employer shall provide, at no cost to the employee, appropriate personal protective equipment such as, but not limited to, gloves, gowns, laboratory coats, face shields or masks and eye protection, and mouthpieces, resuscitation bags, pocket masks, or other ventilation devices. Personal protective equipment will be considered "appropriate" only if it does not permit blood or other potentially infectious materials to pass through to or reach the employee's work clothes, street clothes, undergarments, skin, eyes, mouth, or other mucous membranes under normal conditions of use and for the duration of time which the protective equipment will be used.
+
+(ii) Use. The employer shall ensure that the employee uses appropriate personal protective equipment unless the employer shows that the employee temporarily and briefly declined to use personal protective equipment when, under rare and extraordinary circumstances, it was the employee's professional judgment that in the specific instance its use would have prevented the delivery of health care or public safety services or would have posed an increased hazard to the safety of the worker or co-worker. When the employee makes this judgement, the circumstances shall be investigated and documented in order to determine whether changes can be instituted to prevent such occurances in the future.
+
+(iii) Accessibility. The employer shall ensure that appropriate personal protective equipment in the appropriate sizes is readily accessible at the worksite or is issued to employees. Hypoallergenic gloves, glove liners, powderless gloves, or other similar alternatives shall be readily accessible to those employees who are allergic to the gloves normally provided.
+
+(iv) Cleaning, Laundering, and Disposal. The employer shall clean, launder, and dispose of personal protective equipment required by paragraphs (d) and (e) of this standard, at no cost to the employee.
+
+(v) Repair and Replacement. The employer shall repair or replace personal protective equipment as needed to maintain its effectiveness, at no cost to the employee.
+
+(vi) If a garment(s) is penetrated by blood or other potentially infectious materials, the garment(s) shall be removed immediately or as soon as feasible.
+
+(vii) All personal protective equipment shall be removed prior to leaving the work area.
+
+(viii) When personal protective equipment is removed it shall be placed in an appropriately designated area or container for storage, washing, decontamination or disposal.
+
+(ix) Gloves. Gloves shall be worn when it can be reasonably anticipated that the employee may have hand contact with blood, other potentially infectious materials, mucous membranes, and non-intact skin; when performing vascular access procedures except as specified in paragraph (d)(3)(ix)(D); and when handling or touching contaminated items or surfaces.
+
+(A) Disposable (single use) gloves such as surgical or examination gloves, shall be replaced as soon as practical when contaminated or as soon as feasible if they are torn, punctured, or when their ability to function as a barrier is compromised.
+
+(B) Disposable (single use) gloves shall not be washed or decontaminated for re-use.
+
+(C) Utility gloves may be decontaminated for re-use if the integrity of the glove is not compromised. However, they must be discarded if they are cracked, peeling, torn, punctured, or exhibit other signs of deterioration or when their ability to function as a barrier is compromised.
+
+(D) If an employer in a volunteer blood donation center judges that routine gloving for all phlebotomies is not necessary then the employer shall:
+
+(1) Periodically reevaluate this policy;
+
+(2) Make gloves available to all employees who wish to use them for phlebotomy;
+
+(3) Not discourage the use of gloves for phlebotomy; and
+
+(4) Require that gloves be used for phlebotomy in the following circumstances:
+
+(i) When the employee has cuts, scratches, or other breaks in his or her skin;
+
+(ii) When the employee judges that hand contamination with blood may occur, for example, when performing phlebotomy on an uncooperative source individual; and
+
+(iii) When the employee is receiving training in phlebotomy.
+
+(x) Masks, Eye Protection, and Face Shields. Masks in combination with eye protection devices, such as goggles or glasses with solid side shields, or chin-length face shields, shall be worn whenever splashes, spray, spatter, or droplets of blood or other potentially infectious materials may be generated and eye, nose, or mouth contamination can be reasonably anticipated.
+
+(xi) Gowns, Aprons, and Other Protective Body Clothing. Appropriate protective clothing such as, but not limited to, gowns, aprons, lab coats, clinic jackets, or similar outer garments shall be worn in occupational exposure situations. The type and characteristics will depend upon the task and degree of exposure anticipated.
+
+(xii) Surgical caps or hoods and/or shoe covers or boots shall be worn in instances when gross contamination can reasonably be anticipated (e.g., autopsies, orthopaedic surgery).
+
+(4) Housekeeping—(i) General. Employers shall ensure that the worksite is maintained in a clean and sanitary condition. The employer shall determine and implement an appropriate written schedule for cleaning and method of decontamination based upon the location within the facility, type of surface to be cleaned, type of soil present, and tasks or procedures being performed in the area.
+
+(ii) All equipment and environmental and working surfaces shall be cleaned and decontaminated after contact with blood or other potentially infectious materials.
+
+(A) Contaminated work surfaces shall be decontaminated with an appropriate disinfectant after completion of procedures; immediately or as soon as feasible when surfaces are overtly contaminated or after any spill of blood or other potentially infectious materials; and at the end of the work shift if the surface may have become contaminated since the last cleaning.
+
+(B) Protective coverings, such as plastic wrap, aluminum foil, or imperviously-backed absorbent paper used to cover equipment and environmental surfaces, shall be removed and replaced as soon as feasible when they become overtly contaminated or at the end of the workshift if they may have become contaminated during the shift.
+
+(C) All bins, pails, cans, and similar receptacles intended for reuse which have a reasonable likelihood for becoming contaminated with blood or other potentially infectious materials shall be inspected and decontaminated on a regularly scheduled basis and cleaned and decontaminated immediately or as soon as feasible upon visible contamination.
+
+(D) Broken glassware which may be contaminated shall not be picked up directly with the hands. It shall be cleaned up using mechanical means, such as a brush and dust pan, tongs, or forceps.
+
+(E) Reusable sharps that are contaminated with blood or other potentially infectious materials shall not be stored or processed in a manner that requires employees to reach by hand into the containers where these sharps have been placed.
+
+(iii) Regulated Waste—(A) Contaminated Sharps Discarding and Containment.
+
+(1) Contaminated sharps shall be discarded immediately or as soon as feasible in containers that are:
+
+(i) Closable;
+
+(ii) Puncture resistant;
+
+(iii) Leakproof on sides and bottom; and
+
+(iv) Labeled or color-coded in accordance with paragraph (g)(1)(i) of this standard.
+
+(2) During use, containers for contaminated sharps shall be:
+
+(i) Easily accessible to personnel and located as close as is feasible to the immediate area where sharps are used or can be reasonably anticipated to be found (e.g., laundries);
+
+(ii) Maintained upright throughout use; and
+
+(iii) Replaced routinely and not be allowed to overfill.
+
+(3) When moving containers of contaminated sharps from the area of use, the containers shall be:
+
+(i) Closed immediately prior to removal or replacement to prevent spillage or protrusion of contents during handling, storage, transport, or shipping;
+
+(ii) Placed in a secondary container if leakage is possible. The second container shall be:
+
+(A) Closable;
+
+(B) Constructed to contain all contents and prevent leakage during handling, storage, transport, or shipping; and
+
+(C) Labeled or color-coded according to paragraph (g)(1)(i) of this standard.
+
+(4) Reusable containers shall not be opened, emptied, or cleaned manually or in any other manner which would expose employees to the risk of percutaneous injury.
+
+(B) Other Regulated Waste Containment—(1) Regulated waste shall be placed in containers which are:
+
+(i) Closable;
+
+(ii) Constructed to contain all contents and prevent leakage of fluids during handling, storage, transport or shipping;
+
+(iii) Labeled or color-coded in accordance with paragraph (g)(1)(i) this standard; and
+
+(iv) Closed prior to removal to prevent spillage or protrusion of contents during handling, storage, transport, or shipping.
+
+(2) If outside contamination of the regulated waste container occurs, it shall be placed in a second container. The second container shall be:
+
+(i) Closable;
+
+(ii) Constructed to contain all contents and prevent leakage of fluids during handling, storage, transport or shipping;
+
+(iii) Labeled or color-coded in accordance with paragraph (g)(1)(i) of this standard; and
+
+(iv) Closed prior to removal to prevent spillage or protrusion of contents during handling, storage, transport, or shipping.
+
+(C) Disposal of all regulated waste shall be in accordance with applicable regulations of the United States, States and Territories, and political subdivisions of States and Territories.
